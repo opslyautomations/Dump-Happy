@@ -4,9 +4,10 @@ export default function IllegalDumpingLosAngelesBody() {
   return (
     <>
       <p>
-        No, leaving junk on the curb in LA without a scheduled pickup is illegal dumping under
-        California Penal Code 374.3, with fines up to $10,000. The legal, low-stress way to get
-        rid of it is to book Dump Happy: we carry it out and haul it away, from $454.
+        No. Leaving junk on the curb in LA without a scheduled pickup can count as illegal dumping
+        under California Penal Code 374.3. A first conviction is a $250 to $1,000 fine, and every
+        day it sits there counts as a new violation. The legal way to get rid of it is to book Dump
+        Happy: we carry it out and haul it away, from $454.
       </p>
       <p>
         Call (424) 356-4141 or <Link href="/contact">get a free quote</Link> for{" "}
@@ -17,101 +18,90 @@ export default function IllegalDumpingLosAngelesBody() {
 
       <h2>What does California Penal Code 374.3 say about illegal dumping?</h2>
       <p>
-        The law is written broadly on purpose. It doesn&apos;t distinguish between a couch left out
-        after a move, a truckload of construction debris dumped in an alley, or a mattress
-        propped against a vacant lot fence — all of it falls under the same statute, and all of it
-        carries the same underlying exposure. That breadth is exactly why &quot;it&apos;s just one
-        item&quot; isn&apos;t a legal defense.
+        It makes it illegal to dump furniture, junk, or debris on a curb, in an alley, on a vacant
+        lot, or along a roadside. A couch left out after a move, a mattress against a vacant lot
+        fence, a truckload of demo debris in an alley. Same law. &quot;It&apos;s just one
+        item&quot; isn&apos;t a defense.
       </p>
       <p>
-        California Penal Code 374.3 makes it illegal to dump furniture, junk, or debris on a curb,
-        in an alley, on a vacant lot, or along a roadside. It doesn&apos;t matter whether the
-        property is public or private, or whether you own the lot — dumping without authorization
-        is the violation. This is the law that turns &quot;I&apos;ll just leave it out back&quot;
-        into a chargeable offense.
+        There is one real exception. The statute doesn&apos;t restrict what you do on your own
+        property, unless the pile becomes a health, safety, or fire hazard or a public nuisance.
+        Dumping on someone else&apos;s property, public or private, is the violation. And your
+        driveway isn&apos;t the sidewalk. The parkway strip by the curb is public right-of-way, and
+        that&apos;s where most curb piles end up. Our post on{" "}
+        <Link href="/blog/leaving-furniture-on-curb-free-sign">
+          leaving furniture on the curb with a &quot;free&quot; sign
+        </Link>{" "}
+        walks through it.
       </p>
 
       <h2>What does illegal dumping in Los Angeles cost you?</h2>
+      <p>For household items, the fines are set right in the statute:</p>
+      <ul>
+        <li>
+          <strong>First conviction:</strong> $250 to $1,000
+        </li>
+        <li>
+          <strong>Second conviction:</strong> $500 to $1,500
+        </li>
+        <li>
+          <strong>Third or later:</strong> $750 to $3,000
+        </li>
+      </ul>
       <p>
-        In LA County, fines for illegal dumping run up to $10,000, with the possibility of jail
-        time and vehicle impoundment on top of that. That last part surprises people — the vehicle
-        used to haul and dump the material can be impounded, not just the person cited. For a
-        contractor or business, the threshold is even lower: dumping more than a cubic yard of
-        job-generated debris is treated as a misdemeanor, which is a meaningfully different legal
-        problem than a simple fine.
+        Each day the junk stays out is a separate violation. A court can also make you pay for the
+        cleanup and spend at least 12 hours picking up litter. Bigger loads are worse. Anything a
+        business generates, or one cubic yard or more, is a misdemeanor with fines up to $10,000
+        and possible jail time.
+      </p>
+      <p>
+        The vehicle used to haul and dump the material can also be impounded. People don&apos;t
+        think about that one until it happens. Losing your car or work truck, even for a few days,
+        usually hurts more than the fine.
       </p>
 
       <h2>How does illegal dumping usually happen?</h2>
       <p>
-        Illegal dumping rarely starts as a deliberate crime — it usually starts as a shortcut
-        during a stressful moment. A move-out deadline arrives and there&apos;s no time to arrange
-        a proper pickup, so furniture ends up at the curb overnight instead. A landlord ignores a
-        tenant&apos;s leftover belongings until the pile becomes a neighborhood problem. A small
-        renovation generates more debris than expected, and someone decides a nearby alley is an
-        easy drop-off. In every one of these cases, the person involved
-        usually didn&apos;t set out to break the law — they just didn&apos;t plan the disposal
-        step, and Penal Code 374.3 doesn&apos;t care about intent.
+        Usually not on purpose. A move-out deadline hits and there&apos;s no time to book a pickup,
+        so the couch goes on the curb overnight. A landlord ignores a tenant&apos;s leftover stuff
+        until the pile is a neighborhood problem. A small remodel makes more debris than expected
+        and the alley looks convenient. Nobody planned to break the law. They just didn&apos;t plan
+        the disposal, and Penal Code 374.3 doesn&apos;t care about intent.
       </p>
 
       <h2>Why does this hit contractors and renovations hardest?</h2>
       <p>
-        Homeowners doing a one-time clean-out sometimes assume the rules are aimed at large-scale
-        offenders, but the cubic-yard threshold for job-generated debris means contractors and
-        remodel crews hit misdemeanor territory fast. A single bathroom demo or a stack of old
-        flooring can clear a cubic yard without much effort, which is exactly why any legitimate
-        contractor builds legal disposal into the job cost rather than leaving debris behind for
-        someone else to deal with.
-      </p>
-
-      <h3>The vehicle impoundment risk is easy to overlook</h3>
-      <p>
-        Most people focused on the dollar figure of the fine don&apos;t think about the vehicle
-        impoundment piece until it&apos;s relevant. Losing access to a personal or work vehicle,
-        even temporarily, tends to cause more disruption than the fine itself — missed work,
-        missed appointments, and the hassle of retrieving the vehicle once it&apos;s impounded. It&apos;s
-        a cost that doesn&apos;t show up on the citation but shows up in daily life almost
-        immediately.
+        Because the misdemeanor line is one cubic yard, and job debris gets there fast. One
+        bathroom demo or a stack of old flooring will do it. Any legit contractor builds disposal
+        into the job price instead of leaving debris for someone else. For remodel debris, see{" "}
+        <Link href="/services/construction-debris-removal">construction debris removal</Link>.
       </p>
 
       <h2>Why is booking Dump Happy the cheap insurance?</h2>
       <p>
-        When you book Dump Happy, we take care of where your items end up: usable goods are
-        donated, recyclables go to recycling facilities, and the rest is disposed of at proper
-        facilities. That&apos;s the value beyond the labor of loading a truck. When you weigh a professional pickup against a $10,000 fine, potential jail time,
-        and the risk of losing your vehicle, the math isn&apos;t close.
+        I&apos;m Jason, I own Dump Happy, and here&apos;s how I&apos;d look at it. The fine is only
+        part of the cost. It stacks up every day, you can owe the cleanup on top, and you might
+        lose your vehicle for a while. A pickup is one known price, and then it&apos;s done.
       </p>
       <p>
-        If you&apos;ve got furniture, appliances, or general junk piling up, our{" "}
-        <Link href="/services/junk-removal">junk removal service</Link> keeps you on the right
-        side of this law without the guesswork. For debris from a remodel, see{" "}
-        <Link href="/services/construction-debris-removal">construction debris removal</Link>.
+        When we haul it, usable goods are donated, recyclables go to recycling facilities, and the
+        rest goes to proper disposal facilities. Our{" "}
+        <Link href="/services/junk-removal">junk removal service</Link> keeps you on the right side
+        of this law.
       </p>
 
       <h2>How do you get it handled the right way?</h2>
       <p>
-        Illegal dumping laws exist because unauthorized piles of furniture and debris create real
-        problems for neighborhoods — blocked alleys, fire hazards, pest attraction, and blight that
-        someone else ends up paying to clean up. A scheduled, legal pickup avoids all of that
-        without adding much time to your day. If you&apos;re not sure whether what you&apos;re
-        clearing out counts as debris under the law, <Link href="/contact">reach out</Link> and
-        we&apos;ll handle it.
-      </p>
-
-      <h2>What does a scheduled pickup replace?</h2>
-      <p>
-        It helps to think of a scheduled junk removal appointment as replacing every risky step at
-        once: there&apos;s no unauthorized curb pile sitting overnight, no vehicle involved in an
-        unpermitted drop-off, and no ambiguity about whose responsibility the debris is once
-        it&apos;s picked up. That&apos;s a meaningfully different outcome than leaving something
-        out and hoping it disappears on its own, especially for renters and homeowners working
-        against a tight move-out or renovation deadline.
+        Book the pickup before your deadline, not the night of. A scheduled pickup replaces every
+        risky step: no pile on the curb overnight, no trip to an alley, and no question about whose
+        problem it is once it&apos;s on our truck. Not sure if what you&apos;re clearing counts as
+        debris under the law? <Link href="/contact">Reach out</Link> and we&apos;ll handle it.
       </p>
       <p>
-        Pricing for a legal pickup is based on the load-based tier system covered on our{" "}
-        <Link href="/pricing">pricing page</Link> — worth a look if the reason you were
-        considering leaving something at the curb was uncertainty about cost. Loads start at $454
-        for a quarter load and top out at $964 for a full 16ft trailer. Call (424) 356-4141, 10am to
-        8pm, seven days a week, or <Link href="/contact">get a free quote</Link>.
+        If cost is why you were eyeing the curb, check our <Link href="/pricing">pricing page</Link>.
+        Loads start at $454 for a quarter load and top out at $964 for a full 16ft trailer. Call
+        (424) 356-4141, 10am to 8pm, seven days a week, or{" "}
+        <Link href="/contact">get a free quote</Link>.
       </p>
     </>
   );

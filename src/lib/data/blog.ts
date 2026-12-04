@@ -108,7 +108,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     title: "Is It Legal to Leave Junk on the Curb in LA?",
     metaTitle: "Is Illegal Dumping in LA a Crime? | Dump Happy",
     metaDescription:
-      "Leaving junk on a curb in LA can mean fines up to $10,000 under Penal Code 374.3. What the law says, and how Dump Happy hauls it legally from $454.",
+      "Leaving junk on a curb in LA can be illegal dumping under Penal Code 374.3, with fines from $250 per violation. How Dump Happy hauls it legally from $454.",
     targetKeyword: "illegal dumping los angeles",
     category: "Disposal Rules",
     summary:
@@ -119,7 +119,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     relatedLocations: [],
     imageAlt: "Illegally dumped furniture on a Los Angeles curbside",
     quickAnswer:
-      "No. Leaving furniture or junk on a curb, alley, or vacant lot in Los Angeles without authorization is illegal dumping under California Penal Code 374.3, with fines up to $10,000, possible jail time, and vehicle impoundment. The legal, easy option is to book Dump Happy to haul it away, with loads from $454.",
+      "No. Leaving furniture or junk on a curb, alley, or vacant lot in Los Angeles without authorization is illegal dumping under California Penal Code 374.3. A first conviction is a $250 to $1,000 fine, each day counts as a new violation, and larger loads can mean up to $10,000 and jail. Book Dump Happy to haul it away legally, from $454.",
   },
   {
     slug: "what-happens-to-junk-after-pickup",
@@ -236,7 +236,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     title: "How to Prep for a Garage Clean-Out",
     metaTitle: "How to Prep for a Garage Clean-Out | Dump Happy",
     metaDescription:
-      "Getting a garage clean-out quote right starts with a little prep. Here's a simple, step-by-step way to sort your garage before the crew arrives.",
+      "Garage clean-out tips: set aside what you're keeping, move chemicals aside, clear a path, and send photos. You don't need to sort it all yourself.",
     targetKeyword: "garage cleanout tips",
     category: "Guides",
     summary:

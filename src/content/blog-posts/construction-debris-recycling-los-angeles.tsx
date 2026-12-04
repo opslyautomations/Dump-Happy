@@ -33,26 +33,25 @@ export default function ConstructionDebrisRecyclingLosAngelesBody() {
       </p>
 
       <h2>How does CalGreen fit in?</h2>
-      <h3>A separate, overlapping requirement</h3>
       <p>
         On top of the county ordinance, California&apos;s CalGreen code sets its own statewide
         diversion floor: permitted projects need to divert at least 65% of construction waste from
         landfill disposal. CalGreen and the county C&amp;D ordinance aren&apos;t the same rule, but
-        they point in the same direction — recycling debris instead of landfilling it is the
-        default expectation for permitted work in LA, not an optional add-on.
+        they point the same way. Recycling debris instead of landfilling it is the default
+        expectation for permitted work in LA, not an add-on.
       </p>
 
       <h2>Why does debris recycling affect your Certificate of Occupancy?</h2>
       <p>
-        Here&apos;s the part that catches contractors off guard: proof of proper C&amp;D recycling
-        is often tied directly to final building inspection and issuance of a Certificate of
+        This is the part contractors get caught on. Proof of proper C&amp;D recycling is often
+        tied directly to final building inspection and issuance of a Certificate of
         Occupancy. If you can&apos;t produce documentation showing your debris went through a
         certified recycling facility at the required rate, that paperwork gap can sit between you
-        and closing out the permit. On a tight construction timeline, that&apos;s not a minor
-        inconvenience — it can push back the whole project schedule.
+        and closing out the permit. On a tight schedule, that can push back the whole
+        project.
       </p>
       <p>
-        The fix is simple: book a hauler that routes debris to certified processors from day one,
+        So book a hauler that routes debris to certified processors from day one,
         and keep receipts or manifests for each load. With Dump Happy, you know where every load
         is going.
       </p>
@@ -69,14 +68,15 @@ export default function ConstructionDebrisRecyclingLosAngelesBody() {
       <p>
         Our{" "}
         <Link href="/services/construction-debris-removal">construction debris removal service</Link>{" "}
-        is built around this exact rule set — we know which facilities are certified for C&amp;D
+        is built around this rule set. We know which facilities are certified for C&amp;D
         processing and route accordingly, which matters if you need documentation for your
         inspector. Our crew loads the debris, so your team stays on the build.
       </p>
 
       <h2>Where does this come up most in LA?</h2>
+      {/* [OWNER INPUT / FACT CHECK: the LA County C&D ordinance covers unincorporated county areas. Brentwood is in the City of LA (LASAN C&D program) and Culver City has its own rules. Confirm which rules apply before relying on this section.] */}
       <p>
-        Renovation-heavy pockets of the city generate a steady stream of this kind of work. In{" "}
+        We see it most in two places. In{" "}
         <Link href="/locations/culver-city">Culver City</Link>, commercial buildouts and
         residential remodels both fall under the same C&amp;D expectations. In{" "}
         <Link href="/locations/brentwood">Brentwood</Link>, large-scale renovation projects on
@@ -94,34 +94,27 @@ export default function ConstructionDebrisRecyclingLosAngelesBody() {
       </p>
       <h3>Different materials, different destinations</h3>
       <p>
-        Wood framing, drywall, metal, concrete, and soil don&apos;t all travel through the same
-        recycling path. A facility certified to process concrete and masonry isn&apos;t necessarily
-        set up to handle the same volume of wood waste, and soil in particular has its own 100%
-        diversion requirement separate from the mixed-debris standard. We route each material to
+        A facility certified for concrete and masonry isn&apos;t necessarily set up for the same
+        volume of wood waste. Soil has its own 100% diversion requirement, separate from the
+        mixed-debris standard. We route each material to
         the right facility so nothing slows down mid-project.
       </p>
 
       <h2>What documentation should you keep on hand?</h2>
       <p>
-        Since proof of compliance is often what stands between a completed project and a final
-        sign-off, it&apos;s worth keeping a simple paper trail as the job progresses rather than
-        trying to reconstruct it after the fact. That generally means holding onto:
+        Proof of compliance is often what stands between a finished project and a final sign-off.
+        Keep a simple paper trail as you go. Hold onto:
       </p>
       <ul>
         <li>Receipts or manifests from each hauling trip</li>
         <li>The name and certification status of the receiving facility</li>
         <li>A running estimate of the volume diverted versus landfilled</li>
       </ul>
-      <p>
-        Keep it organized as the job progresses. Having it ready ahead of the final inspection is
-        far easier than reconstructing it after the crew has moved on.
-      </p>
+      <p>Rebuilding that paper trail after the crew has moved on is a lot harder.</p>
 
       <p>
-        Whether you&apos;re pulling a permit for a kitchen remodel or a full teardown, treating
-        recycling as part of the project plan — not an afterthought — keeps your inspection on
-        schedule and keeps you on the right side of both the county ordinance and CalGreen. If
-        you&apos;re staging a job now, call Dump Happy at (424) 356-4141 or{" "}
+        Kitchen remodel or full teardown, plan the recycling with the rest of the job and your
+        inspection stays on schedule. Staging a job now? Call Dump Happy at (424) 356-4141 or{" "}
         <Link href="/contact">get a free quote</Link>. We&apos;re open 10am to 8pm, seven days a
         week.
       </p>

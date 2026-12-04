@@ -4,7 +4,7 @@ export default function WhatHappensToJunkAfterPickupBody() {
   return (
     <>
       <p>
-        When Dump Happy picks up your junk, it doesn&apos;t all go to the dump. We sort every load
+        Where does junk go after removal? With Dump Happy, it doesn&apos;t all go to the dump. We sort every load
         so usable items get donated, recyclable materials get recycled, and only what&apos;s left
         is disposed of legally. You don&apos;t have to sort anything yourself; that&apos;s our job.
       </p>
@@ -19,8 +19,8 @@ export default function WhatHappensToJunkAfterPickupBody() {
       </p>
       <ul>
         <li>
-          <strong>Donate:</strong> Furniture, housewares, and other items in good condition get
-          routed to donation, where they get a second life instead of taking up landfill space.
+          <strong>Donate:</strong> Furniture, housewares, and other items in good condition go
+          to donation, so someone can use them instead of a landfill taking them.
         </li>
         <li>
           <strong>Recycle:</strong> Metal, mattresses, appliances, e-waste, green waste, and
@@ -34,11 +34,13 @@ export default function WhatHappensToJunkAfterPickupBody() {
 
       <h2>Why does the order matter?</h2>
       <p>
-        It reflects how much value can still be recovered from an item. Something still fully
-        usable has the most value if it goes to someone who needs it. Something worn out but made
-        of recoverable material still has value as an input into something new. Only what has
-        neither moves to disposal, which keeps the amount sent to a landfill as small as possible.
+        It follows the value. Something usable is worth the most to someone who needs it.
+        Something worn out but made of metal, foam, or wood is still worth something as raw
+        material. Only what&apos;s neither goes to disposal. That keeps landfill loads as small as
+        possible.
       </p>
+
+      {/* [OWNER INPUT: name the donation partners, recyclers, and disposal facilities you actually use, so this post can say where things go] */}
 
       <h2>What happens to furniture?</h2>
       <p>
@@ -90,12 +92,13 @@ export default function WhatHappensToJunkAfterPickupBody() {
 
       <h2>Why is disposal the last resort?</h2>
       <p>
-        It would be faster, in the short term, to skip sorting and send every load straight to
-        disposal. We don&apos;t, because usable furniture has real value to a family that needs it,
-        and metal, foam, and springs have real value as recycled inputs. Sorting is part of what
+        Skipping the sort and sending every load straight to the dump would be faster. We
+        don&apos;t do it. Usable furniture is worth something to a family that needs it, and metal,
+        foam, and springs are worth something to recyclers. Sorting is part of what
         you&apos;re paying for, and it&apos;s also why load composition is part of your quote. See{" "}
         <Link href="/pricing">pricing</Link> for how load tiers work.
       </p>
+      {/* [FACT CHECK: "load composition is part of your quote" conflicts with load-size-only pricing used elsewhere on the site. Confirm which is right.] */}
 
       <h2>Do I need to sort my junk before pickup?</h2>
       <p>
@@ -107,8 +110,7 @@ export default function WhatHappensToJunkAfterPickupBody() {
       <h2>Book a pickup</h2>
       <p>
         Dump Happy serves the Westside, South Bay, and Central LA, 10am to 8pm, seven days a week.
-        Call (424) 356-4141 or <Link href="/contact">get a free quote</Link>, and we&apos;ll make
-        sure your junk ends up in the right place.
+        Call (424) 356-4141 or <Link href="/contact">get a free quote</Link>.
       </p>
     </>
   );

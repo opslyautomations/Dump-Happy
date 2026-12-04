@@ -11,36 +11,35 @@ export default function GarageCleanoutWestchesterLaxBody() {
         Call (424) 356-4141 or <Link href="/contact">get a free quote</Link> for a{" "}
         <Link href="/services/garage-cleanout">garage clean-out</Link>, and see every tier on our{" "}
         <Link href="/pricing">pricing page</Link>. Westchester is one of the few LA neighborhoods
-        where the garage clean-out is still a common job, largely because the neighborhood is still full of the postwar
-        single-family homes that actually have garages and yards to fill them with. Add in the
-        area&apos;s proximity to LAX and Loyola Marymount University, and Westchester ends up with a
-        pretty distinct rhythm to its clean-out work compared to denser parts of the city.
+        where garage clean-outs are still a regular job. It&apos;s full of postwar single-family
+        homes with real garages. Add LAX and Loyola Marymount University next door, and the
+        clean-out calendar here looks different from denser parts of the city.
       </p>
+      {/* [OWNER INPUT: confirm or source "one of the few LA neighborhoods where garage clean-outs are still a regular job"] */}
 
       <h2>Why do Westchester garages fill up?</h2>
       <p>
         Westchester&apos;s housing stock is largely postwar single-family homes, and that matters
         for junk removal in a very direct way: these are homes with actual garages, not just street
         parking or a shared building lot. Garages in homes this age tend to accumulate decades of
-        tools, sporting equipment, old furniture, paint cans, and general storage overflow — the
-        kind of volume that builds up precisely because there&apos;s room to store it in the first
-        place.
+        tools, sporting equipment, old furniture, paint cans, and general overflow. It builds up
+        because there&apos;s room for it.
       </p>
 
       <h2>How do LAX and LMU shape the clean-out calendar?</h2>
       <h3>Airport proximity and turnover</h3>
       <p>
-        Being close to LAX means Westchester sees a steady stream of moves tied to relocation and
-        travel-industry work, which keeps garage and property clean-outs a fairly constant need
-        rather than a seasonal spike.
+        Being next to LAX means a steady stream of moves tied to relocation and travel-industry
+        jobs. That keeps clean-outs coming year-round instead of in one seasonal spike.
       </p>
+      {/* [OWNER INPUT: confirm the LAX relocation/travel-industry turnover claim from your own job mix, or cut it] */}
       <h3>LMU move-out season</h3>
       <p>
         Loyola Marymount University sits right in the neighborhood, and student housing turnover
         around the school creates its own predictable surge. Spring is a particularly busy stretch
         for move-out related clean-outs, as students and off-campus renters near LMU clear out
-        apartments and shared houses at the end of the academic year — furniture, dorm-sized
-        appliances, and the general accumulation of a school year all needing to go at once.
+        apartments and shared houses at the end of the academic year. Furniture, dorm-sized
+        appliances, and a whole school year of stuff all need to go at once.
       </p>
 
       <h2>What does a typical Westchester garage clean-out look like?</h2>
@@ -64,9 +63,8 @@ export default function GarageCleanoutWestchesterLaxBody() {
         Because so much of Westchester&apos;s clean-out demand clusters around the LMU academic
         calendar, scheduling around that rhythm pays off. Spring brings the heaviest volume of
         student move-out requests, which means booking a routine garage clean-out during that same
-        window can mean a longer wait than booking it in a quieter month. Homeowners with some
-        flexibility on timing often find it easier to get a preferred date by working around the
-        spring rush rather than during it.
+        window can mean a longer wait than booking it in a quieter month. If your timing is flexible,
+        book around the spring rush, not during it. Fall and winter are usually quieter.
       </p>
 
       <h2>Do downsizing and estate clean-outs start in the garage?</h2>
@@ -74,46 +72,37 @@ export default function GarageCleanoutWestchesterLaxBody() {
         Beyond routine garage clutter, Westchester&apos;s postwar homes also generate a steady
         stream of downsizing and estate-related clean-outs, as longtime homeowners age out of
         larger properties or families handle a home after a death in the family. These jobs often
-        start in the garage — since that&apos;s frequently where decades of accumulated household
-        items end up — before extending into the rest of the house. Our{" "}
+        start in the garage, since that&apos;s where decades of household items end up, and then
+        move into the rest of the house. Our{" "}
         <Link href="/services/estate-cleanout">estate clean-out service</Link> covers the whole
         home.
       </p>
 
       <h2>What tends to fill a Westchester garage?</h2>
       <p>
-        Because so many of these homes have held the same family for years or decades, the garage
-        often ends up as the default storage spot for whatever didn&apos;t have another place to go
-        — old sports equipment, holiday decorations, tools from projects long since finished,
-        furniture swapped out during a remodel, and boxes that migrated to the garage during a
-        move and never got unpacked. None of that is unusual, but it does mean a full single
-        garage clean-out is rarely a quick five-minute job to sort through mentally before the crew
-        even shows up.
+        A lot of these homes have had the same family for decades, so the garage becomes the
+        default storage spot: old sports gear, holiday decorations, tools from finished projects,
+        furniture swapped out in a remodel, and moving boxes that never got unpacked.
       </p>
 
       <h2>How do you get a garage ready for the crew?</h2>
       <p>
-        If you&apos;re planning ahead of a visit, a little prep goes a long way: clearing a path to
-        anything you know needs to go, and setting aside anything you know is hazardous. Our{" "}
+        If you&apos;re planning ahead of a visit, two things help: clear a path to anything you know
+        needs to go, and set aside anything hazardous. Our{" "}
         <Link href="/blog/how-to-prep-garage-cleanout">garage clean-out prep guide</Link> walks
         through it. Our <Link href="/services/garage-cleanout">garage clean-out service</Link> handles
-        the sorting on site either way, so a walkthrough beforehand isn&apos;t strictly necessary —
-        it just speeds up the visit.
+        the sorting on site either way. A walkthrough beforehand isn&apos;t required. It just speeds
+        up the visit.
       </p>
       <p>
-        Whether it&apos;s a routine clear-out, a student move-out near LMU, or a bigger downsizing
-        project, our{" "}
-        <Link href="/locations/westchester">Westchester service page</Link> covers how we handle the
-        neighborhood&apos;s specific mix of home types and seasonal timing.
+        Our <Link href="/locations/westchester">Westchester service page</Link> covers how we
+        handle the neighborhood&apos;s mix of home types and seasonal timing, from routine
+        clear-outs to student move-outs near LMU to downsizing.
       </p>
 
       <p>
-        If your garage has been on the to-do list for a while, spring&apos;s LMU move-out rush is
-        usually the busiest stretch to book around — getting ahead of it tends to mean an easier
-        scheduling window either way. Fall and winter tend to be quieter, which makes them a solid
-        window for a homeowner with flexible timing to finally get that garage cleared out without
-        competing against the seasonal student turnover for a slot. Call (424) 356-4141, 10am to
-        8pm, seven days a week, or <Link href="/contact">get a free quote</Link>.
+        Garage been on the to-do list for a while? Call (424) 356-4141, 10am to 8pm, seven days a
+        week, or <Link href="/contact">get a free quote</Link>.
       </p>
     </>
   );
