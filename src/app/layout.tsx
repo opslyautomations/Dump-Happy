@@ -7,6 +7,7 @@ import { Nav } from "@/components/Nav";
 import { Footer } from "@/components/Footer";
 import { JsonLd } from "@/components/JsonLd";
 import { PromoPopup } from "@/components/PromoPopup";
+import { MobileCtaBar } from "@/components/MobileCtaBar";
 import { MotionRuntime } from "@/components/motion/MotionRuntime";
 import { organizationJsonLd, websiteJsonLd } from "@/lib/seo";
 import { SITE } from "@/lib/data/site";
@@ -102,6 +103,7 @@ gtag('config', '${GA_ID}');`,
           </main>
         </ViewTransition>
         <Footer />
+        <MobileCtaBar />
         <PromoPopup />
         <MotionRuntime />
       </body>
