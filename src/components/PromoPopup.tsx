@@ -12,6 +12,11 @@ const STORAGE_KEY = "dh-promo-seen";
 
 // Let the page paint and the visitor start reading before interrupting.
 const OPEN_DELAY_MS = 7000;
+// Phones get no timer: a full-screen offer 7s into reading is a common reason
+// to bounce. They see it only after scrolling this far down a page, which
+// signals real interest, and never on blog posts, where visitors come to read.
+const MOBILE_QUERY = "(max-width: 767px)";
+const MOBILE_SCROLL_DEPTH = 0.6;
 // Exit intent stays disarmed briefly so a cursor already near the top of the
 // window on load doesn't trigger it instantly.
 const EXIT_INTENT_ARM_MS = 2500;
@@ -44,13 +49,15 @@ export function PromoPopup() {
 
   // Don't interrupt someone who just submitted a quote request.
   const suppressed = !PROMO.active || pathname === "/thank-you";
+  const onBlog = pathname.startsWith("/blog");
 
   const close = useCallback(() => {
     markSeen();
     setOpen(false);
   }, []);
 
-  // Triggers: a timer on arrival, plus desktop exit intent.
+  // Desktop: a timer on arrival, plus exit intent.
+  // Phones: scroll depth only, and not on the blog.
   useEffect(() => {
     if (suppressed || alreadySeen()) return;
 
@@ -60,6 +67,19 @@ export function PromoPopup() {
       markSeen();
       setOpen(true);
     };
+
+    if (window.matchMedia(MOBILE_QUERY).matches) {
+      if (onBlog) return;
+      const onScroll = () => {
+        const scrollable = document.documentElement.scrollHeight - window.innerHeight;
+        if (scrollable > 0 && window.scrollY / scrollable >= MOBILE_SCROLL_DEPTH) {
+          window.removeEventListener("scroll", onScroll);
+          show();
+        }
+      };
+      window.addEventListener("scroll", onScroll, { passive: true });
+      return () => window.removeEventListener("scroll", onScroll);
+    }
 
     const openTimer = window.setTimeout(show, OPEN_DELAY_MS);
     const armTimer = window.setTimeout(() => {
@@ -80,7 +100,7 @@ export function PromoPopup() {
       window.clearTimeout(armTimer);
       document.removeEventListener("mouseout", onMouseOut);
     };
-  }, [suppressed]);
+  }, [suppressed, onBlog]);
 
   // Modal behavior: scroll lock, Escape, focus move + trap, focus restore.
   useEffect(() => {
