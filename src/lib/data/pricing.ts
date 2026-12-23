@@ -48,7 +48,7 @@ export const PRICING_TIERS: PricingTier[] = [
 ];
 
 // Mattress pickup is priced on its own, below the load tiers.
-export const MATTRESS_PICKUP_PRICE = 329;
+export const MATTRESS_PICKUP_PRICE = 135;
 
 export const LOAD_INCLUDES = "Every load includes loading, haul-away, disposal, and cleanup.";
 export const MULTI_LOAD_NOTE = "Multiple loads? Prices begin to drop after your first load.";

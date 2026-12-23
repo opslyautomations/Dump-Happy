@@ -1,3 +1,4 @@
+import { MATTRESS_PICKUP_PRICE, formatPrice } from "@/lib/data/pricing";
 import Link from "next/link";
 
 export default function FreeMattressPickupLosAngelesBody() {
@@ -6,7 +7,7 @@ export default function FreeMattressPickupLosAngelesBody() {
       <p>
         If you&apos;re searching for free mattress pickup in Los Angeles, what you most likely want
         is a mattress gone without hassle. Dump Happy does that: our crew carries it out of any
-        room, hauls it away, and recycles it, starting at $329 with a firm price
+        room, hauls it away, and recycles it, starting at {formatPrice(MATTRESS_PICKUP_PRICE)} with a firm price
         before we lift anything.
       </p>
       <p>
@@ -22,7 +23,7 @@ export default function FreeMattressPickupLosAngelesBody() {
       </p>
       <ul>
         <li>
-          <strong>Mattress pickup:</strong> from $329
+          <strong>Mattress pickup:</strong> from {formatPrice(MATTRESS_PICKUP_PRICE)}
         </li>
         <li>
           <strong>Quarter load:</strong> from $454

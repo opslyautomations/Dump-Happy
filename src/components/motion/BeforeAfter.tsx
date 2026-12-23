@@ -34,7 +34,7 @@ export function BeforeAfter({ pairs }: { pairs: BeforeAfterPair[] }) {
                   : "bg-white/10 text-white/80 ring-1 ring-white/15 hover:bg-white/15"
               }`}
             >
-              {p.title}
+              {p.label}
             </button>
           ))}
         </div>
@@ -63,7 +63,25 @@ export function BeforeAfter({ pairs }: { pairs: BeforeAfterPair[] }) {
           />
         </div>
 
-        {/* the job photos carry their own BEFORE / AFTER labels */}
+        {/* older job photos have BEFORE / AFTER printed on them; label the rest */}
+        {!pair.labeledInPhoto && (
+          <>
+            <span
+              aria-hidden="true"
+              className="pointer-events-none absolute left-4 top-4 rounded-full bg-black/65 px-3 py-1 text-xs font-bold uppercase tracking-[0.18em] text-white backdrop-blur transition-opacity duration-300"
+              style={{ opacity: pos < 12 ? 0 : 1 }}
+            >
+              Before
+            </span>
+            <span
+              aria-hidden="true"
+              className="pointer-events-none absolute right-4 top-4 rounded-full bg-brand-orange px-3 py-1 text-xs font-bold uppercase tracking-[0.18em] text-white shadow-lg transition-opacity duration-300"
+              style={{ opacity: pos > 88 ? 0 : 1 }}
+            >
+              After
+            </span>
+          </>
+        )}
         {/* divider + handle */}
         <div
           aria-hidden="true"

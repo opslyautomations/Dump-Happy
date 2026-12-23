@@ -1,3 +1,4 @@
+import { MATTRESS_PICKUP_PRICE, formatPrice } from "@/lib/data/pricing";
 import Link from "next/link";
 
 export default function HowToGetRidOfAMattressLosAngelesBody() {
@@ -6,7 +7,7 @@ export default function HowToGetRidOfAMattressLosAngelesBody() {
       <p>
         The easiest way to get rid of an old mattress in Los Angeles is to book Dump Happy: our
         crew carries it out of any room, hauls it away, and routes it to a California mattress
-        recycler, starting at $329. You don&apos;t lift anything, and you don&apos;t have to figure
+        recycler, starting at {formatPrice(MATTRESS_PICKUP_PRICE)}. You don&apos;t lift anything, and you don&apos;t have to figure
         out where it goes.
       </p>
       <p>
@@ -47,7 +48,7 @@ export default function HowToGetRidOfAMattressLosAngelesBody() {
         <li>A firm quote before we start</li>
       </ul>
       <p>
-        A mattress pickup, from $329, typically covers a mattress plus its box spring and frame.
+        A mattress pickup, from {formatPrice(MATTRESS_PICKUP_PRICE)}, typically covers a mattress plus its box spring and frame.
       </p>
 
       <h2>What if the mattress is upstairs or there are several?</h2>
@@ -89,7 +90,7 @@ export default function HowToGetRidOfAMattressLosAngelesBody() {
 
       <h2>How much does it cost to dispose of a mattress in LA?</h2>
       <p>
-        Mattress removal with Dump Happy starts at $329. That price includes the
+        Mattress removal with Dump Happy starts at {formatPrice(MATTRESS_PICKUP_PRICE)}. That price includes the
         crew, the haul, and recycling. The full breakdown is in{" "}
         <Link href="/blog/mattress-removal-cost-los-angeles">
           how much mattress removal costs in LA

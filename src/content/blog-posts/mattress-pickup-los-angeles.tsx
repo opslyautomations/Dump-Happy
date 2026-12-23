@@ -1,3 +1,4 @@
+import { MATTRESS_PICKUP_PRICE, formatPrice } from "@/lib/data/pricing";
 import Link from "next/link";
 
 export default function MattressPickupLosAngelesBody() {
@@ -6,7 +7,7 @@ export default function MattressPickupLosAngelesBody() {
       <p>
         For mattress pickup in Los Angeles, book Dump Happy: we offer same-day or next-day pickup
         when the schedule allows, carry the mattress out of any room, and recycle it, starting at
-        $329. Scheduled pickups are available for a time that suits you.
+        {formatPrice(MATTRESS_PICKUP_PRICE)}. Scheduled pickups are available for a time that suits you.
       </p>
       <p>
         Call <a href="tel:+14243564141">(424) 356-4141</a> or{" "}
@@ -63,12 +64,12 @@ export default function MattressPickupLosAngelesBody() {
       <h2>How much does mattress pickup cost in LA?</h2>
       <p>
         Dump Happy prices by load size, not per item. A single mattress pickup
-        starts at $329 and usually covers the box spring and bed frame too. Bigger jobs move up
+        starts at {formatPrice(MATTRESS_PICKUP_PRICE)} and usually covers the box spring and bed frame too. Bigger jobs move up
         the load tiers:
       </p>
       <ul>
         <li>
-          <strong>Mattress pickup:</strong> from $329
+          <strong>Mattress pickup:</strong> from {formatPrice(MATTRESS_PICKUP_PRICE)}
         </li>
         <li>
           <strong>Quarter load:</strong> from $454

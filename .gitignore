@@ -43,3 +43,6 @@ next-env.d.ts
 
 # claude code local tooling state (not part of the site)
 .claude/
+
+# iPhone originals; web-ready copies live in public/jobs
+public/*.heic

@@ -7,6 +7,7 @@ import { SITE } from "@/lib/data/site";
 import { PROMO } from "@/lib/data/promo";
 import { ArrowRightIcon, ClockIcon, MailIcon, PhoneIcon } from "@/components/Icons";
 import { Smile } from "@/components/motion/Smile";
+import { YelpLink } from "@/components/YelpLink";
 
 export function Footer() {
   const year = 2026;
@@ -73,7 +74,7 @@ export function Footer() {
                 <ClockIcon size={16} className="text-brand-orange-light" />
                 {SITE.hoursDisplay}
               </li>
-              <li>
+              <li className="flex flex-wrap items-center gap-x-5">
                 <a
                   href={SITE.gbpUrl}
                   target="_blank"
@@ -82,6 +83,7 @@ export function Footer() {
                 >
                   Our Google Business Profile
                 </a>
+                <YelpLink className="text-white/55 hover:text-white" label="Find us on Yelp" />
               </li>
             </ul>
           </div>

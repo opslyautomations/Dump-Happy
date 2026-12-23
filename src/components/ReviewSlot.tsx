@@ -26,7 +26,20 @@ function ReviewCard({ r, className = "" }: { r: Review; className?: string }) {
           &rdquo;
         </span>
       </div>
-      <blockquote className="relative mt-3 flex-1 leading-relaxed text-brand-charcoal">&ldquo;{r.text}&rdquo;</blockquote>
+      <blockquote className="relative mt-3 flex-1 leading-relaxed text-brand-charcoal">
+        &ldquo;{r.text}
+        {r.excerpt ? <>&hellip;&rdquo;</> : <>&rdquo;</>}
+        {r.excerpt && (
+          <a
+            href={SITE.gbpUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="mt-2 block text-sm font-semibold text-brand-orange-dark hover:underline"
+          >
+            Read the full review on Google
+          </a>
+        )}
+      </blockquote>
       <figcaption className="relative mt-6 flex items-center gap-3 text-sm font-semibold text-brand-black">
         <span className="flex h-10 w-10 items-center justify-center rounded-full bg-brand-night font-display text-white">
           {r.reviewerName.charAt(0)}
@@ -46,15 +59,21 @@ export function ReviewSlot({
   contextKey,
   label,
   limit,
+  names,
   variant = "grid",
 }: {
   contextKey: string;
   label: string;
   limit?: number;
+  // Show only these reviewers, in this order.
+  names?: string[];
   // "marquee" = two auto-scrolling rows (pauses on hover); "grid" = static cards
   variant?: "grid" | "marquee";
 }) {
-  const allReviews = getReviews(contextKey);
+  const pool = getReviews(contextKey);
+  const allReviews = names
+    ? names.map((n) => pool.find((r) => r.reviewerName === n)).filter((r): r is Review => !!r)
+    : pool;
   const reviews = limit ? allReviews.slice(0, limit) : allReviews;
 
   if (reviews.length === 0) {
@@ -63,8 +82,12 @@ export function ReviewSlot({
         Real {label} reviews from our Google Business Profile are being added here.{" "}
         <a href={SITE.gbpUrl} target="_blank" rel="noopener noreferrer" className="font-semibold text-brand-orange-dark hover:underline">
           See our reviews on Google
-        </a>{" "}
-        or visit our{" "}
+        </a>
+        , find us on{" "}
+        <a href={SITE.yelpUrl} target="_blank" rel="noopener noreferrer" className="font-semibold text-brand-orange-dark hover:underline">
+          Yelp
+        </a>
+        , or visit our{" "}
         <a href="/reviews" className="font-semibold text-brand-orange-dark hover:underline">
           Reviews page
         </a>

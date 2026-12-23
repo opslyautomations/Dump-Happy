@@ -4,5 +4,5 @@ export const size = ogSize;
 export const contentType = ogContentType;
 
 export default async function Image() {
-  return renderOgImage("About Dump Happy", "Locally owned Los Angeles junk removal");
+  return renderOgImage("About Dump Happy", "Founded by Jason Thomas · Locally owned LA junk removal");
 }

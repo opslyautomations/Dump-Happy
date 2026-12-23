@@ -5,6 +5,7 @@ import { buildMetadata, breadcrumbJsonLd, localBusinessJsonLd } from "@/lib/seo"
 import { JsonLd } from "@/components/JsonLd";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { ReviewSlot } from "@/components/ReviewSlot";
+import { YelpLink } from "@/components/YelpLink";
 import { CTABand } from "@/components/CTABand";
 import { Reveal } from "@/components/Reveal";
 import { PageIntro } from "@/components/page-sections/PageIntro";
@@ -39,8 +40,20 @@ export default function ReviewsPage() {
             Google Business Profile
           </a>
           . We don&apos;t write or edit them — just proud to share what our
-          customers have to say.
+          customers have to say. You can also read and leave reviews for us on
+          Yelp.
         </p>
+        <div className="mt-6 flex flex-wrap items-center gap-x-6 gap-y-2 text-sm font-semibold">
+          <a
+            href={SITE.gbpUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex min-h-10 items-center text-brand-orange-light underline-offset-4 hover:underline"
+          >
+            See all reviews on Google
+          </a>
+          <YelpLink className="text-white" label="Dump Happy on Yelp" />
+        </div>
       </PageIntro>
 
       <section className="bg-brand-cream">

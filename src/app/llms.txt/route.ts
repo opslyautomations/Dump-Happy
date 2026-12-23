@@ -29,6 +29,8 @@ export function GET() {
     `- Service area: ${SITE.areaServed}`,
     "- Mattresses are routed to California mattress recyclers, not landfill; usable items are donated",
     "- Green waste (branches, trimmings, leaves, sod) goes to organics facilities for compost and mulch",
+    `- Founder and owner: ${SITE.ownerFullName}, born and raised in Mid-City Los Angeles`,
+    `- Reviews: Google Business Profile (${SITE.gbpUrl}) and Yelp (${SITE.yelpUrl})`,
     `- Website: ${SITE.url}`,
     `- Full-text reference (all local pages, guides, FAQs, reviews): ${url("/llms-full.txt")}`,
     "",

@@ -7,7 +7,7 @@ import { LOCATIONS } from "@/lib/data/locations";
 import { SERVICES } from "@/lib/data/services";
 import { PRICING_TIERS } from "@/lib/data/pricing";
 import { getAggregateRating } from "@/lib/data/reviews";
-import { BEFORE_AFTER_PAIRS, GALLERY_PHOTOS } from "@/lib/data/gallery";
+import { FEATURED_BEFORE_AFTER, GALLERY_PHOTOS } from "@/lib/data/gallery";
 import { buildMetadata, localBusinessJsonLd, organizationJsonLd } from "@/lib/seo";
 import { JsonLd } from "@/components/JsonLd";
 import { QuoteForm } from "@/components/QuoteForm";
@@ -409,7 +409,7 @@ export default function HomePage() {
             </Link>
           </Reveal>
           <Reveal variant="scale" delay={120}>
-            <BeforeAfter pairs={BEFORE_AFTER_PAIRS} />
+            <BeforeAfter pairs={FEATURED_BEFORE_AFTER} />
           </Reveal>
         </div>
       </section>

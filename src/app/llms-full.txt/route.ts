@@ -34,6 +34,8 @@ export function GET() {
     `- Free quote: ${url("/contact")}`,
     `- ${SITE.addressNote}`,
     `- Google Business Profile: ${SITE.gbpUrl}`,
+    `- Yelp: ${SITE.yelpUrl}`,
+    `- Founder and owner: ${SITE.ownerFullName} (about: ${url("/about")})`,
     ...(rating
       ? [`- Google rating: ${rating.ratingValue.toFixed(1)} out of 5 from ${rating.reviewCount} reviews`]
       : []),
@@ -86,7 +88,8 @@ export function GET() {
   const reviews = getReviews("general");
   if (reviews.length) {
     lines.push("## Customer reviews (verbatim from Google)", "");
-    for (const r of reviews) lines.push(`- ${r.rating}/5 — ${r.reviewerName}: "${r.text}"`);
+    for (const r of reviews)
+      lines.push(`- ${r.rating}/5 — ${r.reviewerName}: "${r.text}${r.excerpt ? "…" : ""}"${r.excerpt ? " (excerpt)" : ""}`);
     lines.push("");
   }
 

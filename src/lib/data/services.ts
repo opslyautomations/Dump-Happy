@@ -49,6 +49,7 @@ export const SERVICES: ServiceMeta[] = [
     name: "Estate/Property Clean-Out",
     tagline: "Compassionate whole-home clear-outs.",
     tier: 2,
+    image: { src: "/jobs/living-room-cleanout-west-los-angeles-before.jpg", alt: "West Los Angeles living room packed with boxes and furniture before a Dump Happy estate clean-out" },
   },
   {
     slug: "construction-debris-removal",
@@ -62,6 +63,7 @@ export const SERVICES: ServiceMeta[] = [
     name: "Hoarding Clean-Out",
     tagline: "Discreet, compassionate clutter removal.",
     tier: 2,
+    image: { src: "/jobs/hoarder-room-cleanout-sherman-oaks-before.jpg", alt: "Sherman Oaks bedroom buried in clothes and trash before a Dump Happy hoarding clean-out" },
   },
   {
     slug: "hot-tub-removal",
@@ -74,6 +76,7 @@ export const SERVICES: ServiceMeta[] = [
     name: "Commercial Junk Removal",
     tagline: "Office and retail clear-outs; e-waste to certified recyclers.",
     tier: 2,
+    image: { src: "/jobs/commercial-box-cleanout-playa-del-rey-before.jpg", alt: "Playa del Rey commercial room stacked with cardboard boxes before a Dump Happy clean-out" },
   },
   {
     slug: "yard-waste-removal",

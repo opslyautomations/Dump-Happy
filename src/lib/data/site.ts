@@ -14,7 +14,10 @@ export const SITE = {
   // schema.org openingHoursSpecification (24h clock)
   hours: { opens: "10:00", closes: "20:00" },
   owner: "Jason",
+  ownerFullName: "Jason Thomas",
   gbpUrl: "https://share.google/Yp8URbBxAymgKWgo1",
+  // Canonical listing (the yelp.to share link redirects here; share-tracking params dropped).
+  yelpUrl: "https://www.yelp.com/biz/dump-happy-los-angeles-2",
   addressNote: "Mobile business — no storefront (service-area business)",
   areaServed: "Los Angeles, Westside, South Bay, and Central LA",
 } as const;

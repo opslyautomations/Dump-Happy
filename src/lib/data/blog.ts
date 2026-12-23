@@ -161,7 +161,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     title: "How to Dispose of a Mattress in California",
     metaTitle: "Mattress Disposal Rules in California | Dump Happy",
     metaDescription:
-      "California requires old mattresses to be recycled. Dump Happy carries yours out in LA and routes it to a mattress recycler, from $329.",
+      `California requires old mattresses to be recycled. Dump Happy carries yours out in LA and routes it to a mattress recycler, from ${fp(MATTRESS_PICKUP_PRICE)}.`,
     targetKeyword: "mattress disposal california",
     category: "Disposal Rules",
     summary:
@@ -172,7 +172,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     relatedLocations: [],
     imageAlt: "Old mattress being loaded for recycling in California",
     quickAnswer:
-      "In California, old mattresses are meant to be recycled under the state's mattress recycling law, not landfilled. In Los Angeles, the easiest way to do that is to book Dump Happy: we carry the mattress out of any room and route it to a California mattress recycler, starting at $329.",
+      `In California, old mattresses are meant to be recycled under the state's mattress recycling law, not landfilled. In Los Angeles, the easiest way to do that is to book Dump Happy: we carry the mattress out of any room and route it to a California mattress recycler, starting at ${fp(MATTRESS_PICKUP_PRICE)}.`,
     faqs: [
       {
         question: "Do mattresses have to be recycled in California?",
@@ -182,7 +182,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       {
         question: "How much does mattress disposal cost in Los Angeles?",
         answer:
-          "With Dump Happy, mattress disposal starts at $329, which usually fits a mattress, box spring, and frame. The price includes carrying it out, hauling, and recycling.",
+          `With Dump Happy, mattress disposal starts at ${fp(MATTRESS_PICKUP_PRICE)}, which usually fits a mattress, box spring, and frame. The price includes carrying it out, hauling, and recycling.`,
       },
       {
         question: "Can Dump Happy take several mattresses at once?",
@@ -491,7 +491,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     title: "How Much Does Mattress Removal Cost in Los Angeles?",
     metaTitle: "Mattress Removal Cost in Los Angeles (2026) | Dump Happy",
     metaDescription:
-      "Mattress removal in Los Angeles costs from $329 with Dump Happy, including carry-out, hauling, and recycling. See what changes the price.",
+      `Mattress removal in Los Angeles costs from ${fp(MATTRESS_PICKUP_PRICE)} with Dump Happy, including carry-out, hauling, and recycling. See what changes the price.`,
     targetKeyword: "mattress removal cost los angeles",
     category: "Pricing",
     summary:
@@ -502,12 +502,12 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     relatedLocations: [],
     imageAlt: "Queen mattress and box spring loaded into a junk removal truck in Los Angeles",
     quickAnswer:
-      "Mattress removal in Los Angeles with Dump Happy starts at $329, which usually fits a mattress, box spring, and bed frame together. The price includes carrying it out of any room, hauling, and recycling. Stairs don't add to the cost, and you get a firm quote before anything is lifted.",
+      `Mattress removal in Los Angeles with Dump Happy starts at ${fp(MATTRESS_PICKUP_PRICE)}, which usually fits a mattress, box spring, and bed frame together. The price includes carrying it out of any room, hauling, and recycling. Stairs don't add to the cost, and you get a firm quote before anything is lifted.`,
     faqs: [
       {
         question: "How much does it cost to get a mattress picked up in Los Angeles?",
         answer:
-          "Dump Happy's pickups start at $329, which covers a mattress plus a few other items, like a box spring and bed frame. The price covers the crew carrying it out, the haul, and routing it to a mattress recycler.",
+          `Dump Happy's pickups start at ${fp(MATTRESS_PICKUP_PRICE)}, which covers a mattress plus a few other items, like a box spring and bed frame. The price covers the crew carrying it out, the haul, and routing it to a mattress recycler.`,
       },
       {
         question: "Do stairs or a walk-up cost extra?",
@@ -526,7 +526,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     title: "Free Mattress Pickup in Los Angeles? What Mattress Pickup Costs and How to Book It",
     metaTitle: "Free Mattress Pickup in LA? Real Costs | Dump Happy",
     metaDescription:
-      "Looking for free mattress pickup in Los Angeles? Here's what mattress pickup really costs with Dump Happy (from $329), what's included, and how to book.",
+      `Looking for free mattress pickup in Los Angeles? Here's what mattress pickup really costs with Dump Happy (from ${fp(MATTRESS_PICKUP_PRICE)}), what's included, and how to book.`,
     targetKeyword: "free mattress pickup los angeles",
     category: "Guides",
     summary:
@@ -537,17 +537,17 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     relatedLocations: [],
     imageAlt: "Junk removal crew carrying an old mattress out of a Los Angeles home",
     quickAnswer:
-      "If you're looking for free mattress pickup in Los Angeles, the hassle-free option is Dump Happy. Mattress pickup starts at $329, which usually covers a mattress, box spring, and frame. That includes carrying it out of any room, hauling, and recycling, with a free quote and a firm price before anything is lifted.",
+      `If you're looking for free mattress pickup in Los Angeles, the hassle-free option is Dump Happy. Mattress pickup starts at ${fp(MATTRESS_PICKUP_PRICE)}, which usually covers a mattress, box spring, and frame. That includes carrying it out of any room, hauling, and recycling, with a free quote and a firm price before anything is lifted.`,
     faqs: [
       {
         question: "Is there really free mattress pickup in Los Angeles?",
         answer:
-          "Technically, through the city, but you have to book ahead, wait for your collection day, and drag the mattress to the curb yourself. If it's missed or set out on the wrong day, a mattress on the curb can be treated as illegal dumping, with fines up to $10,000. Dump Happy takes it straight from your bedroom, starting at $329.",
+          `Technically, through the city, but you have to book ahead, wait for your collection day, and drag the mattress to the curb yourself. If it's missed or set out on the wrong day, a mattress on the curb can be treated as illegal dumping, with fines up to $10,000. Dump Happy takes it straight from your bedroom, starting at ${fp(MATTRESS_PICKUP_PRICE)}.`,
       },
       {
         question: "How much does mattress pickup cost in Los Angeles?",
         answer:
-          "Dump Happy's mattress pickup starts at $329, which usually covers a mattress, box spring, and bed frame. Larger loads run from $454 (quarter) to $964 (full 16ft trailer).",
+          `Dump Happy's mattress pickup starts at ${fp(MATTRESS_PICKUP_PRICE)}, which usually covers a mattress, box spring, and bed frame. Larger loads run from $454 (quarter) to $964 (full 16ft trailer).`,
       },
       {
         question: "Is the quote free?",
@@ -582,7 +582,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     relatedLocations: [],
     imageAlt: "Mattress sealed in plastic and labeled for bed bug disposal",
     quickAnswer:
-      "To dispose of a mattress with bed bugs, seal it completely in heavy plastic, label it \"BED BUGS\" on both sides, and book Dump Happy to carry it straight from the room to the truck. Mention the bed bugs when you book so the crew loads it separately. Pickups start at $329.",
+      `To dispose of a mattress with bed bugs, seal it completely in heavy plastic, label it "BED BUGS" on both sides, and book Dump Happy to carry it straight from the room to the truck. Mention the bed bugs when you book so the crew loads it separately. Pickups start at ${fp(MATTRESS_PICKUP_PRICE)}.`,
     faqs: [
       {
         question: "Will Dump Happy take a mattress with bed bugs?",
@@ -886,7 +886,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     title: "How to Get Rid of an Old Mattress in Los Angeles: Mattress Disposal Done for You",
     metaTitle: "How to Get Rid of a Mattress in LA (Done for You) | Dump Happy",
     metaDescription:
-      "Mattress disposal in Los Angeles with Dump Happy: we carry it out of any room, haul it, and recycle it. Pickups from $329. Free quote.",
+      `Mattress disposal in Los Angeles with Dump Happy: we carry it out of any room, haul it, and recycle it. Pickups from ${fp(MATTRESS_PICKUP_PRICE)}. Free quote.`,
     targetKeyword: "mattress disposal los angeles",
     category: "Guides",
     summary:
@@ -897,12 +897,12 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     relatedLocations: ["santa-monica", "koreatown"],
     imageAlt: "Old mattress being carried out of a Los Angeles apartment for legal disposal",
     quickAnswer:
-      "The easiest way to dispose of a mattress in Los Angeles is to book Dump Happy. Our crew carries it out of any room, including upstairs units, hauls it away, and routes it to a California mattress recycler. Pickups start at $329, which usually covers a mattress, box spring, and frame, with a firm price upfront.",
+      `The easiest way to dispose of a mattress in Los Angeles is to book Dump Happy. Our crew carries it out of any room, including upstairs units, hauls it away, and routes it to a California mattress recycler. Pickups start at ${fp(MATTRESS_PICKUP_PRICE)}, which usually covers a mattress, box spring, and frame, with a firm price upfront.`,
     faqs: [
       {
         question: "What is the easiest way to get rid of a mattress in Los Angeles?",
         answer:
-          "Book a mattress pickup with Dump Happy. The crew carries it out from any room, loads it, and routes it to a California mattress recycler. Pickups start at $329. Call (424) 356-4141 or request a free quote.",
+          `Book a mattress pickup with Dump Happy. The crew carries it out from any room, loads it, and routes it to a California mattress recycler. Pickups start at ${fp(MATTRESS_PICKUP_PRICE)}. Call (424) 356-4141 or request a free quote.`,
       },
       {
         question: "Can I throw a mattress in the trash or dumpster?",
@@ -931,7 +931,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     title: "Mattress Pickup in Los Angeles: Same-Day, Next-Day & Scheduled Options",
     metaTitle: "Mattress Pickup Los Angeles: Same & Next Day | Dump Happy",
     metaDescription:
-      "Mattress pickup in Los Angeles from Dump Happy: same-day or next-day when the schedule allows, carried from any room and recycled. From $329.",
+      `Mattress pickup in Los Angeles from Dump Happy: same-day or next-day when the schedule allows, carried from any room and recycled. From ${fp(MATTRESS_PICKUP_PRICE)}.`,
     targetKeyword: "mattress pickup los angeles",
     category: "Guides",
     summary:
@@ -942,7 +942,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     relatedLocations: ["west-hollywood", "culver-city"],
     imageAlt: "Junk removal crew loading a mattress into a truck for pickup in Los Angeles",
     quickAnswer:
-      "For mattress pickup in Los Angeles, book Dump Happy. We offer same-day or next-day pickup when the schedule allows, carry the mattress out of any room, and route it to a mattress recycler. Pickups start at $329, which usually also fits a box spring and bed frame.",
+      `For mattress pickup in Los Angeles, book Dump Happy. We offer same-day or next-day pickup when the schedule allows, carry the mattress out of any room, and route it to a mattress recycler. Pickups start at ${fp(MATTRESS_PICKUP_PRICE)}, which usually also fits a box spring and bed frame.`,
     faqs: [
       {
         question: "Can I get same-day mattress pickup in Los Angeles?",
@@ -952,7 +952,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       {
         question: "How much does mattress pickup cost in LA?",
         answer:
-          "Dump Happy prices by load size, and a mattress pickup usually fits in a single mattress pickup, starting at $329. That tier typically also covers a box spring and bed frame. You get a firm price before anything is lifted.",
+          `Dump Happy prices by load size, and a mattress pickup usually fits in a single mattress pickup, starting at ${fp(MATTRESS_PICKUP_PRICE)}. That tier typically also covers a box spring and bed frame. You get a firm price before anything is lifted.`,
       },
       {
         question: "Do I have to bring the mattress outside?",
@@ -971,7 +971,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     title: "Mattress Recycling in Los Angeles: Where Your Old Mattress Actually Goes",
     metaTitle: "Mattress Recycling in Los Angeles | Dump Happy",
     metaDescription:
-      "Mattress recycling in Los Angeles: Dump Happy carries your mattress out and routes it to a recycler. What it becomes, and pickups from $329.",
+      `Mattress recycling in Los Angeles: Dump Happy carries your mattress out and routes it to a recycler. What it becomes, and pickups from ${fp(MATTRESS_PICKUP_PRICE)}.`,
     targetKeyword: "mattress recycling los angeles",
     category: "Disposal Rules",
     summary:
@@ -982,12 +982,12 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     relatedLocations: ["venice", "mid-city"],
     imageAlt: "Mattresses separated into steel springs, foam, and fabric at a recycling facility",
     quickAnswer:
-      "The easiest way to recycle a mattress in Los Angeles is to book Dump Happy. We carry it out of your home and route it to a California mattress recycler, where the steel, foam, fiber, and wood become products like rebar, carpet padding, insulation, and mulch. Pickups start at $329.",
+      `The easiest way to recycle a mattress in Los Angeles is to book Dump Happy. We carry it out of your home and route it to a California mattress recycler, where the steel, foam, fiber, and wood become products like rebar, carpet padding, insulation, and mulch. Pickups start at ${fp(MATTRESS_PICKUP_PRICE)}.`,
     faqs: [
       {
         question: "How do I get my mattress recycled in Los Angeles?",
         answer:
-          "Book a Dump Happy pickup. Our crew carries the mattress out from any room and routes it to a California mattress recycler. Pickups start at $329; call (424) 356-4141 or request a free quote.",
+          `Book a Dump Happy pickup. Our crew carries the mattress out from any room and routes it to a California mattress recycler. Pickups start at ${fp(MATTRESS_PICKUP_PRICE)}; call (424) 356-4141 or request a free quote.`,
       },
       {
         question: "Who pays for mattress recycling in California?",
@@ -1011,7 +1011,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     title: "Box Spring and Bed Frame Disposal in Los Angeles",
     metaTitle: "Box Spring Disposal Los Angeles + Bed Frames | Dump Happy",
     metaDescription:
-      "Box spring disposal in Los Angeles: Dump Happy hauls the box spring, bed frame, and mattress in one visit and recycles them. From $329.",
+      `Box spring disposal in Los Angeles: Dump Happy hauls the box spring, bed frame, and mattress in one visit and recycles them. From ${fp(MATTRESS_PICKUP_PRICE)}.`,
     targetKeyword: "box spring disposal los angeles",
     category: "Disposal Rules",
     summary:
@@ -1022,12 +1022,12 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     relatedLocations: ["brentwood", "westchester"],
     imageAlt: "Box spring and disassembled metal bed frame ready for haul-away in Los Angeles",
     quickAnswer:
-      "The simplest way to handle box spring disposal in Los Angeles is to book Dump Happy. We carry out the box spring, bed frame, headboard, and mattress in one visit, starting at $329. Box springs go to a California mattress recycler, and frames are donated or recycled where we can.",
+      `The simplest way to handle box spring disposal in Los Angeles is to book Dump Happy. We carry out the box spring, bed frame, headboard, and mattress in one visit, starting at ${fp(MATTRESS_PICKUP_PRICE)}. Box springs go to a California mattress recycler, and frames are donated or recycled where we can.`,
     faqs: [
       {
         question: "How do I dispose of a box spring in Los Angeles?",
         answer:
-          "Book a Dump Happy pickup. Box springs are covered by California's mattress recycling law, so we carry yours out and route it to a California mattress recycler, usually in the same pickup as the mattress and frame, from $329.",
+          `Book a Dump Happy pickup. Box springs are covered by California's mattress recycling law, so we carry yours out and route it to a California mattress recycler, usually in the same pickup as the mattress and frame, from ${fp(MATTRESS_PICKUP_PRICE)}.`,
       },
       {
         question: "What happens to a metal bed frame?",
@@ -1042,7 +1042,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       {
         question: "Does a box spring cost extra to haul away?",
         answer:
-          "Not with load-based pricing. Dump Happy charges for the space your items take up, and a mattress, box spring, and bed frame usually fit together in a single mattress pickup, starting at $329.",
+          `Not with load-based pricing. Dump Happy charges for the space your items take up, and a mattress, box spring, and bed frame usually fit together in a single mattress pickup, starting at ${fp(MATTRESS_PICKUP_PRICE)}.`,
       },
     ],
   },
@@ -1612,7 +1612,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     title: "Where to Get Rid of a Mattress in Los Angeles (and Where You Can't Dump One)",
     metaTitle: "Where to Get Rid of a Mattress in Los Angeles | Dump Happy",
     metaDescription:
-      "Where can I get rid of a mattress in LA? Right from your bedroom. Dump Happy carries it out and recycles it from $329. No truck, no city wait, no dumping fines.",
+      `Where can I get rid of a mattress in LA? Right from your bedroom. Dump Happy carries it out and recycles it from ${fp(MATTRESS_PICKUP_PRICE)}. No truck, no city wait, no dumping fines.`,
     targetKeyword: "where to get rid of mattress",
     category: "Guides",
     summary:
@@ -1623,12 +1623,12 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     relatedLocations: [],
     imageAlt: "Used mattress being carried out of a Los Angeles apartment for recycling",
     quickAnswer:
-      "The easiest place to get rid of a mattress in Los Angeles is right where it is. Book Dump Happy and our crew carries it out of any room and routes it to a California mattress recycler, starting at $329. You don't need a truck, a drop-off site, or a city appointment, and you avoid illegal dumping fines of up to $10,000.",
+      `The easiest place to get rid of a mattress in Los Angeles is right where it is. Book Dump Happy and our crew carries it out of any room and routes it to a California mattress recycler, starting at ${fp(MATTRESS_PICKUP_PRICE)}. You don't need a truck, a drop-off site, or a city appointment, and you avoid illegal dumping fines of up to $10,000.`,
     faqs: [
       {
         question: "Where can I get rid of a mattress in Los Angeles?",
         answer:
-          "From your bedroom. Book Dump Happy and our crew carries the mattress out, hauls it away, and routes it to a California mattress recycler, starting at $329. Call (424) 356-4141 for a free quote.",
+          `From your bedroom. Book Dump Happy and our crew carries the mattress out, hauls it away, and routes it to a California mattress recycler, starting at ${fp(MATTRESS_PICKUP_PRICE)}. Call (424) 356-4141 for a free quote.`,
       },
       {
         question: "Where can I dump a mattress?",

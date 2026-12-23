@@ -1,3 +1,4 @@
+import { MATTRESS_PICKUP_PRICE, formatPrice } from "@/lib/data/pricing";
 import Link from "next/link";
 
 export default function BedBugMattressDisposalBody() {
@@ -5,7 +6,7 @@ export default function BedBugMattressDisposalBody() {
     <>
       <p>
         To get rid of a mattress with bed bugs, seal it in plastic, label it, and book Dump Happy
-        to carry it out and haul it away, starting at $329. Our crew loads it separately so it
+        to carry it out and haul it away, starting at {formatPrice(MATTRESS_PICKUP_PRICE)}. Our crew loads it separately so it
         never sits in a hallway or on the curb, which is how bed bugs spread.
       </p>
       <p>

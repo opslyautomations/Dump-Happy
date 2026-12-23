@@ -1,3 +1,4 @@
+import { MATTRESS_PICKUP_PRICE, formatPrice } from "@/lib/data/pricing";
 import Link from "next/link";
 
 export default function MattressDisposalCaliforniaBody() {
@@ -6,7 +7,7 @@ export default function MattressDisposalCaliforniaBody() {
       <p>
         In California, an old mattress is supposed to be recycled, not thrown in the trash. In Los
         Angeles, the easiest way to do that is to book Dump Happy: we carry the mattress out of any
-        room and route it to a California mattress recycler, starting at $329.
+        room and route it to a California mattress recycler, starting at {formatPrice(MATTRESS_PICKUP_PRICE)}.
       </p>
       <p>
         Call <a href="tel:+14243564141">(424) 356-4141</a> or{" "}
@@ -61,7 +62,7 @@ export default function MattressDisposalCaliforniaBody() {
 
       <h2>What does mattress disposal cost?</h2>
       <p>
-        With Dump Happy, mattress pickup starts at $329 and usually fits a mattress, box spring, and
+        With Dump Happy, mattress pickup starts at {formatPrice(MATTRESS_PICKUP_PRICE)} and usually fits a mattress, box spring, and
         frame. Larger jobs move up to a quarter load (from $454), half load (from $624), 3/4 load
         (from $794), or full 16ft trailer (from $964). See{" "}
         <Link href="/pricing">pricing</Link> and{" "}

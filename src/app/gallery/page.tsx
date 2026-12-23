@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Image from "next/image";
-import { buildMetadata, breadcrumbJsonLd } from "@/lib/seo";
+import { buildMetadata, breadcrumbJsonLd, jobPhotoJsonLd } from "@/lib/seo";
 import { JsonLd } from "@/components/JsonLd";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { CTABand } from "@/components/CTABand";
@@ -11,7 +11,7 @@ import { BEFORE_AFTER_PAIRS, GALLERY_PHOTOS } from "@/lib/data/gallery";
 export const metadata: Metadata = buildMetadata({
   title: "Before & After Gallery | Dump Happy",
   description:
-    "See before-and-after junk removal and clean-out photos from Dump Happy jobs across Los Angeles — garages, yards, and full property clear-outs.",
+    "See before-and-after photos from real Dump Happy jobs across Los Angeles: hoarding clean-outs, whole-room and kitchen clear-outs, commercial jobs, furniture removal, garages, and yards.",
   path: "/gallery",
 });
 
@@ -19,17 +19,25 @@ export default function GalleryPage() {
   return (
     <>
       <JsonLd
-        data={breadcrumbJsonLd([
-          { name: "Home", path: "/" },
-          { name: "Gallery", path: "/gallery" },
-        ])}
+        data={[
+          breadcrumbJsonLd([
+            { name: "Home", path: "/" },
+            { name: "Gallery", path: "/gallery" },
+          ]),
+          ...BEFORE_AFTER_PAIRS.filter((pair) => pair.before.location).flatMap((pair) => [
+            jobPhotoJsonLd({ ...pair.before, title: `${pair.title} (before)` }),
+            jobPhotoJsonLd({ ...pair.after, title: `${pair.title} (after)` }),
+          ]),
+        ]}
       />
       <Breadcrumbs items={[{ name: "Home", path: "/" }, { name: "Gallery", path: "/gallery" }]} />
 
       <PageIntro eyebrow="Our work" title="Before & After Gallery">
         <p>
-          Real jobs from across Los Angeles — garages reclaimed, yards
-          cleared, and truckloads hauled to legal, certified disposal.
+          Real jobs from across Los Angeles, photographed on site: hoarder
+          rooms, packed living rooms and kitchens, commercial spaces, garages,
+          and yards, all cleared in one visit and hauled to legal, certified
+          disposal.
         </p>
       </PageIntro>
 
@@ -43,6 +51,14 @@ export default function GalleryPage() {
               <Reveal key={pair.key} delay={(i % 2) * 120} className="h-full">
                 <div className="h-full rounded-3xl border border-black/5 bg-white p-5 shadow-sm transition duration-500 hover:-translate-y-1 hover:shadow-xl sm:p-6">
                   <h3 className="font-display text-xl font-bold tracking-tight text-brand-black">{pair.title}</h3>
+                  {pair.before.location && (
+                    <p className="mt-1 text-sm text-brand-slate">
+                      {pair.before.location.neighborhood === pair.before.location.city
+                        ? pair.before.location.city
+                        : `${pair.before.location.neighborhood}, ${pair.before.location.city}`}
+                      , CA
+                    </p>
+                  )}
                   <div className="mt-5 grid grid-cols-2 gap-3">
                     <div>
                       <div className="overflow-hidden rounded-2xl">

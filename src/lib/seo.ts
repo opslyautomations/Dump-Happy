@@ -117,7 +117,7 @@ export function organizationJsonLd() {
       caption: SITE.name,
     },
     image: { "@id": ENTITY_IDS.logo },
-    founder: { "@type": "Person", name: SITE.owner },
+    founder: { "@type": "Person", name: SITE.ownerFullName, url: `${SITE.url}/about` },
     contactPoint: {
       "@type": "ContactPoint",
       telephone: SITE.phoneRaw,
@@ -127,7 +127,7 @@ export function organizationJsonLd() {
       availableLanguage: ["English"],
     },
     knowsAbout: KNOWS_ABOUT,
-    sameAs: [SITE.gbpUrl],
+    sameAs: [SITE.gbpUrl, SITE.yelpUrl],
   };
 }
 
@@ -148,7 +148,8 @@ export function localBusinessJsonLd(opts: {
   areaServed?: string | string[];
   aggregateRating?: { ratingValue: number; reviewCount: number };
 } = {}) {
-  const reviews = opts.aggregateRating ? getReviews("general") : [];
+  // Only complete reviews go in as Review schema; excerpts still count toward the rating.
+  const reviews = opts.aggregateRating ? getReviews("general").filter((r) => !r.excerpt) : [];
   return {
     "@context": "https://schema.org",
     "@type": "LocalBusiness",
@@ -167,7 +168,7 @@ export function localBusinessJsonLd(opts: {
     priceRange: "$$",
     currenciesAccepted: "USD",
     knowsAbout: KNOWS_ABOUT,
-    sameAs: [SITE.gbpUrl],
+    sameAs: [SITE.gbpUrl, SITE.yelpUrl],
     openingHoursSpecification: [
       {
         "@type": "OpeningHoursSpecification",
@@ -258,6 +259,7 @@ export function localBusinessJsonLd(opts: {
             author: { "@type": "Person", name: r.reviewerName },
             reviewRating: { "@type": "Rating", ratingValue: r.rating, bestRating: 5 },
             reviewBody: r.text,
+            ...(r.date ? { datePublished: r.date } : {}),
             publisher: { "@type": "Organization", name: "Google" },
           })),
         }
@@ -361,6 +363,55 @@ export function blogPostingJsonLd(opts: {
       name: SITE.name,
       logo: { "@type": "ImageObject", url: LOGO_URL },
     },
+  };
+}
+
+// Dump Happy's own job photos. Location is city/neighborhood only, on purpose:
+// these are customers' homes, so no coordinates or addresses.
+export function jobPhotoJsonLd(photo: {
+  src: string;
+  alt: string;
+  title: string;
+  width: number;
+  height: number;
+  location?: { neighborhood: string; city: string };
+  dateTaken?: string;
+}) {
+  const place = photo.location
+    ? photo.location.neighborhood === photo.location.city
+      ? `${photo.location.city}, CA`
+      : `${photo.location.neighborhood}, ${photo.location.city}, CA`
+    : undefined;
+  return {
+    "@context": "https://schema.org",
+    "@type": "ImageObject",
+    contentUrl: `${SITE.url}${photo.src}`,
+    url: `${SITE.url}${photo.src}`,
+    name: photo.title,
+    caption: photo.alt,
+    description: photo.alt,
+    width: photo.width,
+    height: photo.height,
+    encodingFormat: "image/jpeg",
+    ...(photo.dateTaken ? { dateCreated: photo.dateTaken } : {}),
+    creator: { "@id": ENTITY_IDS.business },
+    copyrightHolder: { "@id": ENTITY_IDS.business },
+    creditText: SITE.name,
+    copyrightNotice: `© 2026 ${SITE.name}`,
+    ...(place
+      ? {
+          contentLocation: {
+            "@type": "Place",
+            name: place,
+            address: {
+              "@type": "PostalAddress",
+              addressLocality: photo.location!.city,
+              addressRegion: "CA",
+              addressCountry: "US",
+            },
+          },
+        }
+      : {}),
   };
 }
 
