@@ -6,11 +6,11 @@ export default function HowToPrepGarageCleanoutBody() {
       <p>
         The best garage clean-out tip is the simplest: set aside what you&apos;re keeping, snap a
         few photos, and book Dump Happy. Our crew does the sorting, hauling, and disposal in one
-        visit, from $454.
+        visit.
       </p>
       <p>
         Call (424) 356-4141 or <Link href="/contact">get a free quote</Link> for a{" "}
-        <Link href="/services/garage-cleanout">garage clean-out</Link>, and see load tiers on our{" "}
+        <Link href="/services/garage-cleanout">garage clean-out</Link>, and see how we price jobs on our{" "}
         <Link href="/pricing">pricing page</Link>. A little prep makes the job faster and the
         quote more accurate, without pre-sorting the entire garage yourself.
       </p>
@@ -36,7 +36,7 @@ export default function HowToPrepGarageCleanoutBody() {
         No. What helps is a clear walking path from the garage to the driveway or street. Move the
         bike out of the doorway, fold up the stray ladder, clear anything that would slow down the
         hauling. A clear path means more of the visit goes to loading the truck instead of working
-        around obstacles.
+        around obstacles. Time and access are both part of how we quote, so it helps.
       </p>
 
       <h3>A quick safety pass helps too</h3>

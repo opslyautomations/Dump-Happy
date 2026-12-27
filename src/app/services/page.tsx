@@ -28,7 +28,7 @@ export default function ServicesIndexPage() {
 
       <PageIntro eyebrow="Services" title="Junk Removal Services in Los Angeles">
         <p>
-          Load-based pricing, upfront quotes, and legal disposal — every time.
+          Free quotes, fair pricing, and legal disposal, every time.
           Explore our full range of hauling and clean-out services below.
         </p>
       </PageIntro>

@@ -4,9 +4,9 @@ export default function HowToChooseJunkRemovalCompanyBody() {
   return (
     <>
       <p>
-        To choose a junk removal company in Los Angeles, ask how they price, whether the quote is
-        firm before loading, where your items go, and whether they do all the lifting. Dump Happy
-        answers all eight questions below up front, with posted load tiers starting at $454.
+        To choose a junk removal company in Los Angeles, ask how they price, whether you get the
+        price before loading, where your items go, and whether they do all the lifting. Dump Happy
+        answers all eight questions below up front.
       </p>
       <p>
         The cheapest quote isn&apos;t always the cheapest outcome. These eight questions separate a
@@ -20,15 +20,15 @@ export default function HowToChooseJunkRemovalCompanyBody() {
 
       <h2>1. How do you price the job?</h2>
       <p>
-        Look for clear pricing by volume: how much of the truck your items fill. Be wary of vague
-        hourly pricing with no estimate of total hours. Dump Happy uses
-        published load tiers, which you can see on our <Link href="/pricing">pricing page</Link>,
-        and our guide to{" "}
+        Look for a company that can tell you what goes into the price. Be wary of vague hourly
+        pricing with no estimate of total hours. Dump Happy quotes every job on four things:
+        weight, crew size, accessibility (stairs, distance, parking), and time. Our{" "}
+        <Link href="/pricing">pricing page</Link> shows how they work together, and our guide to{" "}
         <Link href="/blog/junk-removal-cost-los-angeles">junk removal costs in LA</Link> explains
         what drives the number.
       </p>
 
-      <h2>2. Is the quote firm before you start loading?</h2>
+      <h2>2. Do I get the price before you start loading?</h2>
       <p>
         You should know the price before anything goes in the truck, not after. Ask what happens if
         the job turns out smaller or larger than expected. A good answer: if it&apos;s smaller, you
@@ -68,8 +68,8 @@ export default function HowToChooseJunkRemovalCompanyBody() {
       <h2>6. Do you do the lifting, from anywhere in the house?</h2>
       <p>
         Full-service junk removal means the crew carries items from wherever they are: attic,
-        garage, upstairs bedroom, backyard. Confirm stairs and long carries are included, and ask
-        whether they sweep up after themselves. Dump Happy&apos;s crew carries from any room or
+        garage, upstairs bedroom, backyard. Mention stairs and long carries when you ask for a
+        quote, and ask whether they sweep up after themselves. Dump Happy&apos;s crew carries from any room or
         floor and sweeps up when the space is clear.
       </p>
 

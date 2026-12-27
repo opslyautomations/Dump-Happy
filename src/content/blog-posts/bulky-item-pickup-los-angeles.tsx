@@ -7,7 +7,7 @@ export default function BulkyItemPickupLosAngelesBody() {
         To book a bulky item pickup in Los Angeles, call Dump Happy at (424) 356-4141 or{" "}
         <Link href="/contact">request a free quote</Link> online with a few photos. Our crew
         carries couches, mattresses, appliances, and other large items out of any room and hauls
-        them away, starting at $454 for a quarter load.
+        them away. Every job gets a free quote before we start.
       </p>
       <p>
         You don&apos;t have to drag anything to the curb or wait for a set collection day. This
@@ -32,8 +32,8 @@ export default function BulkyItemPickupLosAngelesBody() {
           tight parking so the right crew shows up.
         </li>
         <li>
-          <strong>Get your price.</strong> We place the job in a load tier and give you a firm
-          price before anything is lifted.
+          <strong>Get your quote.</strong> We price the job on weight, crew size, access, and time,
+          and you get your quote before anything is lifted.
         </li>
         <li>
           <strong>Pick a time.</strong> We&apos;re open 10am to 8pm, seven days a week, with
@@ -124,43 +124,31 @@ export default function BulkyItemPickupLosAngelesBody() {
 
       <h2>How much does bulky item pickup cost in Los Angeles?</h2>
       <p>
-        Dump Happy prices by how much truck space your items fill, not by the hour. Labor,
-        loading, hauling, and disposal are included.
+        Every bulky item pickup is quoted on its own. Labor, loading, hauling, and disposal are
+        included. Four things set the price:
       </p>
-      <table>
-        <thead>
-          <tr>
-            <th>Load size</th>
-            <th>Starting price</th>
-            <th>Typical bulky item pickup</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td>Quarter load</td>
-            <td>$454</td>
-            <td>A room&apos;s worth of furniture</td>
-          </tr>
-          <tr>
-            <td>Half load</td>
-            <td>$624</td>
-            <td>Several rooms or a garage corner</td>
-          </tr>
-          <tr>
-            <td>3/4 load</td>
-            <td>$794</td>
-            <td>A packed garage or move-out</td>
-          </tr>
-          <tr>
-            <td>Full load (16ft trailer)</td>
-            <td>$964</td>
-            <td>A whole-home clean-out</td>
-          </tr>
-        </tbody>
-      </table>
+      <ul>
+        <li>
+          <strong>Weight.</strong> A fridge, a treadmill, or a solid wood dresser weighs a lot more
+          than a futon or a few chairs.
+        </li>
+        <li>
+          <strong>Crew size.</strong> A sectional or a sleeper sofa may need an extra person to
+          carry safely.
+        </li>
+        <li>
+          <strong>Accessibility.</strong> Stairs, a long walk to the truck, or no parking nearby
+          add work.
+        </li>
+        <li>
+          <strong>Time.</strong> One couch by the front door is quick. A full room upstairs takes
+          longer.
+        </li>
+      </ul>
       <p>
-        Because you pay for space, adding a few more items to the same visit often costs little
-        or nothing extra. Full details are on our <Link href="/pricing">pricing page</Link> and in{" "}
+        Since the crew is already there, adding a few more items to the same visit usually costs
+        less than booking a second trip. Full details are on our{" "}
+        <Link href="/pricing">pricing page</Link> and in{" "}
         <Link href="/blog/junk-removal-cost-los-angeles">
           how much junk removal costs in Los Angeles
         </Link>

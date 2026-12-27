@@ -5,74 +5,63 @@ export default function CheapestWayToGetRidOfJunkLosAngelesBody() {
     <>
       <p>
         The cheapest way to get rid of junk in Los Angeles is to gather everything into one Dump
-        Happy visit at the right load tier. You pay once for the truck space you use, starting at
-        $454, with labor, hauling, and disposal included: no truck rental, no repeat trips, and no
-        fines.
+        Happy visit. You get one quote for the whole job, with labor, hauling, and disposal
+        included: no truck rental, no repeat trips, and no fines.
       </p>
       <p>
         The price on the receipt isn&apos;t the only cost. Below is how to get the lowest real
-        total for your junk, and how to make sure you land in the smallest tier that fits.
+        total for your junk, and what pushes the price up or down.
       </p>
       <p>
-        <strong>Want your price?</strong> Call (424) 356-4141 or{" "}
+        <strong>Want your quote?</strong> Call (424) 356-4141 or{" "}
         <Link href="/contact">get a free quote</Link> with a few photos.
       </p>
 
       <h2>What is the cheapest way to remove junk?</h2>
       <p>
-        The cheapest way to remove junk is a single, well-planned pickup. Because Dump Happy prices
-        by how much truck space your items fill, the per-item cost drops as you combine more into
-        one visit. A couch alone and a couch plus a mattress, two chairs, and a stack of boxes can
-        land in the same quarter-load tier.
+        The cheapest way to remove junk is a single, well-planned pickup. The crew drives out and
+        sets up once, so a couch plus a mattress, two chairs, and a stack of boxes in one visit
+        costs less per item than the couch alone.
       </p>
 
-      <h2>How much does each load tier cost?</h2>
-      <table>
-        <thead>
-          <tr>
-            <th>Load size</th>
-            <th>Starting price</th>
-            <th>Typical job</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td>Quarter load</td>
-            <td>$454</td>
-            <td>A small room</td>
-          </tr>
-          <tr>
-            <td>Half load</td>
-            <td>$624</td>
-            <td>A garage corner or two rooms</td>
-          </tr>
-          <tr>
-            <td>3/4 load</td>
-            <td>$794</td>
-            <td>A packed garage</td>
-          </tr>
-          <tr>
-            <td>Full load (16ft trailer)</td>
-            <td>$964</td>
-            <td>A whole-property clean-out</td>
-          </tr>
-        </tbody>
-      </table>
+      <h2>How much does junk removal cost with Dump Happy?</h2>
       <p>
-        Every tier includes the crew, carrying items out from any room, loading, hauling, and
-        disposal fees. See our <Link href="/pricing">pricing page</Link> and{" "}
+        It depends on the job. We don&apos;t use a price list. Every job is quoted on four things:
+      </p>
+      <ul>
+        <li>
+          <strong>Weight.</strong> Heavy stuff like concrete, dirt, appliances, and solid wood
+          furniture costs more to haul and dump than light stuff like boxes and cushions.
+        </li>
+        <li>
+          <strong>Crew size.</strong> One person can carry bags. A piano or a sectional needs
+          more hands.
+        </li>
+        <li>
+          <strong>Accessibility.</strong> A ground-floor garage next to the driveway is easy. A
+          third-floor walk-up with street parking a block away takes more work.
+        </li>
+        <li>
+          <strong>Time.</strong> How long it takes to carry everything out, load it, and sweep up.
+        </li>
+      </ul>
+      <p>
+        Light items, easy access, and a short job keep the price down. Heavy items, stairs, long
+        carries, and big jobs push it up. Every quote includes the crew, carrying items out from
+        any room, loading, hauling, and disposal fees, and the quote is free. See our{" "}
+        <Link href="/pricing">pricing page</Link> and{" "}
         <Link href="/blog/junk-removal-cost-los-angeles">LA junk removal cost guide</Link>.
       </p>
 
       <h2>Why is one visit cheaper than several small pickups?</h2>
       <p>
-        Each pickup is priced by the space it fills, and every tier has a starting price. Splitting
-        a job into three small pickups means paying three separate minimums. Combining it into
-        one visit means you pay for the space once, at the tier that fits.
+        Every trip means the crew drives out, parks, sets up, and drives to the dump. Splitting a
+        job into three small pickups means paying for that three times. Combining it into one
+        visit means you pay for it once.
       </p>
       <p>
         If you&apos;re planning to clear a room now and the garage later, ask for a combined quote
-        first. It&apos;s often the same tier or one step up, not double.
+        first. It usually costs less than two separate trips.
       </p>
 
       <h2>What hidden costs does one Dump Happy visit avoid?</h2>
@@ -82,8 +71,8 @@ export default function CheapestWayToGetRidOfJunkLosAngelesBody() {
           or gas.
         </li>
         <li>
-          <strong>No disposal fees on top.</strong> Recycling and disposal are built into the load
-          price.
+          <strong>No disposal fees on top.</strong> Recycling and disposal are built into your
+          quote.
         </li>
         <li>
           <strong>No lost weekend.</strong> The crew does the loading while you get on with your
@@ -126,7 +115,7 @@ export default function CheapestWayToGetRidOfJunkLosAngelesBody() {
         </li>
       </ul>
       <p>
-        One Dump Happy visit is a single known price, with no waiting, no lifting, and nothing
+        One Dump Happy visit is a single quote you see before we start, with no waiting, no lifting, and nothing
         left on the curb with your name on it.
       </p>
 
@@ -137,16 +126,16 @@ export default function CheapestWayToGetRidOfJunkLosAngelesBody() {
           whole job into one booking.
         </li>
         <li>
-          <strong>Send clear photos.</strong> An accurate tier up front means no surprises on
-          pickup day.
+          <strong>Send clear photos.</strong> Good photos mean an accurate quote and no surprises
+          on pickup day.
         </li>
         <li>
           <strong>Mention access.</strong> Tell us about stairs, elevators, or long carries so the
           quote holds.
         </li>
         <li>
-          <strong>Add the small stuff.</strong> Boxes, bags, and broken odds and ends fill gaps in
-          the truck and often cost little or nothing extra.
+          <strong>Add the small stuff.</strong> Boxes, bags, and broken odds and ends are quick to
+          carry once the crew is there, and cost less than a second trip later.
         </li>
         <li>
           <strong>Skip the too-good-to-be-true quote.</strong> A hauler who skips disposal fees is
@@ -171,7 +160,7 @@ export default function CheapestWayToGetRidOfJunkLosAngelesBody() {
       <h2>Is junk removal worth it?</h2>
       <p>
         Yes, once you count the real cost of the alternative: your time, your back, and the risk of
-        a fine. One Dump Happy visit at the right tier is a single, known price for the whole job.
+        a fine. One Dump Happy visit is a single quote for the whole job, given before we start.
         We serve the Westside, South Bay, and Central LA, including{" "}
         <Link href="/locations/culver-city">Culver City</Link> and{" "}
         <Link href="/locations/mid-city">Mid-City</Link>, open 10am to 8pm, seven days a week. See

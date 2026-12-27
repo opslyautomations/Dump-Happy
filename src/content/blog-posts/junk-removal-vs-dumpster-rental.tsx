@@ -6,7 +6,7 @@ export default function JunkRemovalVsDumpsterRentalBody() {
       <p>
         For most Los Angeles clean-outs and remodel debris, booking a junk removal crew beats
         renting a dumpster: Dump Happy does all the lifting, needs no parking spot or permit, and
-        clears the job in one visit, starting at $454. With a dumpster, you still do every bit of
+        clears the job in one visit. With a dumpster, you still do every bit of
         the loading yourself.
       </p>
       <p>
@@ -50,7 +50,7 @@ export default function JunkRemovalVsDumpsterRentalBody() {
           </tr>
           <tr>
             <td>Pricing</td>
-            <td>Pay only for the space you fill, from $454</td>
+            <td>Quoted on weight, crew size, access, and time, before loading</td>
             <td>Pay for the container, full or not</td>
           </tr>
           <tr>
@@ -63,18 +63,33 @@ export default function JunkRemovalVsDumpsterRentalBody() {
 
       <h2>Is junk removal cheaper than a dumpster?</h2>
       <p>
-        Often, yes, once you count what you&apos;re actually paying for. With Dump Happy you pay
-        for the truck space your items fill, with labor, hauling, and disposal included:
+        It can be, once you count what you&apos;re actually paying for. A dumpster rental covers
+        the container and the haul. The labor of filling it is all yours, and a half-full
+        container still costs the full rental.
+      </p>
+      <p>
+        Dump Happy quotes every job individually, with labor, hauling, and disposal included. The
+        price depends on four things:
       </p>
       <ul>
-        <li>Quarter load: $454</li>
-        <li>Half load: $624</li>
-        <li>3/4 load: $794</li>
-        <li>Full load (16ft trailer): $964</li>
+        <li>
+          <strong>Weight:</strong> a garage of boxes is light. Tile, drywall, and old appliances
+          are heavy.
+        </li>
+        <li>
+          <strong>Crew size:</strong> how many people it takes to move everything safely.
+        </li>
+        <li>
+          <strong>Accessibility:</strong> stairs, long carries, and how close the truck can park.
+        </li>
+        <li>
+          <strong>Time:</strong> how long the crew is on site.
+        </li>
       </ul>
       <p>
-        A half-full container still costs the full rental, and the labor of filling it is all
-        yours. See our <Link href="/pricing">pricing page</Link> and{" "}
+        For a few big items or a one-day clear-out, a crew often makes more sense than paying for
+        a bin and doing the work yourself. Call or text for a free quote and compare it to a
+        dumpster rental for your job. See our <Link href="/pricing">pricing page</Link> and{" "}
         <Link href="/blog/junk-removal-cost-los-angeles">
           how much junk removal costs in Los Angeles
         </Link>
@@ -122,8 +137,8 @@ export default function JunkRemovalVsDumpsterRentalBody() {
       <h2>Questions to answer before you book</h2>
       <h3>What&apos;s coming out, and from where?</h3>
       <p>
-        Photos of the items and the space, plus a heads-up about stairs or long carries, let us
-        place the job in the right tier before the truck leaves.
+        Photos of the items and the space, plus a heads-up about heavy items, stairs, long
+        carries, or parking, let us give you an accurate quote before the truck leaves.
       </p>
       <h3>When do you need it gone?</h3>
       <p>

@@ -9,11 +9,11 @@ export default function TenantLeftBelongingsCaliforniaBody() {
       <p>
         If a tenant left belongings behind in California, give the required written notice, wait
         out the 15- or 18-day claim period, and then book Dump Happy to clear the unit in one
-        visit. We sort, donate what&apos;s usable, and haul the rest, from $454.
+        visit. We sort, donate what&apos;s usable, and haul the rest.
       </p>
       <p>
         Call (424) 356-4141 or <Link href="/contact">get a free quote</Link> for{" "}
-        <Link href="/services/junk-removal">junk removal</Link>, and see load tiers on our{" "}
+        <Link href="/services/junk-removal">junk removal</Link>, and see how we price jobs on our{" "}
         <Link href="/pricing">pricing page</Link>. Skipping the legal process can expose a
         landlord to liability, so here&apos;s how tenant abandoned property rules work in
         California under Civil Code sections 1980 through 1991.
@@ -96,8 +96,9 @@ export default function TenantLeftBelongingsCaliforniaBody() {
         disposal. Our{" "}
         <Link href="/services/junk-removal">junk removal</Link> and{" "}
         <Link href="/services/estate-cleanout">property clean-out</Link> services handle exactly
-        this for property managers across Los Angeles, and pricing is by load, so you know the cost
-        before we start. See <Link href="/pricing">our pricing</Link>.
+        this for property managers across Los Angeles. The price depends on weight, crew size,
+        access, and time, and you get your quote before we start. See{" "}
+        <Link href="/pricing">how our pricing works</Link>.
       </p>
       <p>
         What you should never do is move a former tenant&apos;s things to the curb or the alley.

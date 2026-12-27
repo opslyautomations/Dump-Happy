@@ -1,4 +1,3 @@
-import { MATTRESS_PICKUP_PRICE, formatPrice } from "@/lib/data/pricing";
 import Link from "next/link";
 
 export default function BoxSpringBedFrameDisposalLosAngelesBody() {
@@ -6,7 +5,7 @@ export default function BoxSpringBedFrameDisposalLosAngelesBody() {
     <>
       <p>
         The simplest way to handle box spring disposal in Los Angeles is to book Dump Happy: we
-        carry out the box spring, bed frame, headboard, and mattress in one visit, from {formatPrice(MATTRESS_PICKUP_PRICE)}.
+        carry out the box spring, bed frame, headboard, and mattress in one visit.
         Box springs go to a California mattress recycler, and frames are donated or
         recycled where we can.
       </p>
@@ -111,10 +110,11 @@ export default function BoxSpringBedFrameDisposalLosAngelesBody() {
 
       <h2>How much does it cost to haul away a box spring and bed frame?</h2>
       <p>
-        With Dump Happy, you pay for the space your items take up, not per piece. A mattress, box
-        spring, and bed frame usually fit together in one mattress pickup, from {formatPrice(MATTRESS_PICKUP_PRICE)}. Clearing
-        several bedrooms or adding dressers and nightstands moves you up to a quarter load (from
-        $454) or larger. You&apos;ll get a firm price before anything is lifted. See our{" "}
+        It depends on the job. Dump Happy quotes on weight, crew size, accessibility, and time. A
+        mattress, box spring, and bed frame from a ground-floor bedroom is a quick job for a small
+        crew. A heavy metal or solid wood frame, a third-floor walk-up, or a long carry from the
+        parking spot takes more. Clearing several bedrooms or adding dressers and nightstands adds
+        weight and time. You&apos;ll get your quote before anything is lifted. See our{" "}
         <Link href="/pricing">pricing page</Link> or{" "}
         <Link href="/blog/mattress-removal-cost-los-angeles">
           what mattress removal costs in LA

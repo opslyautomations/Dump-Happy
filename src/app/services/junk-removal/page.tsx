@@ -23,7 +23,7 @@ import { ProcessSteps } from "@/components/page-sections/ProcessSteps";
 export const metadata: Metadata = buildMetadata({
   title: "Junk Removal in Los Angeles | Dump Happy Hauling",
   description:
-    "Full-service junk removal across Los Angeles. We do the lifting, with load-based pricing, same-week pickup, and legal disposal. Get a free quote.",
+    "Full-service junk removal across Los Angeles. We do the lifting, with same-week pickup and legal disposal. Get a free quote.",
   path: "/services/junk-removal",
 });
 
@@ -38,7 +38,7 @@ const intro = `When clutter outgrows your space, Dump Happy clears it — a sing
 const steps = [
   {
     title: "Tell us what's going.",
-    body: "Send photos or point during a walkthrough. We give you a firm, load-based quote up front — the price is set before any lifting starts.",
+    body: "Send photos or point during a walkthrough. We give you a free quote up front, before any lifting starts.",
   },
   {
     title: "We haul it.",
@@ -50,7 +50,7 @@ const steps = [
   },
 ];
 
-const pricingExplainer = `Junk removal here is priced by volume — how much space your stuff takes in the truck — not by the hour. That keeps it predictable. Dump Happy's tiers run from a quarter load (≈3.5 cubic yards — a couch, a fridge, or a few bulky items) up through half, three-quarter, and full load (≈14 cubic yards). You approve the tier before we lift anything, and if the load turns out smaller than quoted, you pay the smaller tier. Free quote, no hidden fees — exactly what the "no surprises" promise means.`;
+const pricingExplainer = `Every job is quoted individually on four things: weight, crew size, accessibility (stairs, distance to the truck, parking), and time. A couch from a ground-floor living room is a quick job; a full apartment down three flights with street parking takes more crew and more time. Labor, hauling, donation, recycling, legal disposal, and sweep-up are all included. You get the price before we lift anything, and quotes are free. No hidden fees, no surprises.`;
 
 const whatWeTake = `Furniture, appliances, mattresses, e-waste, garage and yard clutter, construction and remodel debris, hot tubs, estate and property clean-out contents, and general household junk. If it's bulky, heavy, or just in the way, it's probably a yes — ask.`;
 
@@ -69,7 +69,7 @@ const faqs: FaqItem[] = [
   {
     question: "How much does junk removal cost in Los Angeles?",
     answer:
-      "Pricing is based on how much room your items take in the truck, not the hour. Dump Happy uses set tiers — quarter, half, three-quarter, and full load — and gives you a firm quote before any lifting. If the load ends up smaller than quoted, you pay the lower tier. Ask for a free estimate with a couple of photos.",
+      "Dump Happy quotes every job individually on four things: weight, crew size, accessibility (stairs, distance to the truck, parking), and time. Labor, hauling, donation, recycling, legal disposal, and sweep-up are included. Call or text (424) 356-4141 with a couple of photos for a free quote, and you get the price before any lifting starts.",
   },
   {
     question: "Do I have to move everything to the curb first?",
@@ -84,7 +84,7 @@ const faqs: FaqItem[] = [
   {
     question: "How do I get rid of a couch, mattress, TV, or old fridge?",
     answer:
-      "Book one pickup and we handle all of it. Each item has its own rules — mattresses go to California mattress recyclers, TVs are hazardous e-waste, and fridges need certified refrigerant recovery — and we route every piece the right way, starting at $454. No waiting on a city pickup day, no dragging things to the curb, and no illegal dumping fines.",
+      "Book one pickup and we handle all of it. Each item has its own rules — mattresses go to California mattress recyclers, TVs are hazardous e-waste, and fridges need certified refrigerant recovery — and we route every piece the right way. No waiting on a city pickup day, no dragging things to the curb, and no illegal dumping fines.",
   },
   {
     question: "What won't you take?",
@@ -109,7 +109,7 @@ const faqs: FaqItem[] = [
   {
     question: "How do I get a quote?",
     answer:
-      "Call or text (424) 356-4141 with a few photos of what needs to go, or book a quick walkthrough. You'll get a firm, load-based price before we start — no obligation, no hidden fees.",
+      "Call or text (424) 356-4141 with a few photos of what needs to go, or book a quick walkthrough. You'll get your quote before we start — no obligation, no hidden fees.",
   },
 ];
 
@@ -121,7 +121,7 @@ export default function JunkRemovalPage() {
           serviceJsonLd({
             name: "Junk Removal",
             description:
-              "Full-service, load-based junk removal for homes and properties across Los Angeles.",
+              "Full-service junk removal for homes and properties across Los Angeles, quoted free before any lifting.",
             path: "/services/junk-removal",
           }),
           faqPageJsonLd(faqs),
@@ -266,7 +266,7 @@ export default function JunkRemovalPage() {
 
       <CTABand
         heading="Ready to reclaim your space?"
-        subtext="Get a free, load-based quote today — no hidden fees, no surprises."
+        subtext="Get a free quote today — no hidden fees, no surprises."
       />
     </>
   );

@@ -5,7 +5,7 @@ export default function TvDisposalLosAngelesBody() {
     <>
       <p>
         The easiest way to dispose of an old TV in Los Angeles is to book Dump Happy: we take it
-        down, carry it out, and send it to a certified e-waste recycler, starting at $454. Flat-screen
+        down, carry it out, and send it to a certified e-waste recycler. Flat-screen
         or heavy tube TV, wall-mounted or in the garage, it never goes in the trash or a landfill.
       </p>
       <p>
@@ -41,7 +41,9 @@ export default function TvDisposalLosAngelesBody() {
       </ol>
       <p>
         TVs are part of our regular <Link href="/services/junk-removal">junk removal</Link>{" "}
-        service. See <Link href="/pricing">pricing</Link> for load tiers.
+        service. The price depends on weight, crew size, access, and time. A 40-inch flat-screen
+        is a quick carry. A 200-pound tube TV down two flights of stairs is not. See{" "}
+        <Link href="/pricing">how our pricing works</Link>.
       </p>
 
       <h2>Do you take old tube TVs?</h2>
@@ -70,7 +72,7 @@ export default function TvDisposalLosAngelesBody() {
         <li>Couches and other furniture (see <Link href="/blog/couch-removal-los-angeles">couch removal in LA</Link>)</li>
       </ul>
       <p>
-        One pickup covers all of it, and you pay by load size, not per item.
+        One pickup covers all of it, with one quote for the whole job.
       </p>
 
       <h2>Do you handle office electronics?</h2>

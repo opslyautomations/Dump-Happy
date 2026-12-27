@@ -6,7 +6,7 @@ import { Smile } from "@/components/motion/Smile";
 
 export function CTABand({
   heading = "Ready to reclaim your space?",
-  subtext = "Get a free, no-obligation load-based quote today.",
+  subtext = "Call or text for a free, no-obligation quote today.",
 }: {
   heading?: string;
   subtext?: string;

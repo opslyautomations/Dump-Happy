@@ -31,7 +31,7 @@ export const LOCATIONS_CONTENT: Record<string, LocationContent> = {
     areaServedSchema: "Santa Monica, CA",
     metaTitle: "Junk Removal in Santa Monica, CA | Dump Happy",
     metaDescription:
-      "Junk removal in Santa Monica — apartment turnovers, downsizing, and renovation debris hauled fast. Load-based pricing, free quote.",
+      "Junk removal in Santa Monica — apartment turnovers, downsizing, and renovation debris hauled fast. Free quotes, legal disposal.",
     h1: "Junk Removal in Santa Monica, CA",
     localLead:
       "Santa Monica packs high-value single-family blocks and one of the Westside's densest rental markets into a few coastal square miles — which means junk piles up fast and is a genuine pain to move out. Dump Happy hauls it from anywhere in the city: a walk-up apartment off Pico, a Sunset Park garage, a North of Montana remodel. You point, we carry, and we work around Santa Monica's permit-parking and tight-street reality.",
@@ -53,7 +53,7 @@ export const LOCATIONS_CONTENT: Record<string, LocationContent> = {
       { question: "Do you serve Ocean Park and Sunset Park?", answer: "Yes — both, along with Pico, Wilmont, Downtown, and North of Montana. Santa Monica is part of our Westside core, so we cover the whole city and reach neighboring Venice and Mar Vista quickly." },
       { question: "How fast can you get to Santa Monica?", answer: "Same-day or next-day is common here since it's central to our Westside service area. Book earlier in the day for the best shot at same-day, especially for single-item or small-load pickups." },
       { question: "Can you remove junk from an apartment with permit-only parking?", answer: "Yes. We work with Santa Monica's permit and metered-street setup all the time — from walk-ups and buildings without loading zones. Tell us the floor and parking situation when you book so we bring the right crew and plan." },
-      { question: "Can you take furniture from inside a Santa Monica walk-up?", answer: "Yes — we carry it out of any room, down the stairs, and into the truck, so you never drag a sofa down a Santa Monica stairwell or out to the curb. Pricing starts at $454 for a quarter load, quoted before we lift anything." },
+      { question: "Can you take furniture from inside a Santa Monica walk-up?", answer: "Yes — we carry it out of any room, down the stairs, and into the truck, so you never drag a sofa down a Santa Monica stairwell or out to the curb. Stairs and parking are part of the quote, so tell us the floor when you call." },
     ],
     nearby: ["venice", "brentwood", "sawtelle"],
     authorityLink: { label: "Santa Monica Chamber of Commerce", url: "https://smchamber.com/" },
@@ -65,10 +65,10 @@ export const LOCATIONS_CONTENT: Record<string, LocationContent> = {
     areaServedSchema: "Culver City, CA",
     metaTitle: "Junk Removal in Culver City, CA | Dump Happy",
     metaDescription:
-      "Junk removal in Culver City — office clear-outs, condo turnovers, and renovation debris hauled with load-based pricing. Get a free quote.",
+      "Junk removal in Culver City — office clear-outs, condo turnovers, and renovation debris hauled fast. Get a free quote.",
     h1: "Junk Removal in Culver City, CA",
     localLead:
-      "Culver City has changed fast, and clear-outs have changed with it. Between the studios, the tech offices, and a wave of condo and home renovation, Dump Happy stays busy hauling everything from a decommissioned office suite to a Fox Hills condo's worth of old furniture. Commercial or residential, we quote it by the load and clear it out clean.",
+      "Culver City has changed fast, and clear-outs have changed with it. Between the studios, the tech offices, and a wave of condo and home renovation, Dump Happy stays busy hauling everything from a decommissioned office suite to a Fox Hills condo's worth of old furniture. Commercial or residential, we quote it up front and clear it out clean.",
     localAngleHeading: "Why Culver City is its own job",
     localAngle:
       "The tech and media build-out — Apple, Amazon Studios, Sony, and more anchored here — means office decommissions, furniture swaps, and renovation debris on the commercial side, while the residential market's growth drives condo turnovers and remodels. That mix (office + condo + renovation) is specific to Culver City and shapes how we crew and schedule jobs here.",
@@ -83,10 +83,10 @@ export const LOCATIONS_CONTENT: Record<string, LocationContent> = {
     ],
     coverage: "Culver City is central to our service area — fast same-day/next-day availability.",
     faqs: [
-      { question: "Do you handle office and commercial clear-outs in Culver City?", answer: "Yes — office decommissions, furniture swaps, and post-renovation debris are common jobs here given the local tech and studio presence. We schedule around business hours and quote by volume, whether it's one suite or a full floor." },
+      { question: "Do you handle office and commercial clear-outs in Culver City?", answer: "Yes — office decommissions, furniture swaps, and post-renovation debris are common jobs here given the local tech and studio presence. We schedule around business hours and quote on weight, crew, access, and time, whether it's one suite or a full floor." },
       { question: "Do you serve Fox Hills and Downtown Culver City?", answer: "Yes — Fox Hills, Downtown, Blair Hills, Carlson Park, and Culver West, plus neighboring Palms and Del Rey. We cover the whole city and the adjacent Westside." },
       { question: "Can you take renovation and construction debris?", answer: "Yes — drywall, flooring, cabinets, and general remodel debris from Culver City homes and condos. Household hazardous waste like paint and solvents is the exception: Hazardous materials need to go to a household hazardous waste drop-off; we'll haul everything else." },
-      { question: "How is pricing set for a Culver City clear-out?", answer: "By how much space it fills in the truck — quarter load up to full load — quoted before we start. Office jobs are quoted the same way by volume, so there are no per-hour surprises." },
+      { question: "How is pricing set for a Culver City clear-out?", answer: "On four things: weight, crew size, accessibility, and time. You get the quote before we start, and office jobs are quoted the same way." },
     ],
     nearby: ["marina-del-rey", "mid-city", "westchester"],
     authorityLink: { label: "Culver City Chamber of Commerce", url: "https://www.culvercitychamber.com/" },
@@ -98,7 +98,7 @@ export const LOCATIONS_CONTENT: Record<string, LocationContent> = {
     areaServedSchema: "Beverly Hills, CA",
     metaTitle: "Junk Removal in Beverly Hills, CA | Dump Happy",
     metaDescription:
-      "Discreet junk removal and estate clean-outs in Beverly Hills — large homes handled with care. Load-based pricing, legal disposal, free quote.",
+      "Discreet junk removal and estate clean-outs in Beverly Hills — large homes handled with care. Free quotes, legal disposal.",
     h1: "Junk Removal & Estate Clean-Outs in Beverly Hills, CA",
     localLead:
       "Beverly Hills jobs are rarely one couch — they're a full estate, a decades-lived-in home being downsized, or a mansion mid-renovation. Dump Happy handles large-home clear-outs across the Flats and the canyons with care for the property and discretion for the household, hauling and disposing of everything legally, with donation prioritized for what's still valuable.",
@@ -132,7 +132,7 @@ export const LOCATIONS_CONTENT: Record<string, LocationContent> = {
     areaServedSchema: "West Hollywood, CA",
     metaTitle: "Junk Removal in West Hollywood, CA | Dump Happy",
     metaDescription:
-      "Junk removal in West Hollywood — apartment and condo turnovers and small-load pickups from tight buildings. Load-based pricing, free quote.",
+      "Junk removal in West Hollywood — apartment and condo turnovers and small-load pickups from tight buildings. Free quotes, legal disposal.",
     h1: "Junk Removal in West Hollywood, CA",
     localLead:
       "WeHo is dense, vertical, and short on parking — which makes hauling anything bulkier than a trash bag a real problem. Dump Happy clears apartments and condos across West Hollywood, from a single dresser out of a Norma Triangle walk-up to a full unit turnover off the Strip, and we do the stairs and the loading so you don't have to circle the block with a mattress.",
@@ -151,9 +151,9 @@ export const LOCATIONS_CONTENT: Record<string, LocationContent> = {
     coverage: "WeHo is inside our service area with fast same-day/next-day availability.",
     faqs: [
       { question: "Can you remove junk from a WeHo apartment with no elevator or loading zone?", answer: "Yes — that's most of what we do here. We handle stairwells, tight hallways, and street-only parking, and we bring the crew size the building calls for. Just flag the floor and access when you book." },
-      { question: "Do you take single items, not just big jobs?", answer: "Yes — a single dresser or couch fits a quarter load, and mattress pickup has its own lower price. WeHo's small units mean single-item and small-load jobs are a big part of our work here." },
+      { question: "Do you take single items, not just big jobs?", answer: "Yes. A single dresser, couch, or mattress is a quick job, and we quote it on its own. WeHo's small units mean single-item and small-load jobs are a big part of our work here." },
       { question: "Do you serve the Sunset Strip and Norma Triangle?", answer: "Yes — the Strip, Norma Triangle, WeHo West, the Design District, and East WeHo, plus neighboring Fairfax and Beverly Hills." },
-      { question: "What about a full move-out turnover?", answer: "We clear whole units for tenants, owners, and property managers — furniture, mattresses, appliances, and leftover clutter in one visit, quoted by the load. Great for turnovers between renters." },
+      { question: "What about a full move-out turnover?", answer: "We clear whole units for tenants, owners, and property managers — furniture, mattresses, appliances, and leftover clutter in one visit, with the quote given up front. Great for turnovers between renters." },
     ],
     nearby: ["beverly-hills", "mid-city"],
     authorityLink: { label: "West Hollywood Chamber of Commerce", url: "https://www.wehochamber.com/" },
@@ -165,7 +165,7 @@ export const LOCATIONS_CONTENT: Record<string, LocationContent> = {
     areaServedSchema: "Marina del Rey, CA",
     metaTitle: "Junk Removal in Marina del Rey, CA | Dump Happy",
     metaDescription:
-      "Junk removal in Marina del Rey — HOA-friendly condo clear-outs and apartment turnovers. Load-based pricing, legal disposal, free quote.",
+      "Junk removal in Marina del Rey — HOA-friendly condo clear-outs and apartment turnovers. Free quotes, legal disposal.",
     h1: "Junk Removal in Marina del Rey, CA",
     localLead:
       "Marina del Rey is condos, apartments, and boat slips — not garages and yards — so the clear-outs here run through elevators, shared corridors, and HOA rules. Dump Happy handles that: condo turnovers, downsizing, and unit clear-outs done cleanly and on the building's terms, from the harbor towers to the Silver Strand.",
@@ -198,7 +198,7 @@ export const LOCATIONS_CONTENT: Record<string, LocationContent> = {
     areaServedSchema: "Venice, Los Angeles, CA",
     metaTitle: "Junk Removal in Venice, CA | Dump Happy",
     metaDescription:
-      "Junk removal in Venice, CA — hauling from canal homes, walk-streets, and tight lots, plus rental turnovers. Load-based pricing, free quote.",
+      "Junk removal in Venice, CA — hauling from canal homes, walk-streets, and tight lots, plus rental turnovers. Free quotes, legal disposal.",
     h1: "Junk Removal in Venice, CA",
     localLead:
       "Venice is the Westside's trickiest place to haul out of — walk-streets a truck can't reach, canal homes with footbridge-only access, and lots packed tight against each other. Dump Happy knows the workarounds: we clear Abbot Kinney bungalows, Oakwood rentals, and canal-side homes, carrying loads the distance when the truck can't get to the door.",
@@ -217,7 +217,7 @@ export const LOCATIONS_CONTENT: Record<string, LocationContent> = {
     coverage: "Venice sits in our Westside core — fast same-day/next-day availability.",
     faqs: [
       { question: "My place is on a walk-street / the canals with no truck access — can you still haul it?", answer: "Yes. Limited vehicle access is normal in Venice, and we carry loads from footbridge-only canal homes and walk-street houses to where the truck can legally park. Mention the access when you book so we plan the crew and route." },
-      { question: "Do you handle short-term-rental and apartment turnovers?", answer: "Yes — Venice's rental and STR turnover is steady, and we clear units of leftover furniture, mattresses, and clutter between guests or tenants, quoted by the load." },
+      { question: "Do you handle short-term-rental and apartment turnovers?", answer: "Yes — Venice's rental and STR turnover is steady, and we clear units of leftover furniture, mattresses, and clutter between guests or tenants, quoted up front." },
       { question: "Do you serve Abbot Kinney and Oakwood?", answer: "Yes — Abbot Kinney, Oakwood, the canals, the peninsula, and the Rose Ave corridor, plus neighboring Santa Monica and Marina del Rey." },
       { question: "How fast can you reach Venice?", answer: "Same-day or next-day is common since Venice is central to our Westside area. Book earlier in the day for same-day, especially for smaller loads." },
     ],
@@ -264,7 +264,7 @@ export const LOCATIONS_CONTENT: Record<string, LocationContent> = {
     areaServedSchema: "Brentwood, Los Angeles, CA",
     metaTitle: "Junk Removal in Brentwood, CA | Dump Happy",
     metaDescription:
-      "Junk removal and estate clean-outs in Brentwood — large homes and canyon properties handled with care. Load-based pricing, free quote.",
+      "Junk removal and estate clean-outs in Brentwood — large homes and canyon properties handled with care. Free quotes, legal disposal.",
     h1: "Junk Removal & Estate Clean-Outs in Brentwood, Los Angeles",
     localLead:
       "Brentwood clear-outs mean large homes — hillside properties up Mandeville Canyon, family homes in Brentwood Glen, estates being downsized or sold. Dump Happy handles the scale and the access, hauling full-property loads with care for the home and routing usable furnishings to donation.",
@@ -297,7 +297,7 @@ export const LOCATIONS_CONTENT: Record<string, LocationContent> = {
     areaServedSchema: "Westchester, Los Angeles, CA",
     metaTitle: "Junk Removal in Westchester, CA | Dump Happy",
     metaDescription:
-      "Junk removal in Westchester near LAX — garage clean-outs, estate jobs, and LMU move-outs. Load-based pricing, legal disposal, free quote.",
+      "Junk removal in Westchester near LAX — garage clean-outs, estate jobs, and LMU move-outs. Free quotes, legal disposal.",
     h1: "Junk Removal in Westchester, CA",
     localLead:
       "Westchester is the Westside's suburb — single-family homes with real garages, families who've filled them over the years, and LMU rentals that turn over every spring. Dump Happy clears the classic Westchester jobs: a two-car garage you can't park in, a family downsizing, a student place emptied at move-out.",
@@ -316,9 +316,9 @@ export const LOCATIONS_CONTENT: Record<string, LocationContent> = {
     coverage:
       "Westchester is in our South Bay-adjacent core (covered by the LAX-area chamber below) — fast same-day/next-day availability.",
     faqs: [
-      { question: "Do you clear out garages in Westchester?", answer: "Yes — garage clean-outs are our most common Westchester job. Single-family homes here have real garages that fill up over the years; we clear them (including the old fridge) in a single visit and leave the floor swept, priced by the load." },
+      { question: "Do you clear out garages in Westchester?", answer: "Yes — garage clean-outs are our most common Westchester job. Single-family homes here have real garages that fill up over the years; we clear them (including the old fridge) in a single visit and leave the floor swept, quoted up front." },
       { question: "Do you serve Kentwood and Loyola Village?", answer: "Yes — Kentwood, Loyola Village, and the bluffs, plus neighboring Playa Vista, Playa del Rey, El Segundo, and Inglewood." },
-      { question: "Can you handle an LMU student move-out?", answer: "Yes — we clear student rentals of leftover furniture, mattresses, and junk at move-out, quoted by volume. Spring turnover near Loyola Marymount is a busy stretch for us here." },
+      { question: "Can you handle an LMU student move-out?", answer: "Yes — we clear student rentals of leftover furniture, mattresses, and junk at move-out, quoted up front. Spring turnover near Loyola Marymount is a busy stretch for us here." },
       { question: "You're near LAX — is disposal handled legally?", answer: "Yes — everything is sorted for donation, recycling, or licensed disposal. Refrigerant appliances go to certified recovery, and nothing is ever dumped. Hazardous materials need to go to a household hazardous waste drop-off; we'll haul everything else." },
     ],
     nearby: ["marina-del-rey", "culver-city"],
@@ -331,10 +331,10 @@ export const LOCATIONS_CONTENT: Record<string, LocationContent> = {
     areaServedSchema: "Mid-City, Los Angeles, CA",
     metaTitle: "Junk Removal in Mid-City, LA | Dump Happy",
     metaDescription:
-      "Junk removal in Mid-City, Los Angeles — older-home clear-outs, renovation debris, and rental turnovers. Load-based pricing, free quote.",
+      "Junk removal in Mid-City, Los Angeles — older-home clear-outs, renovation debris, and rental turnovers. Free quotes, legal disposal.",
     h1: "Junk Removal in Mid-City, Los Angeles",
     localLead:
-      "Mid-City sits in the middle of it all — older Los Angeles homes and duplexes along the Venice, Pico, and La Brea corridors, many being renovated or turned over. Dump Happy clears these central-LA properties of decades of accumulation, remodel debris, and old furnishings, quoted by the load and hauled out legally.",
+      "Mid-City sits in the middle of it all — older Los Angeles homes and duplexes along the Venice, Pico, and La Brea corridors, many being renovated or turned over. Dump Happy clears these central-LA properties of decades of accumulation, remodel debris, and old furnishings, quoted up front and hauled out legally.",
     localAngleHeading: "Why Mid-City is its own job",
     localAngle:
       "Central LA's Mid-City runs to older, historic housing stock — pre-war homes and duplexes — mixed with small commercial along its main corridors, and it's steadily gentrifying and renovating. The work here is older-home clear-outs, renovation and remodel debris, and residential turnover in properties without the big garages or estates of the Westside — a distinctly central-LA job.",
@@ -353,7 +353,7 @@ export const LOCATIONS_CONTENT: Record<string, LocationContent> = {
       { question: "Do you serve central Mid-City around La Brea and the 10?", answer: "Yes — the core Mid-City area (zips 90016 and 90019) plus adjacent West Adams and Arlington Heights, with reach into Mid-Wilshire and Koreatown. (If you mean a different \"Mid-City,\" just tell us the cross-streets.)" },
       { question: "Can you take renovation and remodel debris from an older home?", answer: "Yes — drywall, flooring, cabinets, and general remodel debris from Mid-City's older homes and duplexes. Household hazardous waste like paint and solvents is the exception: Hazardous materials need to go to a household hazardous waste drop-off; we'll haul everything else." },
       { question: "How quickly can you reach Mid-City?", answer: "Mid-City is central LA, a bit outside our Westside base, so we schedule a set window rather than promising same-day. We'll give you a firm time with your quote." },
-      { question: "Do you clear whole homes and duplexes?", answer: "Yes — full clear-outs for owners, tenants, and property managers, including turnovers and downsizing, quoted by the load." },
+      { question: "Do you clear whole homes and duplexes?", answer: "Yes — full clear-outs for owners, tenants, and property managers, including turnovers and downsizing, quoted up front." },
     ],
     nearby: ["koreatown", "west-hollywood", "culver-city"],
     authorityLink: { label: "Mid City Neighborhood Council", url: "https://www.mincla.org/" },
@@ -365,7 +365,7 @@ export const LOCATIONS_CONTENT: Record<string, LocationContent> = {
     areaServedSchema: "Koreatown, Los Angeles, CA",
     metaTitle: "Junk Removal in Koreatown, LA | Dump Happy",
     metaDescription:
-      "Junk removal in Koreatown, LA — apartment turnovers and small-load pickups from high-rise buildings. Load-based pricing, free quote.",
+      "Junk removal in Koreatown, LA — apartment turnovers and small-load pickups from high-rise buildings. Free quotes, legal disposal.",
     h1: "Junk Removal in Koreatown, Los Angeles",
     localLead:
       "Koreatown is the densest neighborhood in Los Angeles — high-rise apartments, older multi-units, and almost no garages or yards. The junk problem here is getting a mattress or a couch out of a packed building with an elevator and no place to park a truck. Dump Happy does exactly that: apartment clear-outs and small-load pickups, worked around the building and the block.",
@@ -385,7 +385,7 @@ export const LOCATIONS_CONTENT: Record<string, LocationContent> = {
       "Koreatown is central LA, outside our Westside core, so we schedule a set window rather than promising same-day — confirmed when you book.",
     faqs: [
       { question: "Can you get a mattress or couch out of a K-Town high-rise?", answer: "Yes — that's the typical Koreatown job. We handle elevators, tight corridors, and street-only parking, and single items or small loads are welcome. Tell us the floor, elevator access, and parking when you book so we plan the load-out." },
-      { question: "Do you do apartment turnovers for landlords and property managers?", answer: "Yes — we clear units of leftover furniture, mattresses, appliances, and junk between tenants, quoted by the load. Multi-unit and recurring turnover work is common for us here." },
+      { question: "Do you do apartment turnovers for landlords and property managers?", answer: "Yes — we clear units of leftover furniture, mattresses, appliances, and junk between tenants, quoted up front. Multi-unit and recurring turnover work is common for us here." },
       { question: "How fast can you reach Koreatown?", answer: "K-Town is central LA, outside our Westside base, so we schedule a set window instead of promising same-day. You'll get a firm time with your quote." },
       { question: "Do you serve Wilshire Center and toward Mid-Wilshire?", answer: "Yes — the Wilshire Center corridor and the core of Koreatown, plus neighboring Mid-Wilshire, Pico-Union, and Mid-City." },
     ],

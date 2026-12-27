@@ -25,7 +25,7 @@ const PATH = "/services/construction-debris-removal";
 export const metadata: Metadata = buildMetadata({
   title: "Construction Debris Removal in Los Angeles | Dump Happy",
   description:
-    "Construction debris hauled across LA — drywall, wood, concrete, and remodel debris, routed to certified recyclers. Load-based pricing, free quote.",
+    "Construction debris hauled across LA — drywall, wood, concrete, and remodel debris, routed to certified recyclers. Free quote.",
   path: PATH,
 });
 
@@ -33,7 +33,7 @@ const faqs: FaqItem[] = [
   {
     question: "Do you take concrete, drywall, and heavy demolition debris?",
     answer:
-      "Yes — concrete, masonry, brick, drywall, lumber, flooring, tile, roofing, and fixtures. Heavy inert material like concrete is dense, so it fills a load tier faster than lighter debris; we'll factor that into your quote up front.",
+      "Yes — concrete, masonry, brick, drywall, lumber, flooring, tile, roofing, and fixtures. Concrete, dirt, and masonry are heavy, so weight plays a bigger part in the quote than it does for lighter debris like drywall or lumber; we'll factor that in up front.",
   },
   {
     question: "Does hauling with you help me meet LA's recycling requirement?",
@@ -48,7 +48,7 @@ const faqs: FaqItem[] = [
   {
     question: "Dumpster rental vs. your haul-away — which is better?",
     answer:
-      "A crew does the loading for you. With a dumpster, your team still carries every piece of debris to the bin, the bin takes up the driveway or street for days, and you pay for the box whether it's full or not. Our haul-away clears debris in one visit — we load it, sweep up, and route it to certified recyclers — and works on tight sites with no room for a bin. You pay for the volume you actually fill.",
+      "A crew does the loading for you. With a dumpster, your team still carries every piece of debris to the bin, the bin takes up the driveway or street for days, and you pay for the box whether it's full or not. Our haul-away clears debris in one visit — we load it, sweep up, and route it to certified recyclers — and works on tight sites with no room for a bin. You pay for the job we actually do.",
   },
   {
     question: "What can't you haul from a job site?",
@@ -58,7 +58,7 @@ const faqs: FaqItem[] = [
   {
     question: "How is it priced?",
     answer:
-      "By volume in the truck, quoted before we start — no per-pound surprises. Because we take material to certified facilities, permitted hauling can also qualify for facility rebates that keep costs down.",
+      "Every job is quoted on four things: weight, crew size, accessibility (stairs, distance to the truck, parking), and time. Weight matters most here, since concrete, dirt, and tile are much heavier than drywall or wood. Labor, hauling, recycling, legal disposal, and sweep-up are included, and you get the price before we start loading. Because we take material to certified facilities, permitted hauling can also qualify for facility rebates that keep costs down.",
   },
 ];
 
@@ -100,7 +100,7 @@ export default function ConstructionDebrisRemovalPage() {
             it goes is regulated. Dump Happy hauls construction and demolition (C&amp;D) debris
             for contractors, remodelers, and homeowners across Los Angeles — drywall, lumber,
             flooring, concrete, tile, fixtures — and routes it to certified recycling facilities
-            so it&apos;s handled correctly. Load-based pricing, fast turnarounds between phases,
+            so it&apos;s handled correctly. Free quotes, fast turnarounds between phases,
             and clean job sites without a dumpster parked out front for a week.
           </>
         }
@@ -141,11 +141,16 @@ export default function ConstructionDebrisRemovalPage() {
       </Section>
 
       <Section>
-        <h2 className="text-2xl font-bold tracking-tight text-brand-ink">Load-Based Pricing</h2>
+        <h2 className="text-2xl font-bold tracking-tight text-brand-ink">How Pricing Works</h2>
         <p className="mt-4 leading-relaxed text-brand-charcoal">
-          Priced by truck volume — a bathroom gut is a lower tier; a full demo runs toward full
-          load — quoted before we haul, with fast pickups between phases so debris isn&apos;t
-          piling up on site.
+          Every job is quoted on weight, crew size, access, and time. Heavy material like
+          concrete and dirt weighs more than drywall or lumber, so it&apos;s factored in up front.
+          You get the price before we haul, with fast pickups between phases so debris
+          isn&apos;t piling up on site.{" "}
+          <Link href="/pricing" className="font-semibold text-brand-orange hover:underline">
+            See how pricing works
+          </Link>
+          .
         </p>
       </Section>
 
@@ -204,7 +209,7 @@ export default function ConstructionDebrisRemovalPage() {
 
       <CTABand
         heading="Got a job site full of debris?"
-        subtext="Get a free, load-based quote — no hourly surprises."
+        subtext="Get a free quote today — no hidden fees, no surprises."
       />
     </>
   );

@@ -88,7 +88,7 @@ export const SERVICES: ServiceMeta[] = [
   {
     slug: "dump-and-store",
     name: "Dump + Store",
-    tagline: "We move you into your storage unit. One flat moving fee.",
+    tagline: "We move you into your storage unit instead of the dump.",
     tier: 2,
   },
 ];

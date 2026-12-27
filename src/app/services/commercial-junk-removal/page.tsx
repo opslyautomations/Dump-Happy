@@ -53,7 +53,7 @@ const faqs: FaqItem[] = [
   {
     question: "Can you handle a full office decommission or just small loads?",
     answer:
-      "Both — from a few pieces of furniture to a whole floor of cubicles, desks, and fixtures. It's priced by volume, and larger decommissions can be scheduled across the timeline you need.",
+      "Both — from a few pieces of furniture to a whole floor of cubicles, desks, and fixtures. Every job is quoted on weight, crew size, access (elevators, loading docks, parking), and time, and larger decommissions can be scheduled across the timeline you need.",
   },
   {
     question: "Do you offer recurring service for property managers?",
@@ -215,7 +215,7 @@ export default function CommercialJunkRemovalPage() {
 
       <CTABand
         heading="Ready to clear your office or retail space?"
-        subtext="Get a free, load-based quote — after-hours scheduling available."
+        subtext="Get a free quote — after-hours scheduling available."
       />
     </>
   );

@@ -184,7 +184,7 @@ export default async function LocationPage({
 
       <CTABand
         heading={`Ready to clear it out in ${content.name}?`}
-        subtext="Get a free, load-based quote — no obligation."
+        subtext="Call or text for a free quote, no obligation."
       />
     </>
   );

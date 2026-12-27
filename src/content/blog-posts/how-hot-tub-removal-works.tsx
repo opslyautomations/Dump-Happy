@@ -6,7 +6,7 @@ export default function HowHotTubRemovalWorksBody() {
       <p>
         The hot tub removal process has five steps: shut off and verify power, drain the water,
         cap the plumbing, cut the shell into sections, and haul it out. The easy way to get it done
-        is to book Dump Happy. Our crew handles every step and the disposal, with a firm quote
+        is to book Dump Happy. Our crew handles every step and the disposal, with a free quote
         before we start.
       </p>
       <p>

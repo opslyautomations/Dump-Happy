@@ -25,7 +25,7 @@ const PATH = "/services/hot-tub-removal";
 export const metadata: Metadata = buildMetadata({
   title: "Hot Tub Removal in Los Angeles, CA | Dump Happy",
   description:
-    "Hot tub and spa removal in Los Angeles — we drain, disconnect, cut down, and haul it all away, then recycle the parts. Load-based pricing. Free quote today.",
+    "Hot tub and spa removal in Los Angeles — we drain, disconnect, cut down, and haul it all away, then recycle the parts. Free quote today.",
   path: PATH,
 });
 
@@ -58,7 +58,7 @@ const faqs: FaqItem[] = [
   {
     question: "How is hot tub removal priced?",
     answer:
-      "By the job, based on the unit's size, whether it's above- or in-ground, and how hard it is to reach. You'll get a firm quote before we start; access (stairs, tight gates, elevated decks) is the biggest variable.",
+      "Every job is quoted on four things: weight, crew size, accessibility (stairs, tight gates, elevated decks, distance to the truck), and time. Hot tubs are heavy and awkward, so most need a bigger crew plus time to drain, disconnect, and cut the shell into sections. In-ground and deck-built spas take longer. Labor, hauling, recycling, legal disposal, and sweep-up are included. Call or text (424) 356-4141 with a photo for a free quote, and you get the price before we start.",
   },
 ];
 
@@ -201,7 +201,7 @@ export default function HotTubRemovalPage() {
 
       <CTABand
         heading="Ready to get that hot tub out of your yard?"
-        subtext="Get a free, load-based quote today."
+        subtext="Get a free quote today — no hidden fees, no surprises."
       />
     </>
   );

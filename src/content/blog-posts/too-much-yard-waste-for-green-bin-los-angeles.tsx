@@ -6,13 +6,13 @@ export default function TooMuchYardWasteForGreenBinLosAngelesBody() {
       <p>
         The easiest way to get rid of yard waste in Los Angeles is to book Dump Happy: we load
         branches, palm fronds, trimmings, sod, and brush from wherever they&apos;re piled and haul
-        the whole lot away in one visit, from $454.
+        the whole lot away in one visit.
       </p>
       <p>
         No cutting to size, no bundling, no waiting. Call (424) 356-4141 or{" "}
         <Link href="/contact">get a free quote</Link> for{" "}
-        <Link href="/services/yard-waste-removal">yard waste removal</Link>, and see every load
-        tier on our <Link href="/pricing">pricing page</Link>.
+        <Link href="/services/yard-waste-removal">yard waste removal</Link>, and see how we price
+        jobs on our <Link href="/pricing">pricing page</Link>.
       </p>
 
       <h2>How do you get rid of yard waste in Los Angeles fast?</h2>
@@ -23,8 +23,9 @@ export default function TooMuchYardWasteForGreenBinLosAngelesBody() {
       </p>
       <ol>
         <li>
-          <strong>Send photos or describe the pile.</strong> We give you a free quote based on how
-          much truck space it will fill.
+          <strong>Send photos or describe the pile.</strong> We give you a free quote based on
+          weight, crew size, access, and time. Wet sod and thick limbs are heavy, and a pile
+          behind the house up a slope takes longer to load than one by the driveway.
         </li>
         <li>
           <strong>Pick a time.</strong> We&apos;re open 10am to 8pm, seven days a week, with
@@ -77,7 +78,7 @@ export default function TooMuchYardWasteForGreenBinLosAngelesBody() {
         <Link href="/blog/green-waste-removal-cost-los-angeles">
           how much green waste removal costs
         </Link>{" "}
-        for load-size pricing.
+        for what drives the price.
       </p>
 
       <h2>Can I leave extra yard waste on the curb?</h2>
@@ -106,8 +107,8 @@ export default function TooMuchYardWasteForGreenBinLosAngelesBody() {
         Dump Happy hauls branches, palm fronds, trimmings, sod, and brush in one trip across the
         Westside, South Bay, and Central LA, including{" "}
         <Link href="/locations/santa-monica">Santa Monica</Link> and{" "}
-        <Link href="/locations/culver-city">Culver City</Link>. Pricing starts at $454 for a quarter
-        load. See the <Link href="/pricing">pricing page</Link> for every tier.
+        <Link href="/locations/culver-city">Culver City</Link>. Every job gets its own quote. See
+        the <Link href="/pricing">pricing page</Link> for how it works.
       </p>
       <p>
         Call (424) 356-4141, 10am to 8pm, seven days a week, or{" "}

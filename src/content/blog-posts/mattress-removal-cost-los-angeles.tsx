@@ -1,14 +1,13 @@
 import Link from "next/link";
-import { MATTRESS_PICKUP_PRICE } from "@/lib/data/pricing";
 import { SITE } from "@/lib/data/site";
 
 export default function MattressRemovalCostLosAngelesBody() {
   return (
     <>
       <p>
-        Mattress removal in Los Angeles costs from ${MATTRESS_PICKUP_PRICE} with Dump Happy, and
-        that mattress pickup usually covers a mattress, box spring, and bed frame together. The price
-        includes carrying it out of any room, hauling, and recycling, with a firm quote before we
+        Mattress removal in Los Angeles with Dump Happy is quoted job by job. The price depends on
+        four things: weight, crew size, accessibility (stairs, distance, parking), and time. The
+        quote covers carrying it out of any room, hauling, and recycling, and you get it before we
         lift anything.
       </p>
       <p>
@@ -18,59 +17,42 @@ export default function MattressRemovalCostLosAngelesBody() {
 
       <h2>What does a mattress pickup cost with Dump Happy?</h2>
       <p>
-        We price by how much space your items take up in the truck, not by the piece. A mattress
-        on its own, or a mattress with its box spring and frame, fits in a single
-        mattress pickup, which starts at ${MATTRESS_PICKUP_PRICE}. That price
-        covers the crew carrying it out of the bedroom, down any stairs, loading, transport, and
-        routing it to a mattress recycler rather than a landfill. You get a firm quote before we
-        lift anything, and if the job ends up smaller than quoted, you pay the lower price.
+        There&apos;s no single number, because no two pickups are the same. A twin foam mattress
+        from a ground-floor bedroom with the truck in the driveway is a quick job. A king hybrid
+        and box spring from a third-floor walk-up, with parking down the block, is not. One person
+        can&apos;t carry a king down three flights, so that job needs a bigger crew and more time.
       </p>
-      <ul>
-        <li>
-          <strong>Mattress pickup:</strong> from ${MATTRESS_PICKUP_PRICE}
-        </li>
-        <li>
-          <strong>Quarter load:</strong> from $454
-        </li>
-        <li>
-          <strong>Half load:</strong> from $624
-        </li>
-        <li>
-          <strong>3/4 load:</strong> from $794
-        </li>
-        <li>
-          <strong>Full load (16ft trailer):</strong> from $964
-        </li>
-      </ul>
       <p>
-        The full tier breakdown lives on our <Link href="/pricing">pricing page</Link>, and the
-        details of how a pickup works are on the{" "}
+        Every quote covers the crew carrying it out of the bedroom, down any stairs, loading,
+        transport, and routing it to a mattress recycler rather than a landfill. Our{" "}
+        <Link href="/pricing">pricing page</Link> shows how the four factors work together, and
+        the details of how a pickup works are on the{" "}
         <Link href="/services/mattress-removal">mattress removal service page</Link>.
       </p>
 
       <h2>What changes the price of mattress removal?</h2>
-      <p>
-        Because pricing is load-based, the mattress itself is rarely what moves the number. What
-        does:
-      </p>
       <ul>
         <li>
-          <strong>Everything else leaving with it.</strong> A bed frame, headboard, nightstands, or
-          a few bags of clutter can ride along in the same load, which is almost always cheaper than
-          booking them as separate jobs later.
+          <strong>Weight.</strong> A king hybrid or pillow-top weighs far more than a twin
+          memory-foam mattress. Adjustable bases are heavy too, with motors and wiring inside.
         </li>
         <li>
-          <strong>More than one mattress.</strong> Clearing a whole house, a rental between
-          tenants, or a short-term rental with several beds takes more truck space.
+          <strong>Crew size.</strong> Big mattresses, heavy bases, and tight stairwells often take
+          two or more people to move safely.
         </li>
         <li>
-          <strong>Very heavy or oversized items.</strong> A king hybrid or an adjustable base is
-          bulkier than a twin memory-foam mattress, and adjustable bases include motors and wiring.
+          <strong>Accessibility.</strong> Stairs, small elevators, long hallways, and how close the
+          truck can park all affect the job.
+        </li>
+        <li>
+          <strong>Time.</strong> Everything above adds up to how long the crew is on site. So does
+          anything else leaving with the mattress, like a bed frame, headboard, nightstands, or a
+          few bags of clutter.
         </li>
       </ul>
       <p>
-        What doesn&apos;t change it: stairs, elevators, or a third-floor walk-up. Carrying it out is
-        part of the job.
+        If you have more than one mattress, or other items to clear, add them to the same visit
+        instead of booking separate jobs later.
       </p>
 
       <h2>What&apos;s included in the price?</h2>
@@ -100,16 +82,16 @@ export default function MattressRemovalCostLosAngelesBody() {
         covers the other questions worth asking.
       </p>
 
-      <h2>Get a firm price on your mattress removal</h2>
+      <h2>Get a quote on your mattress removal</h2>
       <p>
-        Whether it&apos;s one mattress or a whole bedroom, a single pickup starting at $
-        {MATTRESS_PICKUP_PRICE} takes care of it in one visit. Read{" "}
+        Whether it&apos;s one mattress or a whole bedroom, one pickup takes care of it in one
+        visit. Read{" "}
         <Link href="/blog/how-to-get-rid-of-a-mattress-los-angeles">
           how to get rid of a mattress in Los Angeles
         </Link>
         , then call <a href={`tel:${SITE.phoneRaw}`}>{SITE.phoneDisplay}</a> or{" "}
-        <Link href="/contact">get a free quote</Link>, and we&apos;ll tell you exactly which tier
-        your job falls into.
+        <Link href="/contact">get a free quote</Link>, and we&apos;ll tell you the price before
+        we start.
       </p>
     </>
   );

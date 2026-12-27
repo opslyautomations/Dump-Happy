@@ -11,7 +11,7 @@ import { PageIntro } from "@/components/page-sections/PageIntro";
 export const metadata: Metadata = buildMetadata({
   title: "Junk Removal Service Areas in Los Angeles | Dump Happy",
   description:
-    "Dump Happy serves 11 Los Angeles communities across the Westside, South Bay, and Central LA with fast, load-based junk removal. Find your city.",
+    "Dump Happy serves 11 Los Angeles communities across the Westside, South Bay, and Central LA with fast, fairly quoted junk removal. Find your city.",
   path: "/locations",
 });
 

@@ -26,7 +26,7 @@ const PATH = "/services/yard-waste-removal";
 export const metadata: Metadata = buildMetadata({
   title: "Green Waste Removal & Hauling in Los Angeles | Dump Happy",
   description:
-    "Green waste removal and hauling in LA from $454. Branches, palm fronds, trimmings, and sod hauled to organics facilities, not landfills. Free quote.",
+    "Green waste removal and hauling in LA. Branches, palm fronds, trimmings, and sod hauled to organics facilities, not landfills. Free quote.",
   path: PATH,
 });
 
@@ -34,7 +34,7 @@ const faqs: FaqItem[] = [
   {
     question: "Who does green waste removal in Los Angeles?",
     answer:
-      "Dump Happy provides green waste removal and green waste hauling across LA's Westside, South Bay, and Central LA, 7 days a week from 10am to 8pm. We load branches, palm fronds, trimmings, leaves, and sod from anywhere on the property and haul them to organics facilities for composting or mulch. Pricing starts at $454 for a quarter load.",
+      "Dump Happy provides green waste removal and green waste hauling across LA's Westside, South Bay, and Central LA, 7 days a week from 10am to 8pm. We load branches, palm fronds, trimmings, leaves, and sod from anywhere on the property and haul them to organics facilities for composting or mulch. Call or text (424) 356-4141 for a free quote.",
   },
   {
     question: "What yard waste do you take?",
@@ -64,7 +64,7 @@ const faqs: FaqItem[] = [
   {
     question: "How is yard waste removal priced?",
     answer:
-      "Green waste removal is priced by how much of the truck it fills: a quarter load starts at $454, a half load at $624, and a full 16ft trailer at $964. A few piles of trimmings usually fit a quarter load; a full yard clear-out runs higher. You get the price before we start loading, with no per-bag charges.",
+      "Every green waste job is quoted on four things: weight, crew size, accessibility (stairs, distance to the truck, parking), and time. Wet branches, sod, and palm trunks are heavier than dry leaves and trimmings, and a backyard reached through a narrow side gate takes longer than a pile by the driveway. Labor, hauling, organics recycling, and sweep-up are included, with no per-bag charges. Call or text (424) 356-4141 for a free quote, and you get the price before we start loading.",
   },
 ];
 
@@ -110,7 +110,7 @@ export default function YardWasteRemovalPage() {
         intro={
           <p>
             Dump Happy handles green waste removal and green waste hauling across Los
-            Angeles, starting at $454. A weekend of yard work, a tree that came down, or a long-overdue overgrowth
+            Angeles. A weekend of yard work, a tree that came down, or a long-overdue overgrowth
             clear-out leaves piles too big to deal with. Dump Happy hauls yard and
             green waste across Los Angeles — branches, trimmings, leaves, sod, brush, and storm
             debris — and takes it to organics facilities so it&apos;s composted or mulched, not
@@ -246,7 +246,7 @@ export default function YardWasteRemovalPage() {
 
       <CTABand
         heading="Ready to clear the yard?"
-        subtext="Get a free, load-based quote today."
+        subtext="Get a free quote today — no hidden fees, no surprises."
       />
     </>
   );

@@ -24,7 +24,7 @@ import { PillList } from "@/components/page-sections/PillList";
 export const metadata: Metadata = buildMetadata({
   title: "Garage Clean-Out in Los Angeles | Dump Happy",
   description:
-    "Reclaim your garage. Dump Happy clears clutter, debris, and old appliances across LA with load-based pricing and legal disposal. Free quote.",
+    "Reclaim your garage. Dump Happy clears clutter, debris, and old appliances across LA with legal disposal. Free quote.",
   path: "/services/garage-cleanout",
 });
 
@@ -39,7 +39,7 @@ const intro = `The garage is where everything without a home ends up: broken fur
 const timelineSteps = [
   {
     title: "Walkthrough & quote.",
-    body: "We look at the space, agree on what stays and what goes, and set a firm load-based price.",
+    body: "We look at the space, agree on what stays and what goes, and give you a quote.",
   },
   {
     title: "Sort on site.",
@@ -68,7 +68,7 @@ const includesItems = [
   "E-waste",
 ];
 
-const pricingText = `Priced by how much fills the truck — a light one-corner clear-out sits at a lower tier; a packed two-car garage runs toward full load. Quoted up front, and if it's less than expected, you pay less.`;
+const pricingText = `Every garage clean-out is quoted on weight, crew size, access, and time. Garages are usually easy to reach with no stairs, which keeps things simpler; a packed two-car garage full of heavy tools and old appliances takes more crew and time than a light one-corner clear-out. You get the price before we start.`;
 
 const hazardText = `Garages hide a few things that can't go in a junk truck: household hazardous waste like paint, motor oil, solvents, pesticides, pool chemicals, and car batteries. Hazardous materials need to go to a household hazardous waste drop-off; we'll haul everything else. We sort those items out of your load as we work, and everything else — including old TVs, monitors, and other e-waste, which we send to certified recyclers — leaves with us, so the whole job stays legal and nothing gets tossed on a curb.`;
 
@@ -78,12 +78,12 @@ const faqs: FaqItem[] = [
   {
     question: "How does a garage clean-out work?",
     answer:
-      "We walk the space with you, agree on what goes, and set a firm load-based price. Then we sort as we pull — donation, recycling, hazardous, landfill — clear it to the truck, and leave the floor broom-clean. Most single garages are done in one visit; you don't need to pre-sort anything.",
+      "We walk the space with you, agree on what goes, and give you a quote. Then we sort as we pull — donation, recycling, hazardous, landfill — clear it to the truck, and leave the floor broom-clean. Most single garages are done in one visit; you don't need to pre-sort anything.",
   },
   {
     question: "How is a garage clean-out priced?",
     answer:
-      "By volume — how much of the truck your junk fills — not by the hour. A light corner clear-out is a lower tier; a stuffed two-car garage trends toward a full load. You approve the tier before we start, and if it turns out to be less, you pay less.",
+      "Every job is quoted on four things: weight, crew size, accessibility (stairs, distance to the truck, parking), and time. Most garages open straight onto the driveway with no stairs, which helps. A light corner clear-out is quick; a stuffed two-car garage with heavy tools and old appliances needs more crew and time. Labor, hauling, donation, recycling, legal disposal, and sweep-up are included, and you get the price before we start.",
   },
   {
     question: "What can't you take out of my garage?",
@@ -147,8 +147,14 @@ export default function GarageCleanoutPage() {
       />
 
       <Section bg="offwhite">
-        <h2 className="text-2xl font-bold tracking-tight text-brand-ink">Load-Based Pricing</h2>
-        <p className="mt-4 leading-relaxed text-brand-charcoal">{pricingText}</p>
+        <h2 className="text-2xl font-bold tracking-tight text-brand-ink">How Pricing Works</h2>
+        <p className="mt-4 leading-relaxed text-brand-charcoal">
+          {pricingText}{" "}
+          <Link href="/pricing" className="font-semibold text-brand-orange hover:underline">
+            See how pricing works
+          </Link>
+          .
+        </p>
       </Section>
 
       <Section bg="white">
@@ -224,7 +230,7 @@ export default function GarageCleanoutPage() {
 
       <CTABand
         heading="Ready to park in your garage again?"
-        subtext="Get a free, load-based quote today — no hidden fees, no surprises."
+        subtext="Get a free quote today — no hidden fees, no surprises."
       />
     </>
   );

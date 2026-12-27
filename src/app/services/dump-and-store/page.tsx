@@ -7,14 +7,6 @@ import {
   breadcrumbJsonLd,
   type FaqItem,
 } from "@/lib/seo";
-import {
-  DUMP_STORE_TIERS,
-  DUMP_STORE_FEE_NOTE,
-  PRICING_TIERS,
-  STORAGE_UNITS,
-  STORAGE_NOTE,
-  formatPrice,
-} from "@/lib/data/pricing";
 import { SITE } from "@/lib/data/site";
 import { JsonLd } from "@/components/JsonLd";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
@@ -23,49 +15,52 @@ import { CTABand } from "@/components/CTABand";
 import { ServicesGrid } from "@/components/ServicesGrid";
 import { ServiceGuides } from "@/components/RelatedContent";
 import { QuoteForm } from "@/components/QuoteForm";
-import { PriceTierGrid, StorageUnitGrid } from "@/components/PriceTiers";
 import { Hero } from "@/components/page-sections/Hero";
 import { Section } from "@/components/page-sections/Section";
 
 const SERVICE_NAME = "Dump + Store";
 const PATH = "/services/dump-and-store";
 
-const movingFrom = formatPrice(DUMP_STORE_TIERS[0].priceFrom);
-const movingTo = formatPrice(DUMP_STORE_TIERS[DUMP_STORE_TIERS.length - 1].priceFrom);
-const storageFrom = formatPrice(STORAGE_UNITS[0].pricePerMonth);
-const dumpFrom = formatPrice(PRICING_TIERS[0].priceFrom);
+const UNIT_SIZES = ["10×10", "10×15", "10×20", "10×25", "10×29"];
+
+const QUOTE_FACTORS = [
+  { name: "Weight", body: "How much you're moving and how heavy it is. A few boxes and a bed frame is a different job from a houseful of furniture." },
+  { name: "Crew size", body: "Big or awkward pieces like sofas, dressers, and appliances need more hands to move safely." },
+  { name: "Accessibility", body: "Stairs, elevators, long walks to the truck, and parking at both your place and the storage facility." },
+  { name: "Time", body: "How long loading, the drive, and setting up your unit take from start to finish." },
+];
 
 export const metadata: Metadata = buildMetadata({
   title: "Dump + Store: Move Into a Storage Unit in Los Angeles | Dump Happy",
-  description: `Dump Happy moves your things into a storage unit for one flat moving fee from ${movingFrom}, admin fee and lock included. Storage units from ${storageFrom}/mo. Free quote.`,
+  description: "Dump Happy loads what you're keeping, moves you into a storage unit, and hauls away the rest. Call or text for a free quote.",
   path: PATH,
 });
 
 const faqs: FaqItem[] = [
   {
     question: "What is Dump + Store?",
-    answer: `Dump + Store is Dump Happy's move-into-storage service. Our crew loads what you're keeping, hauls it, and moves you into your storage unit for one flat moving fee, starting at ${movingFrom}. Anything you're not keeping can be hauled away as junk removal.`,
+    answer: `Dump + Store is Dump Happy's move-into-storage service. Our crew loads what you're keeping, hauls it, and moves you into your storage unit. Anything you're not keeping can be hauled away as junk removal.`,
   },
   {
     question: "How much does Dump + Store cost?",
-    answer: `The flat moving fee is based on how much of the truck your things fill: a quarter load (about 3.5 cubic yards) from ${movingFrom}, a half load from ${formatPrice(DUMP_STORE_TIERS[1].priceFrom)}, a three-quarter load from ${formatPrice(DUMP_STORE_TIERS[2].priceFrom)}, and a full load (about 14 cubic yards) from ${movingTo}. The admin fee and lock are included. Storage unit rent is billed monthly on top.`,
+    answer: `Every Dump + Store job is quoted on its own, based on the weight of what you're moving, the crew size it needs, accessibility (stairs, elevators, parking), and time. Storage unit rent is billed monthly on top. Call or text ${SITE.phoneDisplay} for a free quote.`,
   },
   {
     question: "How much are the storage units?",
-    answer: `Storage units start at ${storageFrom} a month for a 10×10. Current rates: ${STORAGE_UNITS.map((u) => `${u.size} ${formatPrice(u.pricePerMonth)}/mo`).join(", ")}. Storage rates are subject to change, so we confirm the current rate when you book.`,
+    answer: `Units come in ${UNIT_SIZES.join(", ")} sizes, rented monthly. Rates change, so we give you the current monthly rate when you call for your quote: ${SITE.phoneDisplay}.`,
   },
   {
-    question: "What's included in the flat moving fee?",
+    question: "What's included in a Dump + Store job?",
     answer:
-      "Loading at your place, transport, and moving your things into the storage unit, plus the admin fee and a lock. You get the price up front, before anything is loaded.",
+      "Loading at your place, transport, and moving your things into the storage unit. You get the price up front, before anything is loaded.",
   },
   {
     question: "Can you haul away junk at the same time?",
-    answer: `Yes. That's the \"dump\" in Dump + Store. Anything you don't want to keep is priced as junk removal by load, from ${dumpFrom} for a quarter load, with loading, haul-away, disposal, and cleanup included.`,
+    answer: `Yes. That's the \"dump\" in Dump + Store. Anything you don't want to keep gets hauled away as junk removal in the same job, with loading, haul-away, donation or disposal, and cleanup included in one quote.`,
   },
   {
     question: "Which storage unit size do I need?",
-    answer: `Tell us what you're storing, or send a few photos, and we'll recommend a unit size and load tier before you book. Call or text ${SITE.phoneDisplay}.`,
+    answer: `Tell us what you're storing, or send a few photos, and we'll recommend a unit size and give you a quote before you book. Call or text ${SITE.phoneDisplay}.`,
   },
 ];
 
@@ -76,9 +71,8 @@ export default function DumpAndStorePage() {
         data={[
           serviceJsonLd({
             name: SERVICE_NAME,
-            description: `Dump Happy moves your belongings into a storage unit in Los Angeles for one flat moving fee from ${movingFrom}, admin fee and lock included, and hauls away anything you're not keeping.`,
+            description: "Dump Happy moves your belongings into a storage unit in Los Angeles and hauls away anything you're not keeping.",
             path: PATH,
-            minPrice: DUMP_STORE_TIERS[0].priceFrom,
           }),
           faqPageJsonLd(faqs),
           breadcrumbJsonLd([
@@ -103,36 +97,54 @@ export default function DumpAndStorePage() {
         intro={
           <p>
             Moving, downsizing, or clearing a house out? Dump Happy loads what you&apos;re keeping
-            and moves you into your storage unit for one flat moving fee, from {movingFrom} with
-            the admin fee and lock included. Whatever you&apos;re not keeping, we haul away in the
-            same job. Storage units start at {storageFrom}/mo.
+            and moves you into your storage unit.
+            Whatever you&apos;re not keeping, we haul away in the same job. Call or text{" "}
+            {SITE.phoneDisplay} for a free quote.
           </p>
         }
         aside={<QuoteForm compact variant="accent" defaultService="dump-and-store" />}
       />
 
       <Section bg="white" maxWidth="6xl">
-        <h2 className="text-2xl font-bold tracking-tight text-brand-ink">Moving Fee: One Flat Price</h2>
+        <h2 className="text-2xl font-bold tracking-tight text-brand-ink">How Your Quote Is Set</h2>
         <p className="mt-4 max-w-3xl leading-relaxed text-brand-charcoal">
-          Priced by how much of the truck your things fill, not by the hour. {DUMP_STORE_FEE_NOTE}
+          Like every Dump Happy job, Dump + Store is quoted on four things. See{" "}
+          <Link href="/pricing" className="text-brand-orange hover:underline">how pricing works</Link>.
         </p>
-        <PriceTierGrid tiers={DUMP_STORE_TIERS} />
+        <ul className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          {QUOTE_FACTORS.map((f) => (
+            <li key={f.name} className="rounded-2xl border border-black/10 bg-white p-5 shadow-sm">
+              <p className="font-display text-lg font-bold text-brand-ink">{f.name}</p>
+              <p className="mt-2 text-sm leading-relaxed text-brand-charcoal">{f.body}</p>
+            </li>
+          ))}
+        </ul>
       </Section>
 
       <Section bg="offwhite" maxWidth="6xl">
-        <h2 className="text-2xl font-bold tracking-tight text-brand-ink">Storage Units</h2>
+        <h2 className="text-2xl font-bold tracking-tight text-brand-ink">Storage Unit Sizes</h2>
         <p className="mt-4 max-w-3xl leading-relaxed text-brand-charcoal">
-          Monthly rent for the unit itself, billed separately from the moving fee. {STORAGE_NOTE}
+          Units are rented monthly, separate from the move itself. Rates change, so we give you the
+          current monthly rate with your quote.
         </p>
-        <StorageUnitGrid units={STORAGE_UNITS} />
+        <ul className="mt-6 flex flex-wrap gap-3">
+          {UNIT_SIZES.map((size) => (
+            <li
+              key={size}
+              className="rounded-xl border border-black/10 bg-white px-5 py-3 font-display text-lg font-bold text-brand-ink"
+            >
+              {size}
+            </li>
+          ))}
+        </ul>
       </Section>
 
       <Section bg="white">
         <h2 className="text-2xl font-bold tracking-tight text-brand-ink">Keep It, or Dump It</h2>
         <p className="mt-4 leading-relaxed text-brand-charcoal">
           Most moves into storage come with a pile of things that aren&apos;t worth storing. Point
-          them out and we haul them away as junk removal, priced by load from {dumpFrom}, with
-          loading, haul-away, disposal, and cleanup included. Usable pieces go to donation where we
+          them out and we haul them away as junk removal in the same job, with loading, haul-away,
+          disposal, and cleanup included. Usable pieces go to donation where we
           can. See <Link href="/services/junk-removal" className="text-brand-orange hover:underline">junk removal</Link>{" "}
           and the full <Link href="/pricing" className="text-brand-orange hover:underline">pricing page</Link>.
         </p>
@@ -172,7 +184,7 @@ export default function DumpAndStorePage() {
 
       <CTABand
         heading="Moving into storage?"
-        subtext={`One flat moving fee from ${movingFrom}, admin fee and lock included. Call or text ${SITE.phoneDisplay}.`}
+        subtext={`Call or text ${SITE.phoneDisplay} for a free quote.`}
       />
     </>
   );

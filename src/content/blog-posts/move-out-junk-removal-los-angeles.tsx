@@ -1,5 +1,4 @@
 import Link from "next/link";
-import { MATTRESS_PICKUP_PRICE, PRICING_TIERS, formatPrice } from "@/lib/data/pricing";
 import { SITE } from "@/lib/data/site";
 
 export default function MoveOutJunkRemovalLosAngelesBody() {
@@ -8,8 +7,7 @@ export default function MoveOutJunkRemovalLosAngelesBody() {
       <p>
         For move-out junk removal in Los Angeles, book Dump Happy a few days before your
         move-out date. Our crew carries out everything you&apos;re leaving behind, from furniture
-        and mattresses to boxes and appliances, and hauls it away in one visit, from{" "}
-        {formatPrice(PRICING_TIERS[0].priceFrom)}. Moving some of it into storage instead? Our{" "}
+        and mattresses to boxes and appliances, and hauls it away in one visit. Moving some of it into storage instead? Our{" "}
         <Link href="/services/dump-and-store">Dump + Store</Link> service does both.
       </p>
       <p>
@@ -40,7 +38,7 @@ export default function MoveOutJunkRemovalLosAngelesBody() {
           <Link href="/blog/what-junk-haulers-cant-take">what junk haulers can&apos;t take</Link>.
         </li>
         <li>
-          <strong>Send photos for a firm quote,</strong> and tell us about elevators, stairs,
+          <strong>Send photos for a free quote,</strong> and tell us about elevators, stairs,
           and parking.
         </li>
         <li>
@@ -55,21 +53,28 @@ export default function MoveOutJunkRemovalLosAngelesBody() {
 
       <h2>What does move-out junk removal cost?</h2>
       <p>
-        You pay for how much of the truck your items fill, not by the hour:
+        Every move-out is quoted on its own. Four things set the price:
       </p>
       <ul>
-        {PRICING_TIERS.map((t) => (
-          <li key={t.key}>
-            <strong>{t.name}</strong> ({t.subtitle}): from {formatPrice(t.priceFrom)}
-          </li>
-        ))}
         <li>
-          <strong>Mattress pickup:</strong> from {formatPrice(MATTRESS_PICKUP_PRICE)}
+          <strong>Weight.</strong> A couch and some boxes weigh far less than a sleeper sofa,
+          a dresser, and a fridge.
+        </li>
+        <li>
+          <strong>Crew size.</strong> Heavy or bulky pieces may need more hands.
+        </li>
+        <li>
+          <strong>Accessibility.</strong> Stairs, a long walk to the truck, a slow elevator, or
+          no parking near the door all add work.
+        </li>
+        <li>
+          <strong>Time.</strong> How long the whole job takes to finish.
         </li>
       </ul>
       <p>
-        A studio clear-out with a couch, a bed, and some boxes is often a quarter or half load.
-        Full apartments run higher. See the <Link href="/pricing">pricing page</Link>.
+        A studio with a couch, a bed, and some boxes on the ground floor costs less than a
+        full third-floor apartment with no elevator. You get your quote before we start
+        loading. See how it works on the <Link href="/pricing">pricing page</Link>.
       </p>
 
       <h2>Can you work around my building&apos;s rules?</h2>

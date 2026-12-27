@@ -5,7 +5,7 @@ export default function HowToGetRidOfACouchBody() {
     <>
       <p>
         The easiest way to get rid of an old couch in Los Angeles is to book Dump Happy. Our crew
-        carries it out of any room, upstairs or down, and hauls it away, starting at $454. You
+        carries it out of any room, upstairs or down, and hauls it away. You
         don&apos;t move it to the curb, you don&apos;t wait on the city, and you don&apos;t risk an
         illegal dumping fine. Usable couches go to donation, and the rest is recycled or disposed
         of legally.
@@ -23,8 +23,8 @@ export default function HowToGetRidOfACouchBody() {
           room, upstairs bedroom, garage.
         </li>
         <li>
-          <strong>Get a firm price.</strong> A single couch usually fits our quarter-load tier,
-          starting at $454. Labor, hauling, and disposal are included.
+          <strong>Get a free quote.</strong> We price it on weight, crew size, access, and time.
+          You get the price before we start. Labor, hauling, and disposal are included.
         </li>
         <li>
           <strong>We carry it out.</strong> The crew handles the lifting, the doorways, and the
@@ -98,10 +98,12 @@ export default function HowToGetRidOfACouchBody() {
 
       <h2>How much does it cost to get rid of a couch?</h2>
       <p>
-        A single couch typically falls in our quarter-load tier, starting at $454. Adding a coffee
-        table, armchair, mattress, or a few boxes to the same trip is usually cheaper than booking
-        them separately, since you pay for truck space, not per piece. See{" "}
-        <Link href="/pricing">pricing</Link> for every tier.
+        It depends on the couch and where it is. We quote every job on four things: weight, crew
+        size, accessibility, and time. A loveseat by the front door is a quick job for two people.
+        A sleeper sofa coming down three flights with a long walk to the truck needs more hands
+        and more time, so it costs more. If you have a coffee table, armchair, mattress, or a few
+        boxes too, add them to the same visit. See{" "}
+        <Link href="/pricing">pricing</Link> for how we quote.
       </p>
 
       <h2>Can I leave an old couch on the curb with a &quot;free&quot; sign?</h2>

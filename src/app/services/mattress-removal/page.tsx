@@ -19,12 +19,11 @@ import { Hero } from "@/components/page-sections/Hero";
 import { Section } from "@/components/page-sections/Section";
 import { PillList } from "@/components/page-sections/PillList";
 import { QuoteForm } from "@/components/QuoteForm";
-import { MATTRESS_PICKUP_PRICE, formatPrice } from "@/lib/data/pricing";
 
 export const metadata: Metadata = buildMetadata({
   title: "Mattress Removal, Pickup & Disposal in LA | Dump Happy",
   description:
-    `Mattress removal and pickup in Los Angeles from ${formatPrice(MATTRESS_PICKUP_PRICE)}. We carry it out of any room and handle legal mattress disposal through California recycling.`,
+    `Mattress removal and pickup in Los Angeles. Free quotes. We carry it out of any room and handle legal mattress disposal through California recycling.`,
   path: "/services/mattress-removal",
 });
 
@@ -34,7 +33,7 @@ const breadcrumbItems = [
   { name: "Mattress Removal", path: "/services/mattress-removal" },
 ];
 
-const intro = `Dump Happy provides mattress removal, mattress pickup, and legal mattress disposal across Los Angeles, starting at ${formatPrice(MATTRESS_PICKUP_PRICE)}. A used mattress is one of the hardest things to get rid of on your own: it's heavy and floppy, it won't fit in a car, and leaving it at the curb can cost you a fine. Dump Happy carries mattresses and box springs out of any room in your LA home and routes them to California mattress recyclers — the responsible, legal path, without you wrestling a king-size down a stairwell. One item or a whole apartment's worth, we handle it.`;
+const intro = `Dump Happy provides mattress removal, mattress pickup, and legal mattress disposal across Los Angeles. A used mattress is one of the hardest things to get rid of on your own: it's heavy and floppy, it won't fit in a car, and leaving it at the curb can cost you a fine. Dump Happy carries mattresses and box springs out of any room in your LA home and routes them to California mattress recyclers — the responsible, legal path, without you wrestling a king-size down a stairwell. One item or a whole apartment's worth, we handle it.`;
 
 const recyclingHeading = "How Mattress Recycling Works in California";
 
@@ -42,7 +41,7 @@ const recyclingText = `California law (SB 254) built a statewide system for recy
 
 const includedHeading = "What's Included When You Book Mattress Removal";
 
-const includedText = `Everything from the bedroom to the recycler. Our crew carries the mattress, box spring, and frame out of any room — upstairs units, no-elevator walk-ups, and tight hallways included — loads it, and routes it to a California mattress recycler. You don't need a truck, a helper, or a free afternoon. Pricing is by load, starting at ${formatPrice(MATTRESS_PICKUP_PRICE)}, which usually covers a mattress, box spring, and frame together, and you get a firm quote before we lift anything. Call (424) 356-4141 or request a free quote online; same-day or next-day pickup is often available when the schedule allows.`;
+const includedText = `Everything from the bedroom to the recycler. Our crew carries the mattress, box spring, and frame out of any room — upstairs units, no-elevator walk-ups, and tight hallways included — loads it, and routes it to a California mattress recycler. You don't need a truck, a helper, or a free afternoon. Your quote depends on how many pieces there are, the crew it takes, stairs and access, and time. Call or text (424) 356-4141 for a free quote.`;
 
 const illegalDumpingReinforcement = `Leaving a mattress on a sidewalk, alley, or curb outside of a scheduled, approved pickup is illegal dumping under California Penal Code 374.3 — the same law that covers furniture and bags of junk. LA County fines run up to $10,000, on top of possible cleanup costs. A booked mattress removal is the simple way to avoid it entirely.`;
 
@@ -50,7 +49,7 @@ const faqs: FaqItem[] = [
   {
     question: "Where can I get rid of a mattress in Los Angeles?",
     answer:
-      `Right from your bedroom. Book Dump Happy and our crew carries the mattress out of any room, hauls it away, and routes it to a California mattress recycler, starting at ${formatPrice(MATTRESS_PICKUP_PRICE)}. No truck to borrow, no drop-off site to find, no city appointment to wait on.`,
+      `Right from your bedroom. Book Dump Happy and our crew carries the mattress out of any room, hauls it away, and routes it to a California mattress recycler. No truck to borrow, no drop-off site to find, no city appointment to wait on.`,
   },
   {
     question: "Where can I dump a mattress?",
@@ -75,12 +74,12 @@ const faqs: FaqItem[] = [
   {
     question: "What's included when I book mattress removal?",
     answer:
-      `Everything: our crew carries the mattress out of any room — upstairs and no-elevator buildings included — loads it, and routes it to a California mattress recycler. Box springs and frames can go in the same trip. Pricing starts at ${formatPrice(MATTRESS_PICKUP_PRICE)}, with a firm quote before we lift anything.`,
+      `Everything: our crew carries the mattress out of any room — upstairs and no-elevator buildings included — loads it, and routes it to a California mattress recycler. Box springs and frames can go in the same trip. You get a free quote before we lift anything.`,
   },
   {
     question: "Do you take box springs and futons too?",
     answer:
-      "Yes — box springs, foundations, and futons along with the mattress, plus the bed frame as a furniture item. Tell us how many pieces when you book so the load tier is quoted right the first time.",
+      "Yes — box springs, foundations, and futons along with the mattress, plus the bed frame as a furniture item. Tell us how many pieces when you book so the quote is right the first time.",
   },
   {
     question: "Will you take a stained or old mattress?",
@@ -95,12 +94,12 @@ const faqs: FaqItem[] = [
   {
     question: "Can you remove several mattresses from a rental or apartment turnover?",
     answer:
-      "Yes — apartment turnovers, dorms, and multi-unit clear-outs are common jobs. Multiple mattresses move up the load tiers rather than being billed one impossible errand at a time, and we handle upper floors and no-elevator buildings.",
+      "Yes — apartment turnovers, dorms, and multi-unit clear-outs are common jobs. We quote the whole job at once instead of piece by piece, and we handle upper floors and no-elevator buildings.",
   },
   {
     question: "How much does mattress removal cost?",
     answer:
-      `Mattress removal in Los Angeles starts at ${formatPrice(MATTRESS_PICKUP_PRICE)}, which usually covers a mattress, box spring, and bed frame together. Several mattresses move up to the next load tier rather than being billed per piece. You get a firm quote before we lift anything.`,
+      "It depends on the job. Dump Happy quotes on weight (how many mattresses, box springs, and frames), crew size, accessibility (stairs, elevators, parking), and time. A mattress, box spring, and frame usually go together in one pickup. Quotes are free and given before we lift anything: call or text (424) 356-4141.",
   },
 ];
 
@@ -125,7 +124,6 @@ export default function MattressRemovalPage() {
             description:
               "Mattress and box spring removal in Los Angeles, routed to California mattress recyclers.",
             path: "/services/mattress-removal",
-            minPrice: MATTRESS_PICKUP_PRICE,
           }),
           faqPageJsonLd(faqs),
           breadcrumbJsonLd(breadcrumbItems),
@@ -237,7 +235,7 @@ export default function MattressRemovalPage() {
 
       <CTABand
         heading="Ready to get that mattress out?"
-        subtext="Get a free, load-based quote today — no hidden fees, no surprises."
+        subtext="Get a free quote today — no hidden fees, no surprises."
       />
     </>
   );

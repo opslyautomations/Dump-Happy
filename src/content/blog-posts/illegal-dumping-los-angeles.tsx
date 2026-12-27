@@ -7,11 +7,11 @@ export default function IllegalDumpingLosAngelesBody() {
         No. Leaving junk on the curb in LA without a scheduled pickup can count as illegal dumping
         under California Penal Code 374.3. A first conviction is a $250 to $1,000 fine, and every
         day it sits there counts as a new violation. The legal way to get rid of it is to book Dump
-        Happy: we carry it out and haul it away, from $454.
+        Happy: we carry it out and haul it away.
       </p>
       <p>
         Call (424) 356-4141 or <Link href="/contact">get a free quote</Link> for{" "}
-        <Link href="/services/junk-removal">junk removal</Link>, and see every load tier on our{" "}
+        <Link href="/services/junk-removal">junk removal</Link>, and see how we price jobs on our{" "}
         <Link href="/pricing">pricing page</Link>. Here&apos;s what the law says about illegal
         dumping in Los Angeles.
       </p>
@@ -99,7 +99,7 @@ export default function IllegalDumpingLosAngelesBody() {
       </p>
       <p>
         If cost is why you were eyeing the curb, check our <Link href="/pricing">pricing page</Link>.
-        Loads start at $454 for a quarter load and top out at $964 for a full 16ft trailer. Call
+        We quote every job on weight, crew size, access, and time, and the quote is free. Call
         (424) 356-4141, 10am to 8pm, seven days a week, or{" "}
         <Link href="/contact">get a free quote</Link>.
       </p>

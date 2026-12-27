@@ -4,10 +4,10 @@ export default function BestJunkRemovalServiceLosAngelesBody() {
   return (
     <>
       <p>
-        The best junk removal service in Los Angeles posts its prices, gives a firm quote before
-        loading, disposes of your items legally, does all the lifting, and fits your schedule.
-        Dump Happy is built around exactly those standards, with load-based pricing from $454 and
-        crews out 10am to 8pm, seven days a week.
+        The best junk removal service in Los Angeles explains how it prices, gives you a quote
+        before loading, disposes of your items legally, does all the lifting, and fits your
+        schedule. Dump Happy is built around exactly those standards, with a free quote on every
+        job and crews out 10am to 8pm, seven days a week.
       </p>
       <p>
         Here are the criteria that matter, and how Dump Happy meets each one, without fake rankings
@@ -29,11 +29,12 @@ export default function BestJunkRemovalServiceLosAngelesBody() {
       <h2>7 criteria that separate the best junk removal companies</h2>
       <ol>
         <li>
-          <strong>Posted prices.</strong> You should be able to budget before you call. Dump Happy
-          publishes every load tier on our <Link href="/pricing">pricing page</Link>.
+          <strong>Clear pricing.</strong> You should know what drives the price before you book.
+          Dump Happy quotes on weight, crew size, accessibility, and time, and explains it on our{" "}
+          <Link href="/pricing">pricing page</Link>.
         </li>
         <li>
-          <strong>A firm quote before loading.</strong> You should know the price before anything
+          <strong>A quote before loading.</strong> You should know the price before anything
           goes in the truck, and any change should be explained and agreed to first. That&apos;s
           how we work.
         </li>
@@ -73,42 +74,33 @@ export default function BestJunkRemovalServiceLosAngelesBody() {
       <h2>How much should the best junk removal service in LA cost?</h2>
       <p>
         The best service isn&apos;t the cheapest quote; it&apos;s the one whose price includes
-        everything: labor, loading, disposal fees, and cleanup. Dump Happy prices by how much truck
-        space your items fill:
+        everything: labor, loading, disposal fees, and cleanup. Dump Happy quotes every job on four
+        things:
       </p>
-      <table>
-        <thead>
-          <tr>
-            <th>Load size</th>
-            <th>Starting price</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td>Quarter load</td>
-            <td>$454</td>
-          </tr>
-          <tr>
-            <td>Half load</td>
-            <td>$624</td>
-          </tr>
-          <tr>
-            <td>3/4 load</td>
-            <td>$794</td>
-          </tr>
-          <tr>
-            <td>Full load (16ft trailer)</td>
-            <td>$964</td>
-          </tr>
-        </tbody>
-      </table>
+      <ul>
+        <li>
+          <strong>Weight.</strong> A pile of concrete or a piano costs more to haul and dump than
+          the same amount of cushions and boxes.
+        </li>
+        <li>
+          <strong>Crew size.</strong> A sleeper sofa or a safe may need three or four people.
+        </li>
+        <li>
+          <strong>Accessibility.</strong> Stairs, a long carry, or no parking near the door add
+          work.
+        </li>
+        <li>
+          <strong>Time.</strong> How long the job takes from first item to final sweep.
+        </li>
+      </ul>
       <p>
-        Our <Link href="/blog/junk-removal-cost-los-angeles">LA junk removal cost guide</Link>{" "}
-        explains what moves the number within a tier, and{" "}
+        The quote is free, and you&apos;ll have it before anything is loaded. Our <Link href="/pricing">pricing page</Link> walks through each factor, our{" "}
+        <Link href="/blog/junk-removal-cost-los-angeles">LA junk removal cost guide</Link>{" "}
+        covers what moves the number, and{" "}
         <Link href="/blog/cheapest-way-to-get-rid-of-junk-los-angeles">
           the cheapest way to get rid of junk in LA
         </Link>{" "}
-        shows how to land in the smallest one.
+        shows how to keep it down.
       </p>
 
       <h2>What does a Dump Happy crew do on pickup day?</h2>

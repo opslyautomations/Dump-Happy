@@ -11,7 +11,6 @@ import {
   type FaqItem,
 } from "@/lib/seo";
 import { SITE } from "@/lib/data/site";
-import { PRICING_TIERS, MATTRESS_PICKUP_PRICE, formatPrice } from "@/lib/data/pricing";
 import { ART_STUDIO_PHOTO } from "@/lib/data/gallery";
 import { FAQAccordion } from "@/components/FAQAccordion";
 import { JsonLd } from "@/components/JsonLd";
@@ -33,9 +32,6 @@ export const metadata: Metadata = buildMetadata({
     "Meet Jason Thomas, the Mid-City Los Angeles native behind Dump Happy: a family legacy in hauling, no-judgment clean-outs, and five-star junk removal across LA.",
   path: "/about",
 });
-
-const junkFrom = formatPrice(PRICING_TIERS[0].priceFrom);
-const junkTo = formatPrice(PRICING_TIERS[PRICING_TIERS.length - 1].priceFrom);
 
 const faqs: FaqItem[] = [
   {
@@ -70,7 +66,8 @@ const faqs: FaqItem[] = [
   },
   {
     question: "How much does Dump Happy charge?",
-    answer: `Pricing is based on how much space your items take in the truck, starting at ${junkFrom} for a quarter load and up to ${junkTo} for a full 16ft trailer. Mattress pickup starts at ${formatPrice(MATTRESS_PICKUP_PRICE)}. You get a firm quote before we start loading, with no hidden fees.`,
+    answer:
+      "Every job is quoted on its own, based on weight, crew size, accessibility (stairs, distance, parking), and time. Quotes are free, and you get your price before we start loading, with no hidden fees. Call or text (424) 356-4141.",
   },
 ];
 
@@ -118,8 +115,8 @@ const HOW_WE_WORK = [
     body: "We don't just haul it away. We rake, sweep, and blow the space clean before we leave, so what's left is a room you can actually use.",
   },
   {
-    title: "Honest, load-based pricing",
-    body: "You pay for the space your items take in the truck, and you get a firm quote before we load anything. No hidden fees, no surprises.",
+    title: "Honest, upfront quotes",
+    body: "We quote on weight, crew, access, and time, and you get your price before we load anything. No hidden fees, no surprises.",
   },
   {
     title: "You deal with the owner",

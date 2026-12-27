@@ -1,4 +1,3 @@
-import { MATTRESS_PICKUP_PRICE, formatPrice } from "@/lib/data/pricing";
 import Link from "next/link";
 
 export default function MattressPickupLosAngelesBody() {
@@ -6,8 +5,8 @@ export default function MattressPickupLosAngelesBody() {
     <>
       <p>
         For mattress pickup in Los Angeles, book Dump Happy: we offer same-day or next-day pickup
-        when the schedule allows, carry the mattress out of any room, and recycle it, starting at
-        {formatPrice(MATTRESS_PICKUP_PRICE)}. Scheduled pickups are available for a time that suits you.
+        when the schedule allows, carry the mattress out of any room, and recycle it. Scheduled
+        pickups are available for a time that suits you.
       </p>
       <p>
         Call <a href="tel:+14243564141">(424) 356-4141</a> or{" "}
@@ -63,30 +62,28 @@ export default function MattressPickupLosAngelesBody() {
 
       <h2>How much does mattress pickup cost in LA?</h2>
       <p>
-        Dump Happy prices by load size, not per item. A single mattress pickup
-        starts at {formatPrice(MATTRESS_PICKUP_PRICE)} and usually covers the box spring and bed frame too. Bigger jobs move up
-        the load tiers:
+        Dump Happy quotes every pickup on its own. Four things set the price:
       </p>
       <ul>
         <li>
-          <strong>Mattress pickup:</strong> from {formatPrice(MATTRESS_PICKUP_PRICE)}
+          <strong>Weight:</strong> a king pillow-top with a box spring weighs a lot more than a
+          twin foam mattress.
         </li>
         <li>
-          <strong>Quarter load:</strong> from $454
+          <strong>Crew size:</strong> one person can&apos;t carry a king down three flights. Big
+          mattresses and tight stairwells often need two or more.
         </li>
         <li>
-          <strong>Half load:</strong> from $624
+          <strong>Accessibility:</strong> stairs, small elevators, long hallways, and where the
+          truck can park.
         </li>
         <li>
-          <strong>3/4 load:</strong> from $794
-        </li>
-        <li>
-          <strong>Full load:</strong> from $964
+          <strong>Time:</strong> how long it takes to get everything out and loaded.
         </li>
       </ul>
       <p>
-        You get a firm price before anything is lifted. See the{" "}
-        <Link href="/pricing">full pricing page</Link> or{" "}
+        You get the quote before anything is lifted. See our{" "}
+        <Link href="/pricing">pricing page</Link> or{" "}
         <Link href="/blog/mattress-removal-cost-los-angeles">mattress removal costs in LA</Link>.
         Searching for a free option? Our guide to{" "}
         <Link href="/blog/free-mattress-pickup-los-angeles">
@@ -111,8 +108,7 @@ export default function MattressPickupLosAngelesBody() {
       <p>
         For move-outs, book the pickup for a day or two before your inspection so there&apos;s a
         buffer if anything shifts. Property managers clearing several units can group the
-        mattresses into one scheduled pickup, which usually costs less than separate trips because
-        pricing is based on load size. If you&apos;re in a high-rise, let us know whether the
+        mattresses into one scheduled pickup instead of paying for separate trips. If you&apos;re in a high-rise, let us know whether the
         elevator needs to be reserved or padded.
       </p>
 

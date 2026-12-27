@@ -4,162 +4,143 @@ export default function JunkRemovalCostLosAngelesBody() {
   return (
     <>
       <p>
-        Junk removal in Los Angeles typically costs between $454 and $964 with Dump Happy,
-        depending on how much space your items take up in the truck. A few items or a single
-        bulky piece starts at $454; a full 16ft trailer load for a whole-property clean-out
-        starts at $964. Labor, hauling, and disposal fees are included in the quote.
+        Junk removal in Los Angeles costs different amounts for different jobs, so Dump Happy
+        doesn&apos;t post a price list. We quote every job individually based on four things: how
+        much your items weigh, how many people it takes, how easy they are to reach (stairs,
+        distance, parking), and how long the job will take. Labor, hauling, and disposal fees are
+        included in the quote, and you get it before loading starts.
       </p>
       <p>
-        Reputable haulers don&apos;t price by the hour or by counting individual items. They
-        price by volume, which is why the most useful way to estimate your cost is to picture
-        how much of a truck your junk would fill.
+        That&apos;s an honest answer, even if it isn&apos;t a single number. A loveseat by the front
+        door and a packed garage at the bottom of a hillside driveway are not the same job, and
+        they shouldn&apos;t cost the same.
       </p>
       <p>
-        <strong>Want your exact price?</strong> Call Dump Happy at (424) 356-4141 or{" "}
+        <strong>Want your exact price?</strong> Call or text Dump Happy at (424) 356-4141 or{" "}
         <Link href="/contact">get a free quote</Link> with a few photos.
       </p>
 
       <h2>How much is junk removal in Los Angeles?</h2>
-      <p>Here&apos;s what each Dump Happy load tier costs and what it usually covers:</p>
-      <table>
-        <thead>
-          <tr>
-            <th>Load size</th>
-            <th>Starting price</th>
-            <th>Typical job</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td>Quarter load</td>
-            <td>$454</td>
-            <td>A small room&apos;s worth of furniture and boxes</td>
-          </tr>
-          <tr>
-            <td>Half load</td>
-            <td>$624</td>
-            <td>A garage corner or a couple of rooms</td>
-          </tr>
-          <tr>
-            <td>Three-quarter load</td>
-            <td>$794</td>
-            <td>A packed garage or large multi-room clear-out</td>
-          </tr>
-          <tr>
-            <td>Full load (16ft trailer)</td>
-            <td>$964</td>
-            <td>Whole-home, estate, or hoarding clean-outs</td>
-          </tr>
-        </tbody>
-      </table>
+      <p>It depends on these four factors. Here&apos;s how each one plays out:</p>
+      <ul>
+        <li>
+          <strong>Weight:</strong> heavy items take more effort to move and cost more to dispose
+          of. A treadmill, a piano, a pile of old tile, or a stack of wet carpet weighs far more
+          than a room of boxes and lamps.
+        </li>
+        <li>
+          <strong>Crew size:</strong> some jobs need two people. A sleeper sofa down a staircase, a
+          gun safe, or a full estate clean-out may need more hands to do it safely and on time.
+        </li>
+        <li>
+          <strong>Accessibility:</strong> a ground-floor pickup with the truck parked in the
+          driveway is quick. A third-floor walk-up, a long carry from a backyard, a tight alley, or
+          no parking near the building adds work.
+        </li>
+        <li>
+          <strong>Time:</strong> everything above adds up to how long the crew is on site. A
+          single-item pickup might take minutes. A whole-home clean-out can take most of a day.
+        </li>
+      </ul>
       <p>
-        The full breakdown is on our <Link href="/pricing">pricing page</Link>. If budget is the
-        main concern, read{" "}
+        Our <Link href="/pricing">pricing page</Link> shows how these factors fit together. If
+        budget is the main concern, read{" "}
         <Link href="/blog/cheapest-way-to-get-rid-of-junk-los-angeles">
           the cheapest ways to get rid of junk in LA
         </Link>
         .
       </p>
 
-      <h2>Why load-based pricing makes more sense than hourly pricing</h2>
+      <h2>Why we quote on the actual job</h2>
       <p>
-        Hourly pricing punishes you for a slow parking spot or a long walk from the door to the
-        driveway. Per-item pricing sounds simple until you&apos;re arguing over whether a
-        nightstand counts the same as a sectional sofa. Pricing by truck volume solves both
-        problems: you&apos;re charged for the physical space your stuff occupies, which is the
-        actual cost driver for the crew — fuel, dump fees, and labor all scale with volume, not
-        with the clock.
+        Per-item pricing sounds simple until you&apos;re arguing over whether a nightstand counts
+        the same as a sectional sofa. Pure hourly pricing with no estimate leaves you guessing
+        until the end. Quoting on weight, crew, access, and time covers what actually drives the
+        work: how hard the items are to move, how many people it takes, and how long they&apos;re
+        there. You see the number before anything goes in the truck.
       </p>
 
-      <h2>What actually makes a load bigger or smaller</h2>
+      <h2>What pushes the price up or down</h2>
       <p>
-        Two garages can look similarly &quot;full&quot; and still land in different tiers. A few
-        things shift the estimate up or down:
+        Two garages can look equally &quot;full&quot; and still get different quotes. A few things
+        shift the number:
       </p>
       <ul>
         <li>
-          <strong>Item count and bulk:</strong> Five boxes of books take up far less truck space
-          than five boxes of loose packing peanuts around a lamp. Dense, stackable items are more
-          efficient to load than bulky, awkward ones.
+          <strong>Heavy or dense items:</strong> five boxes of books are much heavier than five
+          boxes of packing peanuts. Appliances, exercise equipment, and construction debris add
+          weight fast.
         </li>
         <li>
-          <strong>Disassembly needed:</strong> A bed frame or sectional that has to be broken down
-          on-site adds time and sometimes changes how efficiently it packs into the truck.
+          <strong>Disassembly needed:</strong> a bed frame or sectional that has to be broken down
+          on-site adds time.
         </li>
         <li>
-          <strong>Access and stairs:</strong> A ground-floor pickup with a clear path to the truck
-          is quick. A third-floor walk-up, a long carry from a backyard, or a tight alley adds
-          labor even though the volume in the truck hasn&apos;t changed — which is why access is
-          always part of an honest quote.
+          <strong>Stairs and long carries:</strong> a third-floor walk-up or a long walk from a
+          backyard means more labor, and sometimes a bigger crew.
         </li>
         <li>
-          <strong>What&apos;s mixed in:</strong> A load that&apos;s entirely one category (say, all
-          furniture) is more predictable than a mixed load with appliances, yard waste, and
-          general junk, since different materials sometimes route to different disposal facilities
-          on the back end.
+          <strong>Prep you do ahead:</strong> a clear path to the door, items grouped in one spot,
+          and a parking space held for the truck all cut time on site.
+        </li>
+        <li>
+          <strong>What&apos;s mixed in:</strong> a load with appliances, yard waste, and general
+          junk sometimes routes to different disposal facilities, which can add handling.
         </li>
       </ul>
 
       <h2>What LA-specific logistics do to a quote</h2>
       <p>
-        Pricing by volume is consistent, but Los Angeles adds its own wrinkles that a fair quote
-        has to account for. A single-family home in Westchester with a wide driveway is a very
-        different loading job than a walk-up apartment in Koreatown with metered street parking
-        and no loading zone. Hillside properties in Beverly Hills or Brentwood sometimes mean a
-        long carry down a driveway or a set of exterior stairs before anything reaches the truck.
-        None of this changes which tier your junk falls into, but it does change how long the
-        pickup takes — which is exactly why we ask about the property, not just the items, when
-        building a quote.
+        Los Angeles adds its own wrinkles. A single-family home in Westchester with a wide
+        driveway is a very different job than a walk-up apartment in Koreatown with metered street
+        parking and no loading zone. Hillside properties in Beverly Hills or Brentwood sometimes
+        mean a long carry down a driveway or a set of exterior stairs before anything reaches the
+        truck. That&apos;s why we ask about the property, not just the items, when we build a
+        quote.
       </p>
 
       <h3>Same-day pickups vs. scheduled appointments</h3>
       <p>
-        Load size also interacts with scheduling. A single-item pickup or a small load is often
-        something we can slot in same-day, since it doesn&apos;t require much planning around
-        truck space. A three-quarter or full load — especially one tied to a move-out date or an
-        estate timeline — is worth scheduling ahead of time so the right size truck and crew are
-        already lined up when you need them.
+        Job size also affects scheduling. A single item or a small pickup is often something we
+        can slot in same-day. A big clean-out, especially one tied to a move-out date or an estate
+        timeline, is worth scheduling ahead so the right crew is lined up when you need them.
       </p>
 
       <h2>How to get an accurate quote the first time</h2>
       <p>
-        The fastest way to get a number that actually holds up on pickup day is to give us a clear
-        picture up front — a few photos of the space, an honest count of the big items, and a
-        heads-up about stairs, elevators, or long carries. That&apos;s enough for our team to place
-        your job into the right tier before a truck ever leaves the yard. If you&apos;re not sure
-        which tier your situation falls into, that&apos;s a normal question, not a hard one — send
-        us the details through <Link href="/contact">our contact page</Link> and we&apos;ll walk
-        you through it.
+        Give us a clear picture up front: a few photos of the space, an honest count of the big
+        items, anything especially heavy, and a heads-up about stairs, elevators, long carries, or
+        parking. That&apos;s usually enough for an accurate quote before a truck leaves the yard.
+        If you&apos;re not sure what to send, that&apos;s a normal question. Send us the details
+        through <Link href="/contact">our contact page</Link> and we&apos;ll walk you through it.
       </p>
       <p>
         Whether it&apos;s a single old couch or a full property that needs clearing, the goal is
-        the same: a quote that matches what actually shows up in the truck. Take a look at our{" "}
+        the same: a quote that matches the job. Take a look at our{" "}
         <Link href="/services/junk-removal">junk removal service</Link> for the full rundown of
         what we haul, and reach out whenever you&apos;re ready for a real number.
       </p>
 
-      <h2>Common questions about pricing by load</h2>
+      <h2>Common questions about junk removal pricing</h2>
       <h3>Can a quote change after the crew arrives?</h3>
       <p>
         Sometimes, but it should never be a surprise. If a job turns out to include more than what
-        was described — an extra room, items hidden behind other items, or something that requires
-        disassembly nobody mentioned — a good crew will explain the change and confirm it with you
-        before loading anything, not after the truck is already full.
+        was described, like an extra room, items hidden behind other items, or something that
+        needs disassembly nobody mentioned, a good crew will explain the change and confirm it with
+        you before loading anything, not after the truck is already full.
       </p>
       <h3>Is it cheaper to break one big job into several small pickups?</h3>
       <p>
-        Almost never. Multiple separate pickups mean multiple trips, multiple scheduling windows,
-        and more total handling time than consolidating into one visit at the right tier. If
-        you&apos;re debating whether to call for a few items now and the rest later, it&apos;s
-        worth asking for a combined estimate first.
+        Almost never. Multiple pickups mean multiple trips, multiple scheduling windows, and more
+        total time than one visit. If you&apos;re debating whether to call for a few items now and
+        the rest later, ask for a combined quote first.
       </p>
-      <h3>Does the type of junk affect the price within the same tier?</h3>
+      <h3>Does the type of junk affect the price?</h3>
       <p>
-        Generally no — a quarter load of furniture and a quarter load of boxed household items
-        both fall into the same tier if they occupy similar truck space. What can shift things is
-        whether an item needs special handling on the back end, like an appliance requiring
-        certified disposal, since that&apos;s about the item category rather than the volume
-        itself.
+        It can. Heavy materials like concrete, tile, or appliances take more effort than light
+        household items, and some items, like appliances that need certified disposal, need
+        special handling on the back end. Tell us what&apos;s in the pile and we&apos;ll factor it
+        in.
       </p>
 
       <h2>Get your junk removal quote</h2>

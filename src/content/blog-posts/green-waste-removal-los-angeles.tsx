@@ -6,12 +6,12 @@ export default function GreenWasteRemovalLosAngelesBody() {
       <p>
         For green waste removal in Los Angeles, book Dump Happy: our crew loads branches,
         trimmings, leaves, grass, brush, and weeds from anywhere on your property and delivers
-        them to an organics facility where they&apos;re turned into compost or mulch, from $454.
+        them to an organics facility where they&apos;re turned into compost or mulch.
       </p>
       <p>
         Call (424) 356-4141 or <Link href="/contact">get a free quote</Link> for{" "}
-        <Link href="/services/yard-waste-removal">yard waste removal</Link>, and see every load
-        tier on our <Link href="/pricing">pricing page</Link>. This guide covers what counts as
+        <Link href="/services/yard-waste-removal">yard waste removal</Link>, and see how we
+        price jobs on our <Link href="/pricing">pricing page</Link>. This guide covers what counts as
         green waste, what doesn&apos;t, and how a pickup works.
       </p>
 
@@ -73,8 +73,8 @@ export default function GreenWasteRemovalLosAngelesBody() {
       </p>
       <ol>
         <li>
-          <strong>Get a free quote.</strong> Send a photo or describe the pile, and we price it by
-          how much truck space it fills.
+          <strong>Get a free quote.</strong> Send a photo or describe the pile and where it sits.
+          We price it on weight, crew size, access, and time.
         </li>
         <li>
           <strong>Schedule a time.</strong> We work 10am to 8pm, seven days a week, with same-day
@@ -116,14 +116,14 @@ export default function GreenWasteRemovalLosAngelesBody() {
 
       <h2>How much does green waste removal cost?</h2>
       <p>
-        Dump Happy prices green waste removal by how much space the load takes in the truck,
-        with no per-bag or per-branch fees. Loads start at $454 for a quarter load, and a full
-        truck starts at $964. Our{" "}
+        Every job is quoted on its own, with no per-bag or per-branch fees. The price depends
+        on how heavy the debris is, how many people it takes, how hard the pile is to reach, and
+        how long the job runs. Our{" "}
         <Link href="/blog/green-waste-removal-cost-los-angeles">
           green waste removal cost breakdown
         </Link>{" "}
-        walks through each tier and what typically fits, and every tier is on our{" "}
-        <Link href="/pricing">pricing page</Link>.
+        walks through each factor, and our <Link href="/pricing">pricing page</Link> shows how
+        they fit together.
       </p>
 
       <h2>Is there green waste removal near me?</h2>
@@ -148,7 +148,7 @@ export default function GreenWasteRemovalLosAngelesBody() {
         </li>
         <li>
           <strong>Flag hard-to-reach piles.</strong> Tell the crew about side yards, slopes, or
-          narrow gates so they plan the carry.
+          narrow gates so the quote and the carry plan are right.
         </li>
         <li>
           <strong>Snap a photo.</strong> A picture of the pile is the fastest way to get an

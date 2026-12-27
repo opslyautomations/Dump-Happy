@@ -10,7 +10,7 @@ export default function WhatHappensToJunkAfterPickupBody() {
       </p>
       <p>
         Ready to book? Call (424) 356-4141 or <Link href="/contact">get a free quote</Link>.
-        Pricing starts at $454 and includes labor, hauling, and disposal.
+        Every quote includes labor, hauling, and disposal.
       </p>
 
       <h2>Where does junk go after removal?</h2>
@@ -95,10 +95,9 @@ export default function WhatHappensToJunkAfterPickupBody() {
         Skipping the sort and sending every load straight to the dump would be faster. We
         don&apos;t do it. Usable furniture is worth something to a family that needs it, and metal,
         foam, and springs are worth something to recyclers. Sorting is part of what
-        you&apos;re paying for, and it&apos;s also why load composition is part of your quote. See{" "}
-        <Link href="/pricing">pricing</Link> for how load tiers work.
+        you&apos;re paying for. The quote itself is based on weight, crew size, access, and
+        time. See <Link href="/pricing">pricing</Link> for how it works.
       </p>
-      {/* [FACT CHECK: "load composition is part of your quote" conflicts with load-size-only pricing used elsewhere on the site. Confirm which is right.] */}
 
       <h2>Do I need to sort my junk before pickup?</h2>
       <p>

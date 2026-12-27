@@ -1,4 +1,3 @@
-import { MATTRESS_PICKUP_PRICE, formatPrice } from "@/lib/data/pricing";
 import Link from "next/link";
 
 export default function FreeMattressPickupLosAngelesBody() {
@@ -7,8 +6,7 @@ export default function FreeMattressPickupLosAngelesBody() {
       <p>
         If you&apos;re searching for free mattress pickup in Los Angeles, what you most likely want
         is a mattress gone without hassle. Dump Happy does that: our crew carries it out of any
-        room, hauls it away, and recycles it, starting at {formatPrice(MATTRESS_PICKUP_PRICE)} with a firm price
-        before we lift anything.
+        room, hauls it away, and recycles it, and you get your quote before we lift anything.
       </p>
       <p>
         Call <a href="tel:+14243564141">(424) 356-4141</a> or{" "}
@@ -18,33 +16,36 @@ export default function FreeMattressPickupLosAngelesBody() {
 
       <h2>What does mattress pickup in Los Angeles cost?</h2>
       <p>
-        Dump Happy prices by how much truck space your items take up, not per piece. A mattress
-        pickup usually fits in our quarter-load tier:
+        It depends on the job. Dump Happy quotes every pickup on four things:
       </p>
       <ul>
         <li>
-          <strong>Mattress pickup:</strong> from {formatPrice(MATTRESS_PICKUP_PRICE)}
+          <strong>Weight.</strong> A twin foam mattress is light. A king pillow-top with a box
+          spring is not.
         </li>
         <li>
-          <strong>Quarter load:</strong> from $454
+          <strong>Crew size.</strong> One mattress may take two people. Several mattresses plus
+          frames may take more.
         </li>
         <li>
-          <strong>Half load:</strong> from $624
+          <strong>Accessibility.</strong> A ground-floor bedroom is easy. A third-floor walk-up, a
+          tight stairwell, or parking a block away takes more work.
         </li>
         <li>
-          <strong>3/4 load:</strong> from $794
-        </li>
-        <li>
-          <strong>Full load (16ft trailer):</strong> from $964
+          <strong>Time.</strong> How long it takes to carry everything out and load it.
         </li>
       </ul>
+      <p>
+        One mattress from an easy-access bedroom is a small job. Add a box spring, frame, stairs,
+        or a long carry and the quote goes up.
+      </p>
       <p>
         See our <Link href="/pricing">pricing page</Link> or the deeper breakdown in{" "}
         <Link href="/blog/mattress-removal-cost-los-angeles">what mattress removal costs in LA</Link>
         .
       </p>
 
-      <h2>What&apos;s included in the price?</h2>
+      <h2>What&apos;s included in the quote?</h2>
       <ul>
         <li>Carrying the mattress out of the bedroom, down any stairs</li>
         <li>Loading and hauling</li>
@@ -52,7 +53,8 @@ export default function FreeMattressPickupLosAngelesBody() {
         <li>Room for a box spring, frame, and other items in the same load</li>
       </ul>
       <p>
-        Stairs and walk-ups don&apos;t add to the price. Carrying it out is part of the job.
+        Carrying it out is part of the job. Stairs and walk-ups are fine. Just tell us about them,
+        since access is one of the things your quote is based on.
       </p>
 
       <h2>How do I book a mattress pickup?</h2>
@@ -62,7 +64,7 @@ export default function FreeMattressPickupLosAngelesBody() {
           <Link href="/contact">request a free quote online</Link>.
         </li>
         <li>Send a photo and tell us the floor, elevator access, and parking.</li>
-        <li>Get a firm price and pick a time.</li>
+        <li>Get your quote and pick a time.</li>
         <li>Our crew arrives, carries everything out, and takes it away.</li>
       </ol>
       <p>

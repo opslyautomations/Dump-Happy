@@ -6,7 +6,7 @@ import { Smile } from "@/components/motion/Smile";
 
 export type HeroBackground = { type: "solid" } | { type: "pattern"; tone?: "orange" | "charcoal" };
 
-const heroTrust = ["Upfront, load-based pricing", "Legal disposal, always", SITE.hoursShort];
+const heroTrust = ["Free, upfront quotes", "Legal disposal, always", SITE.hoursShort];
 
 /**
  * Inner-page hero: night background with drifting sunset glows and film grain,

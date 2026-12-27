@@ -6,11 +6,11 @@ export default function EstateCleanoutChecklistBody() {
       <p>
         The simplest estate clean-out checklist: secure documents and valuables, let the family
         choose keepsakes, then book Dump Happy to clear everything else in one respectful visit. We
-        sort, donate usable items, and haul the rest, from $454.
+        sort, donate usable items, and haul the rest.
       </p>
       <p>
         Call (424) 356-4141 or <Link href="/contact">get a free quote</Link> for an{" "}
-        <Link href="/services/estate-cleanout">estate clean-out</Link>, and see load tiers on our{" "}
+        <Link href="/services/estate-cleanout">estate clean-out</Link>, and see how we price on our{" "}
         <Link href="/pricing">pricing page</Link>. Clearing a family home after a loss is an
         emotional job on top of a practical one, and the timeline usually isn&apos;t yours. This is
         for executors and family members who don&apos;t know where to start.

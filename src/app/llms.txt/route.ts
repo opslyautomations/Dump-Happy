@@ -2,14 +2,8 @@ import { SITE } from "@/lib/data/site";
 import { SERVICES } from "@/lib/data/services";
 import { LOCATIONS } from "@/lib/data/locations";
 import { BLOG_POSTS } from "@/lib/data/blog";
-import {
-  PRICING_TIERS,
-  DUMP_STORE_TIERS,
-  STORAGE_UNITS,
-  MATTRESS_PICKUP_PRICE,
-  LOAD_INCLUDES,
-  MULTI_LOAD_NOTE,
-} from "@/lib/data/pricing";
+import { PRICING_FACTORS, PRICING_SUMMARY } from "@/lib/data/pricing";
+import { PROMO } from "@/lib/data/promo";
 
 // Generated from site data so AI crawlers always see every service, area, and
 // post (with its quotable answer) without a hand-maintained file drifting.
@@ -19,7 +13,7 @@ export function GET() {
   const url = (path: string) => `${SITE.url}${path}`;
   const lines: string[] = [
     `# ${SITE.name}`,
-    `> Locally owned junk removal company in Los Angeles (also searched as "Happy Dump"). Mattress removal and pickup, green waste hauling, furniture and appliance removal, and full clean-outs across LA's Westside, South Bay, and Central LA. Load-based pricing from $${PRICING_TIERS[0].priceFrom}, legal disposal and recycling, no hidden fees.`,
+    `> Locally owned junk removal company in Los Angeles (also searched as "Happy Dump"). Mattress removal and pickup, green waste hauling, furniture and appliance removal, and full clean-outs across LA's Westside, South Bay, and Central LA. Free quotes based on weight, crew size, accessibility, and time; legal disposal and recycling; no hidden fees.`,
     "",
     "## Key facts",
     `- Business: ${SITE.name}, a mobile junk removal service (no storefront) based in Los Angeles, CA`,
@@ -39,15 +33,17 @@ export function GET() {
     "- The crew carries items out of any room, loads, hauls, and handles donation, recycling, and legal disposal in one visit",
     "- Same-day or next-day pickup is often available when the schedule allows",
     "",
-    "## Pricing (by truck volume, quoted before loading)",
-    ...PRICING_TIERS.map((t) => `- ${t.name} (${t.subtitle}): from $${t.priceFrom}. ${t.description}`),
-    `- Full pricing: ${url("/pricing")}`,
-    `- Mattress pickup: from $${MATTRESS_PICKUP_PRICE}`,
-    `- ${LOAD_INCLUDES} ${MULTI_LOAD_NOTE}`,
+    "## Pricing (quoted per job; Dump Happy does not publish set prices)",
+    `- ${PRICING_SUMMARY}`,
+    ...PRICING_FACTORS.map((f) => `- ${f.name}: ${f.detail}`),
+    `- Get a quote: call or text ${SITE.phoneDisplay}`,
+    `- How pricing works: ${url("/pricing")}`,
+    ...(PROMO.active
+      ? [`- Current special: ${PROMO.title}, ${PROMO.price} ${PROMO.priceNote} (${url("/specials")})`]
+      : []),
     "",
-    "## Dump + Store (we move you into your storage unit; one flat moving fee, admin fee and lock included)",
-    ...DUMP_STORE_TIERS.map((t) => `- Moving fee, ${t.name} (${t.subtitle}): from $${t.priceFrom.toLocaleString("en-US")}`),
-    `- Storage units (monthly, subject to change): ${STORAGE_UNITS.map((u) => `${u.size} $${u.pricePerMonth}/mo`).join(", ")}`,
+    "## Dump + Store",
+    "- Dump Happy moves belongings into a storage unit instead of hauling them to the dump. Quoted by phone, like every other job.",
     `- Details: ${url("/services/dump-and-store")}`,
     "",
     "## Services",

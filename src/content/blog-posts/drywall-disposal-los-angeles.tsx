@@ -1,5 +1,4 @@
 import Link from "next/link";
-import { PRICING_TIERS, formatPrice } from "@/lib/data/pricing";
 import { SITE } from "@/lib/data/site";
 
 export default function DrywallDisposalLosAngelesBody() {
@@ -8,8 +7,7 @@ export default function DrywallDisposalLosAngelesBody() {
       <p>
         The easiest way to dispose of drywall in Los Angeles is to book Dump Happy. We load the
         broken sheets, scraps, and the rest of the remodel debris, and route it to construction
-        and demolition (C&amp;D) recycling facilities, from {formatPrice(PRICING_TIERS[0].priceFrom)}{" "}
-        a load. Drywall doesn&apos;t belong in your trash cart, and bags of it left at the curb
+        and demolition (C&amp;D) recycling facilities. Drywall doesn&apos;t belong in your trash cart, and bags of it left at the curb
         count as illegal dumping.
       </p>
       <p>
@@ -58,10 +56,11 @@ export default function DrywallDisposalLosAngelesBody() {
 
       <h2>How much does drywall disposal cost?</h2>
       <p>
-        We price by truck space. A small patch-and-repair pile usually fits a quarter load (from{" "}
-        {formatPrice(PRICING_TIERS[0].priceFrom)}). A full room or bathroom gut runs higher.
-        Because drywall is heavy, very large loads are quoted on volume and weight. You get a
-        firm price before loading. See the <Link href="/pricing">pricing page</Link>.
+        We quote every job on weight, crew size, accessibility, and time. Drywall is heavy, so
+        weight matters more than it does for most junk, and wet drywall weighs even more. A small
+        patch-and-repair pile in the driveway is a quick job. A full room or bathroom gut runs
+        higher, and so does debris that has to come down stairs or out of a backyard. You get
+        your quote before loading. See the <Link href="/pricing">pricing page</Link>.
       </p>
 
       <h2>What else can go in the same load?</h2>

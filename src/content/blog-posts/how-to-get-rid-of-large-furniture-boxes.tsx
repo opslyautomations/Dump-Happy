@@ -6,7 +6,7 @@ export default function HowToGetRidOfLargeFurnitureBoxesBody() {
       <p>
         The easiest way to get rid of large furniture boxes in Los Angeles is to book Dump Happy:
         we haul the boxes, the foam and packing material, and the old furniture they replaced in
-        one trip, starting at $454. No cutting, bundling, or waiting weeks for space.
+        one trip. No cutting, bundling, or waiting weeks for space.
       </p>
       <p>
         A new sofa, bed frame, or dresser can leave behind a box taller than you are, plus foam,
@@ -26,7 +26,7 @@ export default function HowToGetRidOfLargeFurnitureBoxesBody() {
         </li>
         <li>
           <strong>Send us a photo.</strong> Call (424) 356-4141 or use our{" "}
-          <Link href="/contact">quote form</Link>, and we&apos;ll tell you the load tier.
+          <Link href="/contact">quote form</Link>, and we&apos;ll give you a free quote.
         </li>
         <li>
           <strong>Pick a time.</strong> We&apos;re open 10am to 8pm, seven days a week, with
@@ -41,9 +41,9 @@ export default function HowToGetRidOfLargeFurnitureBoxesBody() {
       <h2>Can Dump Happy take the boxes and the old furniture together?</h2>
       <p>
         Yes, and that&apos;s usually the best value. When you replace furniture, the new
-        piece&apos;s box and the old piece need to go at the same time. Because we price by truck
-        space, not per item, the cardboard often rides along with the old sofa, mattress, or
-        dresser for little or nothing extra.
+        piece&apos;s box and the old piece need to go at the same time. Cardboard is light and
+        quick to load, so it adds little to a pickup that&apos;s already hauling the old sofa,
+        mattress, or dresser.
       </p>
       <p>
         See our <Link href="/services/furniture-removal">furniture removal</Link> and{" "}
@@ -79,40 +79,31 @@ export default function HowToGetRidOfLargeFurnitureBoxesBody() {
       </p>
 
       <h2>How much does it cost to haul away furniture boxes?</h2>
-      <table>
-        <thead>
-          <tr>
-            <th>Load size</th>
-            <th>Starting price</th>
-            <th>Typical box job</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td>Quarter load</td>
-            <td>$454</td>
-            <td>Boxes plus an old sofa or mattress</td>
-          </tr>
-          <tr>
-            <td>Half load</td>
-            <td>$624</td>
-            <td>A full move&apos;s worth of boxes and a few furniture pieces</td>
-          </tr>
-          <tr>
-            <td>3/4 load</td>
-            <td>$794</td>
-            <td>Boxes plus a room or two of furniture</td>
-          </tr>
-          <tr>
-            <td>Full load (16ft trailer)</td>
-            <td>$964</td>
-            <td>A whole-home move-out</td>
-          </tr>
-        </tbody>
-      </table>
       <p>
-        Labor, hauling, and disposal are included. See our <Link href="/pricing">pricing page</Link>{" "}
-        for details.
+        Every job gets its own quote, based on four things: weight, crew size, accessibility, and
+        time. Cardboard and foam are light and quick to load, so boxes alone are a small job. What
+        moves the number is everything around them:
+      </p>
+      <ul>
+        <li>
+          <strong>Weight:</strong> an old dresser or sleeper sofa going out with the boxes weighs
+          a lot more than the cardboard.
+        </li>
+        <li>
+          <strong>Crew size:</strong> a few boxes need one or two people. A whole move&apos;s worth
+          of boxes plus furniture may need more.
+        </li>
+        <li>
+          <strong>Accessibility:</strong> a pile in the garage is easy. A third-floor walk-up, a
+          long hallway, or no parking near the building adds carrying.
+        </li>
+        <li>
+          <strong>Time:</strong> all of that adds up to how long the crew is on site.
+        </li>
+      </ul>
+      <p>
+        Labor, hauling, and disposal are included, and you get the quote before we start. See our{" "}
+        <Link href="/pricing">pricing page</Link> for how it works.
       </p>
 
       <h2>What happens to the cardboard after pickup?</h2>

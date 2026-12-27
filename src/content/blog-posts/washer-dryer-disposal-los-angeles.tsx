@@ -1,5 +1,4 @@
 import Link from "next/link";
-import { PRICING_TIERS, formatPrice } from "@/lib/data/pricing";
 import { SITE } from "@/lib/data/site";
 
 export default function WasherDryerDisposalLosAngelesBody() {
@@ -9,7 +8,7 @@ export default function WasherDryerDisposalLosAngelesBody() {
         The easiest way to get rid of an old washer and dryer in Los Angeles is to book Dump
         Happy. We disconnect what&apos;s safe to disconnect, carry both machines out of the
         laundry room, garage, or upstairs closet, and send them to metal and appliance
-        recyclers, from {formatPrice(PRICING_TIERS[0].priceFrom)}. Working or dead, it
+        recyclers. Working or dead, it
         doesn&apos;t matter.
       </p>
       <p>
@@ -56,10 +55,11 @@ export default function WasherDryerDisposalLosAngelesBody() {
 
       <h2>How much does washer and dryer removal cost?</h2>
       <p>
-        We price by load size, not per appliance. A washer and dryer pair usually fits in a
-        quarter load, from {formatPrice(PRICING_TIERS[0].priceFrom)}, with room to add other
-        items in the same trip. Clearing a garage or a whole kitchen of appliances moves up the
-        tiers. See the <Link href="/pricing">pricing page</Link>.
+        Every job is quoted on its own, based on weight, crew size, accessibility, and time. A
+        washer and dryer are heavy, so they usually take two people. A ground-floor laundry room
+        by the driveway is quick. An upstairs closet with a narrow staircase takes more time
+        and care. You get your quote before we start, and you can add other items to the same
+        trip. See the <Link href="/pricing">pricing page</Link>.
       </p>
 
       <h2>What about the old fridge?</h2>

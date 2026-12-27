@@ -6,8 +6,7 @@ export default function WhatJunkHaulersCantTakeBody() {
       <p>
         The only thing junk haulers can&apos;t take is household hazardous waste: paint, chemicals,
         pesticides, motor oil, batteries, and asbestos. Everything else, from furniture and
-        appliances to electronics, mattresses, and yard debris, Dump Happy hauls away, starting at
-        $454.
+        appliances to electronics, mattresses, and yard debris, Dump Happy hauls away.
       </p>
       <p>
         Call (424) 356-4141 or <Link href="/contact">get a free quote</Link>. We&apos;re open 10am
@@ -76,7 +75,7 @@ export default function WhatJunkHaulersCantTakeBody() {
       </ul>
       <p>
         See all of our services under <Link href="/services/junk-removal">junk removal</Link>, and
-        load-based pricing on our <Link href="/pricing">pricing page</Link>.
+        how we price jobs on our <Link href="/pricing">pricing page</Link>.
       </p>
 
       <h2>Can you still clear a garage that has paint or chemicals in it?</h2>

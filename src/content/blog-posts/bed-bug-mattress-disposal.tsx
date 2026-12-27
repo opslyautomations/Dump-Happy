@@ -1,4 +1,3 @@
-import { MATTRESS_PICKUP_PRICE, formatPrice } from "@/lib/data/pricing";
 import Link from "next/link";
 
 export default function BedBugMattressDisposalBody() {
@@ -6,7 +5,7 @@ export default function BedBugMattressDisposalBody() {
     <>
       <p>
         To get rid of a mattress with bed bugs, seal it in plastic, label it, and book Dump Happy
-        to carry it out and haul it away, starting at {formatPrice(MATTRESS_PICKUP_PRICE)}. Our crew loads it separately so it
+        to carry it out and haul it away. Our crew loads it separately so it
         never sits in a hallway or on the curb, which is how bed bugs spread.
       </p>
       <p>
@@ -62,7 +61,7 @@ export default function BedBugMattressDisposalBody() {
       <p>
         If the frame, nightstands, or an old couch are infested too, add them to the same pickup.
         Removing everything at once is usually more effective than piece by piece, and with
-        load-based pricing you pay for space, not per item. See our{" "}
+        one visit means one quote. We price on weight, crew size, access, and time. See our{" "}
         <Link href="/pricing">pricing page</Link>.
       </p>
 

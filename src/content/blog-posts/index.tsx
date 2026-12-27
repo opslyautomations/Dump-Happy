@@ -1,6 +1,7 @@
 import type { ComponentType } from "react";
 
 import JunkRemovalCostLosAngeles from "./junk-removal-cost-los-angeles";
+import ChristmasTreeRemovalLosAngeles from "./christmas-tree-removal-los-angeles";
 import WhatJunkHaulersCantTake from "./what-junk-haulers-cant-take";
 import IllegalDumpingLosAngeles from "./illegal-dumping-los-angeles";
 import WhatHappensToJunkAfterPickup from "./what-happens-to-junk-after-pickup";
@@ -114,4 +115,5 @@ export const BLOG_BODIES: Record<string, ComponentType> = {
   "garage-cleanout-cost-los-angeles": GarageCleanoutCostLosAngeles,
   "drywall-disposal-los-angeles": DrywallDisposalLosAngeles,
   "office-furniture-removal-los-angeles": OfficeFurnitureRemovalLosAngeles,
+  "christmas-tree-removal-los-angeles": ChristmasTreeRemovalLosAngeles,
 };

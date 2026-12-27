@@ -1,5 +1,4 @@
 import Link from "next/link";
-import { MULTI_LOAD_NOTE, PRICING_TIERS, formatPrice } from "@/lib/data/pricing";
 import { SITE } from "@/lib/data/site";
 
 export default function OfficeFurnitureRemovalLosAngelesBody() {
@@ -8,8 +7,8 @@ export default function OfficeFurnitureRemovalLosAngelesBody() {
       <p>
         For office furniture removal in Los Angeles, book Dump Happy. We clear desks, chairs,
         cubicle panels, filing cabinets, conference tables, and old electronics. Usable pieces go
-        to donation, metal goes to recycling, and computers go to certified e-waste recyclers,
-        from {formatPrice(PRICING_TIERS[0].priceFrom)} a load. We work around building hours and
+        to donation, metal goes to recycling, and computers go to certified e-waste recyclers.
+        We work around building hours and
         loading docks.
       </p>
       <p>
@@ -34,7 +33,8 @@ export default function OfficeFurnitureRemovalLosAngelesBody() {
           <strong>Walkthrough or photos.</strong> We see the space and agree on what goes.
         </li>
         <li>
-          <strong>Firm quote by volume.</strong> {MULTI_LOAD_NOTE}
+          <strong>Free quote before we start.</strong> It&apos;s based on weight, crew size,
+          access, and time.
         </li>
         <li>
           <strong>Scheduled around your building.</strong> Tell us about freight elevators,
@@ -56,18 +56,36 @@ export default function OfficeFurnitureRemovalLosAngelesBody() {
 
       <h2>How much does office furniture removal cost?</h2>
       <p>
-        It&apos;s priced by truck space: from {formatPrice(PRICING_TIERS[0].priceFrom)} for a
-        quarter load to {formatPrice(PRICING_TIERS[PRICING_TIERS.length - 1].priceFrom)} for a
-        full load, with loading, haul-away, disposal, and cleanup included. A few desks and
-        chairs is a small job. A whole floor of cubicles runs several loads, and prices drop
-        after the first one. See the <Link href="/pricing">pricing page</Link>.
+        Every office job is quoted on its own. Four things set the price:
+      </p>
+      <ul>
+        <li>
+          <strong>Weight.</strong> Steel filing cabinets and solid conference tables are heavy.
+          Mesh chairs are not.
+        </li>
+        <li>
+          <strong>Crew size.</strong> A whole floor of cubicles needs more people to break down
+          and carry out than a few desks.
+        </li>
+        <li>
+          <strong>Accessibility.</strong> Freight elevator access, loading docks, stairs, and
+          parking all matter.
+        </li>
+        <li>
+          <strong>Time.</strong> Breakdown, loading, and after-hours windows add up.
+        </li>
+      </ul>
+      <p>
+        Loading, haul-away, disposal, and cleanup are included. A few desks and chairs is a
+        small job. A whole floor of cubicles is a big one. See how it works on the{" "}
+        <Link href="/pricing">pricing page</Link>.
       </p>
 
       <h2>Can you store some of it instead?</h2>
       <p>
         Yes. Moving offices or downsizing for a while? With{" "}
         <Link href="/services/dump-and-store">Dump + Store</Link> we haul what&apos;s going and
-        move the furniture you&apos;re keeping into a storage unit for one flat moving fee.
+        move the furniture you&apos;re keeping into a storage unit.
         Clearing furniture from a home office instead? See{" "}
         <Link href="/services/furniture-removal">furniture removal</Link>.
       </p>

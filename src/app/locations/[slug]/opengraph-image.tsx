@@ -9,6 +9,6 @@ export default async function Image({ params }: { params: Promise<{ slug: string
   const content = getLocationContent(slug);
   return renderOgImage(
     content ? content.h1 : "Junk Removal in Los Angeles, CA",
-    "Load-based pricing, legal disposal"
+    "Free quotes, legal disposal"
   );
 }

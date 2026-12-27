@@ -1,4 +1,3 @@
-import { MATTRESS_PICKUP_PRICE, formatPrice } from "@/lib/data/pricing";
 import Link from "next/link";
 
 export default function MattressRecyclingLosAngelesBody() {
@@ -7,8 +6,8 @@ export default function MattressRecyclingLosAngelesBody() {
       <p>
         The easiest way to get a mattress recycled in Los Angeles is to book Dump Happy: we carry
         it out of your home and route it to a California mattress recycler, where its steel, foam,
-        fiber, and wood are turned into new products instead of being buried in a landfill. Pickups
-        start at {formatPrice(MATTRESS_PICKUP_PRICE)}.
+        fiber, and wood are turned into new products instead of being buried in a landfill. The
+        quote is free.
       </p>
       <p>
         Call <a href="tel:+14243564141">(424) 356-4141</a> or{" "}
@@ -33,7 +32,7 @@ export default function MattressRecyclingLosAngelesBody() {
 
       <h2>How does Dump Happy get your mattress to a recycler?</h2>
       <ol>
-        <li>You book a pickup and get a firm, load-based price.</li>
+        <li>You book a pickup and get a free quote based on weight, crew size, access, and time.</li>
         <li>Our crew carries the mattress out from any room, stairs included.</li>
         <li>We keep mattresses and box springs separate from general junk on the truck.</li>
         <li>We deliver them to a California mattress recycler.</li>

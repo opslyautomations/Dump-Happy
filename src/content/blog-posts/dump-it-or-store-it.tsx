@@ -1,22 +1,13 @@
 import Link from "next/link";
-import { PRICING_TIERS, STORAGE_UNITS, formatPrice } from "@/lib/data/pricing";
 import { SITE } from "@/lib/data/site";
-
-const smallestUnit = STORAGE_UNITS[0];
-const nextUnit = STORAGE_UNITS[1];
-const yearOfSmallest = smallestUnit.pricePerMonth * 12;
-const sizeUpPerYear = (nextUnit.pricePerMonth - smallestUnit.pricePerMonth) * 12;
-const quarterLoad = PRICING_TIERS[0].priceFrom;
 
 export default function DumpItOrStoreItBody() {
   return (
     <>
       <p>
         Store it only if you&apos;ll use it again and it would cost more to replace than to keep.
-        Dump everything else before you move into storage. At{" "}
-        {formatPrice(smallestUnit.pricePerMonth)}/mo for a {smallestUnit.size}, a year of storage
-        is {formatPrice(yearOfSmallest)}, while a quarter-load junk pickup starts at{" "}
-        {formatPrice(quarterLoad)}. Dump Happy&apos;s{" "}
+        Dump everything else before you move into storage. Storage rent is paid every month for
+        as long as you keep the unit. A junk pickup is paid once. Dump Happy&apos;s{" "}
         <Link href="/services/dump-and-store">Dump + Store</Link> service does both in one job.
       </p>
       <p>
@@ -26,31 +17,14 @@ export default function DumpItOrStoreItBody() {
 
       <h2>What does it really cost to store junk?</h2>
       <p>
-        Storage rent never stops. Here&apos;s what keeping things costs over a year at current
-        rates (subject to change):
+        Storage rent never stops. Take the monthly rent on a unit and multiply it by 12. That&apos;s
+        what one year of keeping things costs, and most people keep a unit longer than they
+        planned.
       </p>
-      <table>
-        <thead>
-          <tr>
-            <th>Unit</th>
-            <th>Monthly</th>
-            <th>12 months</th>
-          </tr>
-        </thead>
-        <tbody>
-          {STORAGE_UNITS.map((u) => (
-            <tr key={u.size}>
-              <td>{u.size}</td>
-              <td>{formatPrice(u.pricePerMonth)}</td>
-              <td>{formatPrice(u.pricePerMonth * 12)}</td>
-            </tr>
-          ))}
-        </tbody>
-      </table>
       <p>
-        If clearing out the junk lets you drop from a {nextUnit.size} to a {smallestUnit.size},
-        that alone saves {formatPrice(sizeUpPerYear)} a year. A one-time haul-away pays for
-        itself in a couple of months.
+        Bigger units cost more every month. If clearing out the junk lets you drop down a unit
+        size, you save the difference every month you rent. A one-time haul-away is paid once,
+        so over time it can pay for itself.
       </p>
 
       <h2>A simple test: keep, store, or dump?</h2>
@@ -81,11 +55,11 @@ export default function DumpItOrStoreItBody() {
       <h2>How do I do both in one day?</h2>
       <p>
         Book <Link href="/services/dump-and-store">Dump + Store</Link>. We sort with you, haul
-        the junk as <Link href="/services/junk-removal">junk removal</Link> (priced by load from{" "}
-        {formatPrice(quarterLoad)}), and move the keepers into your unit for one flat moving fee
-        with the admin fee and lock included. See{" "}
+        the junk as <Link href="/services/junk-removal">junk removal</Link> and move the keepers
+        into your unit. Both parts are quoted on weight, crew size, accessibility, and time, and
+        you get your quote before we start. See{" "}
         <Link href="/blog/what-size-storage-unit-do-i-need">what size storage unit you need</Link>{" "}
-        and our full <Link href="/pricing">pricing</Link>.
+        and <Link href="/pricing">how we price</Link>.
       </p>
     </>
   );

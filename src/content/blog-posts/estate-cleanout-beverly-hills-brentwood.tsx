@@ -6,11 +6,12 @@ export default function EstateCleanoutBeverlyHillsBrentwoodBody() {
       <p>
         For an estate clean-out in Beverly Hills or Brentwood, book Dump Happy. We plan around big
         homes, canyon access, and the privacy these jobs need, then sort, donate, and haul
-        everything in one coordinated visit. Loads start at $454, and a full 16ft trailer is $964.
+        everything in one coordinated visit. Each job is quoted on weight, crew size, access, and
+        time, and hillside driveways and long carries are part of that.
       </p>
       <p>
         Call (424) 356-4141 or <Link href="/contact">get a free quote</Link> for an{" "}
-        <Link href="/services/estate-cleanout">estate clean-out</Link>, and see every tier on our{" "}
+        <Link href="/services/estate-cleanout">estate clean-out</Link>, and see how we price on our{" "}
         <Link href="/pricing">pricing page</Link>. These jobs usually involve a realtor, an estate
         manager, an executor, and a family dealing with grief and paperwork at the same time.
       </p>

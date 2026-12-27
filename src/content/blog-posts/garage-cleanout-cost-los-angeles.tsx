@@ -1,23 +1,15 @@
 import Link from "next/link";
-import { MULTI_LOAD_NOTE, PRICING_TIERS, formatPrice } from "@/lib/data/pricing";
 import { SITE } from "@/lib/data/site";
-
-const GARAGE_JOBS: Record<string, string> = {
-  quarter: "One corner: old furniture, a few boxes, a dead appliance",
-  half: "One wall or half a single-car garage",
-  "three-quarter": "A full single-car garage or a packed half of a two-car",
-  full: "A stuffed two-car garage, wall to wall",
-};
 
 export default function GarageCleanoutCostLosAngelesBody() {
   return (
     <>
       <p>
-        A garage clean-out in Los Angeles costs {formatPrice(PRICING_TIERS[0].priceFrom)} to{" "}
-        {formatPrice(PRICING_TIERS[PRICING_TIERS.length - 1].priceFrom)} per load with Dump Happy,
-        depending on how much of the truck it fills. A one-corner clear-out is usually a quarter
-        load, and a packed two-car garage often runs a full load or more. Sorting, loading,
-        hauling, disposal, and sweep-up are all included.
+        What a garage clean-out costs in Los Angeles depends on the garage. Dump Happy quotes
+        every job on four things: weight, crew size, accessibility, and time. A one-corner
+        clear-out is a small job. A packed two-car garage, wall to wall, takes a bigger crew and
+        more hours. Sorting, loading, hauling, disposal, and sweep-up are all included, and the
+        quote is free.
       </p>
       <p>
         Call or text <a href={`tel:${SITE.phoneRaw}`}>{SITE.phoneDisplay}</a> or{" "}
@@ -25,45 +17,43 @@ export default function GarageCleanoutCostLosAngelesBody() {
         <Link href="/services/garage-cleanout">garage clean-out</Link>.
       </p>
 
-      <h2>Garage clean-out prices by load</h2>
-      <table>
-        <thead>
-          <tr>
-            <th>Load</th>
-            <th>Price</th>
-            <th>Typical garage job</th>
-          </tr>
-        </thead>
-        <tbody>
-          {PRICING_TIERS.map((t) => (
-            <tr key={t.key}>
-              <td>
-                {t.name} ({t.subtitle})
-              </td>
-              <td>From {formatPrice(t.priceFrom)}</td>
-              <td>{GARAGE_JOBS[t.key]}</td>
-            </tr>
-          ))}
-        </tbody>
-      </table>
+      <h2>How Dump Happy prices a garage clean-out</h2>
+      <p>There&apos;s no price list. Every garage gets its own quote, based on:</p>
+      <ul>
+        <li>
+          <strong>Weight.</strong> Old gym equipment, tools, a dead chest freezer, and leftover
+          tile weigh a lot. Boxes of old clothes and holiday decorations don&apos;t.
+        </li>
+        <li>
+          <strong>Crew size.</strong> A workbench, a gun safe, or a garage fridge may need three
+          or four people.
+        </li>
+        <li>
+          <strong>Accessibility.</strong> A garage that opens onto the driveway is easy. A
+          detached garage down a long driveway, or an alley with no parking, takes more carrying.
+        </li>
+        <li>
+          <strong>Time.</strong> One corner might take under an hour. A full two-car garage with
+          sorting can take most of a day.
+        </li>
+      </ul>
       <p>
-        {MULTI_LOAD_NOTE} For big jobs, that adds up. Every tier is on the{" "}
-        <Link href="/pricing">pricing page</Link>.
+        Our <Link href="/pricing">pricing page</Link> walks through each factor.
       </p>
 
       <h2>What changes the price of a garage clean-out?</h2>
       <ul>
         <li>
-          <strong>Volume.</strong> This is the biggest factor. You pay for truck space, not hours.
+          <strong>How full it is.</strong> More stuff means more weight and more time.
         </li>
         <li>
-          <strong>Heavy materials.</strong> Concrete, tile, dirt, and roofing are dense and
-          priced differently. See{" "}
+          <strong>Heavy materials.</strong> Concrete, tile, dirt, and roofing are dense and cost
+          more to haul and dump. See{" "}
           <Link href="/services/construction-debris-removal">construction debris removal</Link>.
         </li>
         <li>
-          <strong>Access.</strong> A detached garage down a long driveway or an alley with no
-          parking takes more work.
+          <strong>Access.</strong> Clearing a path and saving a parking spot near the garage
+          door cuts carrying time.
         </li>
         <li>
           <strong>Hazardous waste.</strong> Paint, oil, and chemicals can&apos;t go in the truck
@@ -80,8 +70,8 @@ export default function GarageCleanoutCostLosAngelesBody() {
           through it.
         </li>
         <li>
-          <strong>Do it in one visit.</strong> One bigger load costs less than several small
-          ones.
+          <strong>Do it in one visit.</strong> One bigger job costs less than several small
+          ones, since the crew only drives out and sets up once.
         </li>
         <li>
           <strong>Let usable items go to donation.</strong> We route them for you.
@@ -101,9 +91,9 @@ export default function GarageCleanoutCostLosAngelesBody() {
         <Link href="/blog/washer-dryer-disposal-los-angeles">washer and dryer disposal</Link>.
       </p>
 
-      <h2>Get a firm garage clean-out price</h2>
+      <h2>Get your garage clean-out quote</h2>
       <p>
-        Send a few photos of the garage and you&apos;ll get a firm price before anything is
+        Send a few photos of the garage and you&apos;ll get your quote before anything is
         lifted. We serve LA&apos;s Westside, South Bay, and Central LA, including{" "}
         <Link href="/locations/westchester">Westchester</Link> (see our{" "}
         <Link href="/blog/garage-cleanout-westchester-lax">Westchester garage guide</Link>). Call

@@ -9,8 +9,8 @@ export default function LeavingFurnitureOnCurbFreeSignBody() {
       <p>
         Leaving furniture on the curb with a &quot;free&quot; sign in LA can still count as illegal
         dumping under California Penal Code 374.3, with fines starting at $250 per violation. The
-        legal, no-hassle alternative is to book Dump Happy: we carry it out, donate what&apos;s
-        usable, and dispose of the rest legally, starting at $454.
+        legal alternative is to book Dump Happy: we carry it out, donate what&apos;s usable, and
+        dispose of the rest legally.
       </p>
       <p>
         Call (424) 356-4141 or <Link href="/contact">get a free quote</Link>. We&apos;re open 10am
@@ -106,8 +106,8 @@ export default function LeavingFurnitureOnCurbFreeSignBody() {
           and the rest goes to proper disposal.
         </li>
         <li>
-          <strong>Clear pricing.</strong> Load-based pricing starts at $454 for a quarter load, with
-          labor, hauling, and disposal included. See <Link href="/pricing">pricing</Link>.
+          <strong>Clear pricing.</strong> We quote every job on weight, crew size, access, and
+          time, with labor, hauling, and disposal included. See <Link href="/pricing">pricing</Link>.
         </li>
       </ul>
       <p>

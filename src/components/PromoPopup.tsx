@@ -47,8 +47,9 @@ export function PromoPopup() {
   const dialogRef = useRef<HTMLDivElement>(null);
   const lastFocusedRef = useRef<HTMLElement | null>(null);
 
-  // Don't interrupt someone who just submitted a quote request.
-  const suppressed = !PROMO.active || pathname === "/thank-you";
+  // Don't interrupt someone who just submitted a quote request, or someone
+  // already reading the offer itself.
+  const suppressed = !PROMO.active || pathname === "/thank-you" || pathname === "/specials";
   const onBlog = pathname.startsWith("/blog");
 
   const close = useCallback(() => {
@@ -174,33 +175,32 @@ export function PromoPopup() {
           </svg>
         </button>
 
-        <div className="bg-brand-orange px-6 pb-6 pt-8 text-center">
-          <p className="text-xs font-bold uppercase tracking-[0.18em] text-white/80">
+        <div className="relative overflow-hidden bg-[#1f5135] px-6 pb-6 pt-8 text-center">
+          <svg aria-hidden="true" viewBox="0 0 64 80" className="pointer-events-none absolute -left-3 bottom-0 h-24 w-auto text-white/10">
+            <path d="M32 2 8 34h12L4 56h18L0 78h64L42 56h18L44 34h12z" fill="currentColor" />
+          </svg>
+          <svg aria-hidden="true" viewBox="0 0 64 80" className="pointer-events-none absolute -right-2 bottom-0 h-16 w-auto text-white/10">
+            <path d="M32 2 8 34h12L4 56h18L0 78h64L42 56h18L44 34h12z" fill="currentColor" />
+          </svg>
+          <p className="relative text-xs font-bold uppercase tracking-[0.18em] text-white/80">
             {PROMO.eyebrow}
           </p>
           <h2
             id="promo-popup-title"
-            className="mt-2 text-2xl font-extrabold leading-tight text-white sm:text-3xl"
+            className="relative mt-2 text-2xl font-extrabold leading-tight text-white sm:text-3xl"
           >
             {PROMO.title}
           </h2>
-          <p className="mt-3 text-lg font-bold text-white">
-            {PROMO.percentOff}% off if you call
-          </p>
+          <p className="relative mt-3 text-lg font-bold text-white">Out of your house, gone for good</p>
         </div>
 
         <div className="px-6 py-6 text-center">
-          <div className="flex items-baseline justify-center gap-3">
-            <span className="text-xl font-semibold text-brand-gray line-through">
-              {PROMO.regularPrice}
-            </span>
-            <span className="text-4xl font-bold tracking-tight text-brand-ink">{PROMO.salePrice}</span>
+          <div className="flex items-baseline justify-center gap-2">
+            <span className="text-5xl font-bold tracking-tight text-brand-ink">{PROMO.price}</span>
+            <span className="text-sm font-semibold text-brand-gray">{PROMO.priceNote}</span>
           </div>
           <p id="promo-popup-desc" className="mt-3 text-sm leading-relaxed text-brand-gray">
-            Mattress removal is normally {PROMO.regularPrice}. Call and mention promo code{" "}
-            <strong className="font-bold text-brand-black">{PROMO.code}</strong> to take{" "}
-            {PROMO.percentOff}% off — {PROMO.salePrice} out the door, carried out of any room
-            and routed to a California mattress recycler.
+            {`${PROMO.pitch} A dried-out tree is a real fire risk, so don't let it sit.`}
           </p>
 
           <a
@@ -211,11 +211,11 @@ export function PromoPopup() {
             Call {SITE.phoneDisplay}
           </a>
           <Link
-            href={PROMO.servicePath}
+            href="/specials"
             onClick={close}
             className="mt-3 flex min-h-12 w-full items-center justify-center rounded-md border-2 border-brand-black bg-white px-6 text-sm font-bold text-brand-black transition hover:bg-brand-offwhite"
           >
-            See Mattress Removal Details
+            See the Christmas Tree Special
           </Link>
 
           <p className="mt-4 text-xs text-brand-gray">{PROMO.finePrint}</p>

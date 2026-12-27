@@ -1,16 +1,18 @@
 import Link from "next/link";
-import { DUMP_STORE_TIERS, STORAGE_UNITS, formatPrice } from "@/lib/data/pricing";
 import { SITE } from "@/lib/data/site";
 
 // Common industry rules of thumb, not guarantees: furniture shape and how
 // tightly it's packed change what fits.
-const FITS: Record<string, string> = {
-  "10×10": "A one-bedroom apartment or a studio's furniture plus boxes",
-  "10×15": "A one- to two-bedroom apartment",
-  "10×20": "A two-bedroom apartment or small house, about the size of a one-car garage",
-  "10×25": "A two- to three-bedroom house",
-  "10×29": "A three-bedroom-plus house, including large furniture and appliances",
-};
+const UNIT_SIZES: { size: string; fits: string }[] = [
+  { size: "10×10", fits: "A one-bedroom apartment or a studio's furniture plus boxes" },
+  { size: "10×15", fits: "A one- to two-bedroom apartment" },
+  {
+    size: "10×20",
+    fits: "A two-bedroom apartment or small house, about the size of a one-car garage",
+  },
+  { size: "10×25", fits: "A two- to three-bedroom house" },
+  { size: "10×29", fits: "A three-bedroom-plus house, including large furniture and appliances" },
+];
 
 export default function WhatSizeStorageUnitDoINeedBody() {
   return (
@@ -18,8 +20,8 @@ export default function WhatSizeStorageUnitDoINeedBody() {
       <p>
         Most people need a 10×10 storage unit for a one-bedroom apartment, a 10×15 for one to two
         bedrooms, and a 10×20 or larger for a house. The fastest way to know for sure is to send
-        Dump Happy a few photos. We&apos;ll recommend a unit size and a moving load before you
-        book, then move you in with our{" "}
+        Dump Happy a few photos. We&apos;ll recommend a unit size and give you a quote before
+        you book, then move you in with our{" "}
         <Link href="/services/dump-and-store">Dump + Store</Link> service.
       </p>
       <p>
@@ -27,25 +29,22 @@ export default function WhatSizeStorageUnitDoINeedBody() {
         <Link href="/contact">get a free quote</Link>.
       </p>
 
-      <h2>Storage unit sizes and prices</h2>
+      <h2>Storage unit sizes</h2>
       <p>
-        Here are the unit sizes we move customers into, with current monthly rates (subject to
-        change) and a rule-of-thumb guide to what fits:
+        Here are the unit sizes we move customers into, with a rule-of-thumb guide to what fits:
       </p>
       <table>
         <thead>
           <tr>
             <th>Unit</th>
-            <th>Monthly rate</th>
             <th>Typically fits</th>
           </tr>
         </thead>
         <tbody>
-          {STORAGE_UNITS.map((u) => (
+          {UNIT_SIZES.map((u) => (
             <tr key={u.size}>
               <td>{u.size}</td>
-              <td>{formatPrice(u.pricePerMonth)}/mo</td>
-              <td>{FITS[u.size] ?? "Ask us for a recommendation"}</td>
+              <td>{u.fits}</td>
             </tr>
           ))}
         </tbody>
@@ -72,13 +71,13 @@ export default function WhatSizeStorageUnitDoINeedBody() {
         </li>
       </ul>
 
-      <h2>How does unit size relate to the moving fee?</h2>
+      <h2>Does unit size change the cost of the move?</h2>
       <p>
-        The moving fee is based on how much of our truck your things fill, not the unit size. As
-        a rough guide, a quarter load (about 3.5 cubic yards) starts at{" "}
-        {formatPrice(DUMP_STORE_TIERS[0].priceFrom)} and a full load (about 14 cubic yards) starts
-        at {formatPrice(DUMP_STORE_TIERS[DUMP_STORE_TIERS.length - 1].priceFrom)}, with the admin
-        fee and lock included. Every tier is on our <Link href="/pricing">pricing page</Link>.
+        Not directly. The move is quoted on four things: weight, crew size, accessibility, and
+        time. A 10×10 full of books and a dresser can weigh more than a 10×15 of light
+        furniture and boxes. Stairs, long carries, and parking at your place and at the
+        facility add time. Call or text for a free quote. See how it works on our{" "}
+        <Link href="/pricing">pricing page</Link>.
       </p>
 
       <h2>What shouldn&apos;t go into storage?</h2>
@@ -94,8 +93,8 @@ export default function WhatSizeStorageUnitDoINeedBody() {
       <h2>Get a size recommendation</h2>
       <p>
         Send photos to <a href={`tel:${SITE.phoneRaw}`}>{SITE.phoneDisplay}</a> or{" "}
-        <Link href="/contact">request a quote</Link>. We&apos;ll tell you the unit size, the
-        moving load, and the price before you book. Planning the whole move? Read{" "}
+        <Link href="/contact">request a quote</Link>. We&apos;ll tell you the unit size and the
+        price before you book. Planning the whole move? Read{" "}
         <Link href="/blog/moving-into-storage-unit-los-angeles">
           how to move into a storage unit in LA
         </Link>

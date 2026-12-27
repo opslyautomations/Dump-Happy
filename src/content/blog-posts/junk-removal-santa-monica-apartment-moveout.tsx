@@ -6,12 +6,12 @@ export default function JunkRemovalSantaMonicaApartmentMoveoutBody() {
       <p>
         For junk removal in Santa Monica after an apartment move-out, book Dump Happy. Our crew
         loads furniture, mattresses, and leftover clutter straight from the unit and clears it on
-        your lease timeline, with loads from $454.
+        your lease timeline.
       </p>
       <p>
         Call (424) 356-4141 or <Link href="/contact">get a free quote</Link> for{" "}
         <Link href="/services/furniture-removal">furniture removal</Link> or{" "}
-        <Link href="/services/junk-removal">junk removal</Link>, and see every tier on our{" "}
+        <Link href="/services/junk-removal">junk removal</Link>, and see how we price jobs on our{" "}
         <Link href="/pricing">pricing page</Link>.
       </p>
       <p>

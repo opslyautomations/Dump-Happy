@@ -7,7 +7,7 @@ export default function RefrigeratorDisposalCaliforniaBody() {
         In California, an old refrigerator has to have its refrigerant recovered by a certified
         technician before it&apos;s scrapped or disposed of. The easiest way to handle that in Los
         Angeles is to book Dump Happy: we haul the fridge out and make sure the refrigerant is
-        recovered properly and the metal is recycled, starting at $454.
+        recovered properly and the metal is recycled.
       </p>
       <p>
         Call (424) 356-4141 or <Link href="/contact">get a free quote</Link>. We&apos;re open 10am
@@ -79,10 +79,13 @@ export default function RefrigeratorDisposalCaliforniaBody() {
 
       <h2>How much does refrigerator removal cost?</h2>
       <p>
-        Dump Happy prices by load size. A single fridge typically fits in our quarter-load tier,
-        starting at $454, with labor, hauling, and disposal included. Adding a washer, dryer, or
-        other items to the same pickup is usually cheaper than booking separately. See{" "}
-        <Link href="/pricing">pricing</Link> for every tier.
+        Every job is quoted on its own, based on weight, crew size, accessibility, and time.
+        Fridges are heavy and awkward, so all four matter. A big side-by-side weighs more than a
+        small top-freezer model. It may take two people to move safely. Stairs, narrow
+        doorways, and a long walk to the truck add work. Labor, hauling, and disposal are
+        included, and you get your quote before we start. Adding a washer, dryer, or other items
+        to the same pickup saves you a second trip. See how it works on our{" "}
+        <Link href="/pricing">pricing page</Link>.
       </p>
 
       <h2>What if I&apos;m getting rid of more than one appliance?</h2>

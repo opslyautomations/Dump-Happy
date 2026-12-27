@@ -6,6 +6,6 @@ export const contentType = ogContentType;
 export default async function Image() {
   return renderOgImage(
     "Dump + Store in Los Angeles",
-    "We move you into your storage unit — one flat moving fee"
+    "We move you into your storage unit. Free quotes."
   );
 }

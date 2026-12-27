@@ -5,7 +5,6 @@ import Link from "next/link";
 import { SITE } from "@/lib/data/site";
 import { LOCATIONS } from "@/lib/data/locations";
 import { SERVICES } from "@/lib/data/services";
-import { PRICING_TIERS } from "@/lib/data/pricing";
 import { getAggregateRating } from "@/lib/data/reviews";
 import { FEATURED_BEFORE_AFTER, GALLERY_PHOTOS } from "@/lib/data/gallery";
 import { buildMetadata, localBusinessJsonLd, organizationJsonLd } from "@/lib/seo";
@@ -36,7 +35,7 @@ import {
 export const metadata: Metadata = buildMetadata({
   title: "Junk Removal in Los Angeles | Dump Happy",
   description:
-    "Fast, load-based junk removal across Los Angeles — homes, garages, estates, and job sites. No hidden fees, legal disposal. Open daily 10am–8pm.",
+    "Fast, fairly quoted junk removal across Los Angeles — homes, garages, estates, and job sites. No hidden fees, legal disposal. Open daily 10am–8pm.",
   path: "/",
 });
 
@@ -56,7 +55,7 @@ const ribbonItems = [
 
 // Same trust copy as the previous design's trust strip — kept word-for-word.
 const trustStrip = [
-  "Upfront, load-based pricing — the quote never moves",
+  "Free quotes, given before we start loading",
   "Open 7 days a week, 10am to 8pm",
   "Donation-first, then recycling, then legal disposal",
   "Locally owned across the Westside, South Bay & Central LA",
@@ -65,7 +64,7 @@ const trustStrip = [
 const steps = [
   {
     title: "Tell us what's going",
-    body: "Call, text, or send photos through the quote form. You get a firm, load-based price before we lift a finger.",
+    body: "Call, text, or send photos through the quote form. We quote on weight, crew, access, and time, and you get your price before we lift a finger.",
   },
   {
     title: "We do the lifting",
@@ -93,10 +92,9 @@ const COLLAGE = [
 
 export default function HomePage() {
   const rating = getAggregateRating();
-  const fromPrice = PRICING_TIERS[0].priceFrom;
 
   const stats = [
-    { prefix: "$", value: fromPrice, decimals: 0, suffix: "", label: "Loads start from" },
+    { prefix: "~", value: 80, decimals: 0, suffix: "", label: "Jobs in our first six months" },
     { prefix: "", value: LOCATIONS.length, decimals: 0, suffix: "", label: "LA neighborhoods served" },
     { prefix: "", value: 7, decimals: 0, suffix: "", label: "Days a week, 10am – 8pm" },
     rating
@@ -146,7 +144,7 @@ export default function HomePage() {
           >
             Dump Happy clears junk, furniture, appliances, and full
             properties across the Westside, South Bay, and Central LA —
-            with upfront load-based pricing and legal disposal on every job.
+            with free, upfront quotes and legal disposal on every job.
           </p>
           <div
             className="animate-rise mt-9 flex flex-col gap-3 sm:flex-row sm:items-center"
@@ -494,7 +492,7 @@ export default function HomePage() {
           <Reveal className="lg:sticky lg:top-28 lg:self-start">
             <p className="text-sm font-semibold uppercase tracking-[0.2em] text-brand-orange-dark">Free quote</p>
             <h2 className="mt-4 text-4xl font-extrabold leading-[1.02] text-brand-ink sm:text-5xl">
-              Tell us what&apos;s going. We&apos;ll give you a firm price.
+              Tell us what&apos;s going. We&apos;ll give you a free quote.
             </h2>
             <p className="mt-6 text-lg text-brand-slate">
               No obligation, no hidden fees. Fill out the form or reach us
@@ -553,7 +551,7 @@ export default function HomePage() {
 
       <CTABand
         heading="Ready to reclaim your space?"
-        subtext="Upfront load-based pricing. No hidden fees. Fast, friendly service across Los Angeles."
+        subtext="Free quotes. No hidden fees. Fast, friendly service across Los Angeles."
       />
     </>
   );

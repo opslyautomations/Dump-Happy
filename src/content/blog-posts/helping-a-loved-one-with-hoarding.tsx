@@ -6,12 +6,12 @@ export default function HelpingALovedOneWithHoardingBody() {
       <p>
         If you need hoarding cleanup help in Los Angeles, start with patience. Let your loved one
         set the pace. When they&apos;re ready, book Dump Happy: our crew sorts, protects keepsakes,
-        and hauls the clutter discreetly and without judgment, with loads from $454.
+        and hauls the clutter discreetly and without judgment.
       </p>
       <p>
         Call (424) 356-4141 or <Link href="/contact">get a free quote</Link> for a{" "}
-        <Link href="/services/hoarding-cleanout">hoarding clean-out</Link>, and see load tiers on
-        our <Link href="/pricing">pricing page</Link>.
+        <Link href="/services/hoarding-cleanout">hoarding clean-out</Link>, and see how we price
+        jobs on our <Link href="/pricing">pricing page</Link>.
       </p>
       <p>
         I&apos;m Jason, and I own Dump Happy. If you&apos;re reading this, someone you love is

@@ -32,7 +32,7 @@ export default function ContactPage() {
       <PageIntro eyebrow="Free quote" title="Get a Free Quote">
         <p>
           Tell us what needs to go and we&apos;ll get back to you fast with
-          a firm, load-based price — no obligation, no hidden fees.
+          a quote based on weight, crew, access, and time, with no obligation and no hidden fees.
         </p>
       </PageIntro>
 

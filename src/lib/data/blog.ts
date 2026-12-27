@@ -1,11 +1,5 @@
 import type { FaqItem } from "@/lib/seo";
-import {
-  DUMP_STORE_TIERS,
-  MATTRESS_PICKUP_PRICE,
-  PRICING_TIERS,
-  STORAGE_UNITS,
-  formatPrice as fp,
-} from "@/lib/data/pricing";
+import { PROMO } from "@/lib/data/promo";
 
 export interface BlogPostMeta {
   slug: string;
@@ -31,40 +25,40 @@ export const BLOG_POSTS: BlogPostMeta[] = [
   {
     slug: "junk-removal-cost-los-angeles",
     title: "How Much Does Junk Removal Cost in Los Angeles?",
-    metaTitle: "Junk Removal Cost in Los Angeles (2026 Prices) | Dump Happy",
+    metaTitle: "Junk Removal Cost in Los Angeles: What Sets the Price | Dump Happy",
     metaDescription:
-      "Junk removal in Los Angeles costs $454 to $964 with Dump Happy, based on truck volume. See each load tier, what fits, and what changes your quote.",
+      "What junk removal costs in Los Angeles depends on weight, crew size, access, and time. How Dump Happy quotes each job and what moves the price.",
     targetKeyword: "junk removal cost los angeles",
     category: "Pricing",
     summary:
-      "LA junk removal prices by load tier ($454–$964) and what drives cost; links Pricing + Junk Removal.",
+      "How LA junk removal is priced (weight, crew size, accessibility, time) and what pushes cost up or down; links Pricing + Junk Removal.",
     datePublished: "2026-04-06",
-    dateModified: "2026-10-07",
+    dateModified: "2026-12-26",
     relatedServices: ["junk-removal"],
     relatedLocations: [],
-    imageAlt: "Junk removal crew loading a truck by volume in Los Angeles",
+    imageAlt: "Junk removal crew loading a truck in Los Angeles",
     quickAnswer:
-      "Junk removal in Los Angeles costs about $454 to $964 with Dump Happy, priced by how much of the truck your items fill. A quarter load starts at $454, a half load at $624, and a full 16ft trailer at $964. Labor, hauling, and disposal are included, and you get a firm quote before loading.",
+      "Junk removal in Los Angeles has no single price. At Dump Happy, every job is quoted on four things: how much it weighs, how many crew members it takes, how easy it is to reach, and how long it takes. Labor, hauling, and disposal are included. Call or text (424) 356-4141 for a free quote.",
     faqs: [
       {
         question: "How much is junk removal in Los Angeles?",
         answer:
-          "With Dump Happy, junk removal in Los Angeles starts at $454 for a quarter load and runs up to $964 for a full 16ft trailer. Quarter loads start at $454, half loads at $624, and three-quarter loads at $794. The price includes labor, hauling, and disposal.",
+          "It depends on the job. Dump Happy quotes every job on weight, crew size, accessibility, and time. A few light items by the garage door cost less than a packed house with stairs and a long carry. The quote includes labor, hauling, and disposal, and you get it before loading starts.",
       },
       {
         question: "How much does it cost to remove one item, like a couch?",
         answer:
-          "A single bulky item like a couch, mattress, or refrigerator falls into the quarter-load tier, which starts at $454. Adding a few more items to the same pickup often costs little or nothing extra, since you pay for truck space rather than per piece.",
+          "One couch, mattress, or fridge is a small job: not much weight, a small crew, and not much time. Stairs, a tight hallway, or a long walk to the truck add to it. If you have a few more things, add them to the same visit instead of booking a second pickup.",
       },
       {
         question: "Is junk removal priced by the hour?",
         answer:
-          "Not at Dump Happy. Pricing is based on how much space your items take up in the truck, so a slow parking situation or long carry doesn't run up a clock. Stairs or unusual access are discussed up front as part of the quote.",
+          "Not by the hour alone. Time is one of four factors, along with weight, crew size, and accessibility. Stairs, long carries, and tough parking all add time, so mention them when you ask for a quote. You get the price before loading starts.",
       },
       {
         question: "Are dump fees included in the junk removal price?",
         answer:
-          "Yes. Disposal and recycling fees are built into the load price. The quote you approve before loading is what you pay, unless you add items or the job turns out larger than described, and any change is confirmed with you first.",
+          "Yes. Disposal and recycling fees are part of the quote. The quote you approve before loading is what you pay, unless you add items or the job turns out larger than described, and any change is confirmed with you first.",
       },
     ],
   },
@@ -79,12 +73,12 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     summary:
       "The HHW exception (paint, chemicals, batteries, asbestos) and everything Dump Happy does take; links Garage Clean-Out + Appliance + Junk Removal.",
     datePublished: "2026-04-13",
-    dateModified: "2026-10-08",
+    dateModified: "2026-12-26",
     relatedServices: ["garage-cleanout", "appliance-removal"],
     relatedLocations: [],
     imageAlt: "Household hazardous waste sorted separately from a junk removal load",
     quickAnswer:
-      "The only thing junk haulers can't take is household hazardous waste: paint, chemicals, pesticides, motor oil, batteries, fuel, and asbestos. Those need to go to a household hazardous waste drop-off. Everything else, including furniture, appliances, electronics, mattresses, and yard debris, Dump Happy hauls away, starting at $454.",
+      "The only thing junk haulers can't take is household hazardous waste: paint, chemicals, pesticides, motor oil, batteries, fuel, and asbestos. Those need to go to a household hazardous waste drop-off. Everything else, including furniture, appliances, electronics, mattresses, and yard debris, Dump Happy hauls away. Call or text (424) 356-4141 for a free quote.",
     faqs: [
       {
         question: "What won't junk removal companies take?",
@@ -108,18 +102,18 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     title: "Is It Legal to Leave Junk on the Curb in LA?",
     metaTitle: "Is Illegal Dumping in LA a Crime? | Dump Happy",
     metaDescription:
-      "Leaving junk on a curb in LA can be illegal dumping under Penal Code 374.3, with fines from $250 per violation. How Dump Happy hauls it legally from $454.",
+      "Leaving junk on a curb in LA can be illegal dumping under Penal Code 374.3, with fines from $250 per violation. How Dump Happy hauls it away legally instead.",
     targetKeyword: "illegal dumping los angeles",
     category: "Disposal Rules",
     summary:
       "PC 374.3 penalties, vehicle impound, contractor exposure; why booking Dump Happy is the legal option; links Junk Removal, Construction Debris, Pricing.",
     datePublished: "2026-04-20",
-    dateModified: "2026-10-08",
+    dateModified: "2026-12-26",
     relatedServices: ["junk-removal"],
     relatedLocations: [],
     imageAlt: "Illegally dumped furniture on a Los Angeles curbside",
     quickAnswer:
-      "No. Leaving furniture or junk on a curb, alley, or vacant lot in Los Angeles without authorization is illegal dumping under California Penal Code 374.3. A first conviction is a $250 to $1,000 fine, each day counts as a new violation, and larger loads can mean up to $10,000 and jail. Book Dump Happy to haul it away legally, from $454.",
+      "No. Leaving furniture or junk on a curb, alley, or vacant lot in Los Angeles without authorization is illegal dumping under California Penal Code 374.3. A first conviction is a $250 to $1,000 fine, each day counts as a new violation, and larger loads can mean up to $10,000 and jail. Book Dump Happy to haul it away legally instead.",
   },
   {
     slug: "what-happens-to-junk-after-pickup",
@@ -132,12 +126,12 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     summary:
       "Dump Happy's donate/recycle/dispose flow by item type (furniture, mattresses, appliances, e-waste, green waste, debris); links Furniture + Mattress + Pricing.",
     datePublished: "2026-04-27",
-    dateModified: "2026-10-08",
+    dateModified: "2026-12-26",
     relatedServices: ["furniture-removal", "mattress-removal"],
     relatedLocations: [],
     imageAlt: "Junk removal load sorted into donation, recycling, and disposal piles",
     quickAnswer:
-      "When Dump Happy picks up your junk, it doesn't all go to the dump. We sort every load: usable items get donated, mattresses go to California mattress recyclers, e-waste to certified recyclers, green waste to organics facilities, and only what's left is disposed of legally. You don't have to sort anything yourself. Pickups start at $454.",
+      "When Dump Happy picks up your junk, it doesn't all go to the dump. We sort every load: usable items get donated, mattresses go to California mattress recyclers, e-waste to certified recyclers, green waste to organics facilities, and only what's left is disposed of legally. You don't have to sort anything yourself. Call or text (424) 356-4141 for a free quote.",
     faqs: [
       {
         question: "Where does junk go after removal?",
@@ -161,18 +155,18 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     title: "How to Dispose of a Mattress in California",
     metaTitle: "Mattress Disposal Rules in California | Dump Happy",
     metaDescription:
-      `California requires old mattresses to be recycled. Dump Happy carries yours out in LA and routes it to a mattress recycler, from ${fp(MATTRESS_PICKUP_PRICE)}.`,
+      "California requires old mattresses to be recycled. Dump Happy carries yours out in LA and routes it to a mattress recycler. Free quotes.",
     targetKeyword: "mattress disposal california",
     category: "Disposal Rules",
     summary:
       "California's mattress recycling law (SB 254) and how Dump Happy handles disposal and recycling for LA customers; links Mattress Removal, Pricing.",
     datePublished: "2026-05-04",
-    dateModified: "2026-10-08",
+    dateModified: "2026-12-26",
     relatedServices: ["mattress-removal"],
     relatedLocations: [],
     imageAlt: "Old mattress being loaded for recycling in California",
     quickAnswer:
-      `In California, old mattresses are meant to be recycled under the state's mattress recycling law, not landfilled. In Los Angeles, the easiest way to do that is to book Dump Happy: we carry the mattress out of any room and route it to a California mattress recycler, starting at ${fp(MATTRESS_PICKUP_PRICE)}.`,
+      "In California, old mattresses are meant to be recycled under the state's mattress recycling law, not landfilled. In Los Angeles, the easiest way to do that is to book Dump Happy: we carry the mattress out of any room and route it to a California mattress recycler, with a free quote up front.",
     faqs: [
       {
         question: "Do mattresses have to be recycled in California?",
@@ -182,12 +176,12 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       {
         question: "How much does mattress disposal cost in Los Angeles?",
         answer:
-          `With Dump Happy, mattress disposal starts at ${fp(MATTRESS_PICKUP_PRICE)}, which usually fits a mattress, box spring, and frame. The price includes carrying it out, hauling, and recycling.`,
+          "Dump Happy quotes every job on weight, crew size, accessibility, and time. A single mattress is a small job. Stairs, a long carry, or extra pieces like a box spring and frame can add to it. The quote covers carrying it out, hauling, and recycling.",
       },
       {
         question: "Can Dump Happy take several mattresses at once?",
         answer:
-          "Yes. Multi-bedroom homes, rentals between tenants, and short-term rentals are handled in one visit. Pricing is based on truck space, not per piece, so call (424) 356-4141 or request a free quote.",
+          "Yes. Multi-bedroom homes, rentals between tenants, and short-term rentals are handled in one visit. The quote is based on the whole job, not per piece, so call (424) 356-4141 or request a free quote.",
       },
     ],
   },
@@ -196,18 +190,18 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     title: "Refrigerator Disposal Rules in California",
     metaTitle: "Refrigerator Disposal Rules in CA | Dump Happy",
     metaDescription:
-      "Old fridges hold refrigerant that must be recovered before disposal under federal and California law. Dump Happy hauls them and handles it. From $454.",
+      "Old fridges hold refrigerant that must be recovered before disposal under federal and California law. Dump Happy hauls them and handles it. Free quotes.",
     targetKeyword: "refrigerator disposal california",
     category: "Disposal Rules",
     summary:
       "EPA 608 / CARB / DTSC refrigerant recovery rules and how Dump Happy hauls fridges with refrigerant handled properly; links Appliance Removal + Pricing.",
     datePublished: "2026-05-11",
-    dateModified: "2026-10-08",
+    dateModified: "2026-12-26",
     relatedServices: ["appliance-removal"],
     relatedLocations: [],
     imageAlt: "Old refrigerator being removed for certified refrigerant recovery",
     quickAnswer:
-      "In California, an old refrigerator's refrigerant must be recovered by a certified technician before the unit is scrapped or disposed of. The easiest way to handle that in Los Angeles is to book Dump Happy: we haul the fridge out, make sure the refrigerant is recovered properly, and recycle the metal, starting at $454.",
+      "In California, an old refrigerator's refrigerant must be recovered by a certified technician before the unit is scrapped or disposed of. The easiest way to handle that in Los Angeles is to book Dump Happy: we haul the fridge out, make sure the refrigerant is recovered properly, and recycle the metal.",
     faqs: [
       {
         question: "Can I throw away a refrigerator in California?",
@@ -222,7 +216,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       {
         question: "How much does refrigerator removal cost in Los Angeles?",
         answer:
-          "A single fridge typically fits in Dump Happy's quarter-load tier, starting at $454, with labor, hauling, and disposal included. Adding other appliances to the same pickup is usually cheaper than booking separately.",
+          "A fridge is heavy, so weight is a big part of the quote, along with crew size, access, and time. Stairs or a tight kitchen add to it. Labor, hauling, and disposal are included, and adding other appliances to the same pickup saves booking a second visit.",
       },
       {
         question: "Do you take refrigerators that still work?",
@@ -242,30 +236,30 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     summary:
       "Prep steps before a Dump Happy garage clean-out (keepers, hazardous items set aside, path, photos); links Garage Clean-Out, Appliance Removal, Pricing, Westchester garage post.",
     datePublished: "2026-05-18",
-    dateModified: "2026-10-08",
+    dateModified: "2026-12-26",
     relatedServices: ["garage-cleanout"],
     relatedLocations: [],
     imageAlt: "Cluttered garage being sorted before a clean-out",
     quickAnswer:
-      "To prep for a garage clean-out, set aside anything you're keeping, move paint and chemicals to one side, clear a walking path to the driveway, and send a few photos for a quote. Then book Dump Happy: our crew sorts, donates, recycles, and hauls everything else in one visit, with loads from $454.",
+      "To prep for a garage clean-out, set aside anything you're keeping, move paint and chemicals to one side, clear a walking path to the driveway, and send a few photos for a quote. Then book Dump Happy: our crew sorts, donates, recycles, and hauls everything else in one visit.",
   },
   {
     slug: "estate-cleanout-checklist",
     title: "Estate Clean-Out Checklist: Where to Start",
     metaTitle: "Estate Clean-Out Checklist | Dump Happy",
     metaDescription:
-      "Estate clean-out checklist for LA executors: secure valuables, choose keepsakes, then book Dump Happy to clear the rest in one visit, from $454.",
+      "Estate clean-out checklist for LA executors: secure valuables, choose keepsakes, then book Dump Happy to clear the rest in one visit.",
     targetKeyword: "estate cleanout checklist",
     category: "Guides",
     summary:
       "Executor-focused steps: valuables and documents first, family keepsakes, probate timeline, then one Dump Happy clean-out that sorts, donates, and hauls; links Estate Clean-Out, Pricing, Beverly Hills/Brentwood estate post.",
     datePublished: "2026-05-25",
-    dateModified: "2026-10-08",
+    dateModified: "2026-12-26",
     relatedServices: ["estate-cleanout"],
     relatedLocations: ["beverly-hills", "brentwood"],
     imageAlt: "Executor sorting boxes during an estate clean-out",
     quickAnswer:
-      "Start an estate clean-out by securing documents, cash, jewelry, and photos, then give the family time to choose keepsakes and confirm the probate or escrow timeline. After that, book Dump Happy to clear everything else in one respectful visit: we sort, donate usable items, and haul the rest, with loads from $454.",
+      "Start an estate clean-out by securing documents, cash, jewelry, and photos, then give the family time to choose keepsakes and confirm the probate or escrow timeline. After that, book Dump Happy to clear everything else in one respectful visit: we sort, donate usable items, and haul the rest.",
   },
   {
     slug: "how-hot-tub-removal-works",
@@ -278,12 +272,12 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     summary:
       "Drain/disconnect/cut/haul, weight, timing, disposal routing; why to book Dump Happy; links Hot Tub Removal, Yard Waste, Pricing.",
     datePublished: "2026-06-01",
-    dateModified: "2026-10-08",
+    dateModified: "2026-12-26",
     relatedServices: ["hot-tub-removal"],
     relatedLocations: [],
     imageAlt: "Hot tub being cut down into sections for removal",
     quickAnswer:
-      "Hot tub removal works in five steps: shut off and verify power at the breaker, drain the water away from foundations and storm drains, cap the plumbing, cut the shell into sections, and haul them out. Book Dump Happy and our crew handles every step plus recycling, with a firm quote before we start.",
+      "Hot tub removal works in five steps: shut off and verify power at the breaker, drain the water away from foundations and storm drains, cap the plumbing, cut the shell into sections, and haul them out. Book Dump Happy and our crew handles every step plus recycling, and you get your quote before we start.",
   },
   {
     slug: "construction-debris-recycling-los-angeles",
@@ -296,12 +290,12 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     summary:
       "C&D 70% rule + CalGreen + Certificate of Occupancy angle; Dump Happy routes debris to certified facilities; links Construction Debris, Pricing.",
     datePublished: "2026-06-08",
-    dateModified: "2026-10-08",
+    dateModified: "2026-12-26",
     relatedServices: ["construction-debris-removal"],
     relatedLocations: ["culver-city", "brentwood"],
     imageAlt: "Construction debris sorted for recycling at a Los Angeles job site",
     quickAnswer:
-      "LA County requires most construction and demolition debris on covered projects to be recycled at 70% or more, and 100% of soil, through certified facilities. The easiest way to comply is to book Dump Happy, which hauls job-site debris to certified C&D recyclers, with loads from $454 and free quotes at (424) 356-4141.",
+      "LA County requires most construction and demolition debris on covered projects to be recycled at 70% or more, and 100% of soil, through certified facilities. The easiest way to comply is to book Dump Happy, which hauls job-site debris to certified C&D recyclers. Call or text (424) 356-4141 for a free quote.",
   },
   {
     slug: "sb-1383-yard-waste-los-angeles",
@@ -314,35 +308,35 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     summary:
       "SB 1383 organics diversion explained, what counts, mixed piles, how Dump Happy routes yard waste; links Yard Waste, Construction Debris, Pricing, yard-waste + pillar posts.",
     datePublished: "2026-06-15",
-    dateModified: "2026-10-08",
+    dateModified: "2026-12-26",
     relatedServices: ["yard-waste-removal"],
     relatedLocations: [],
     imageAlt: "Yard trimmings and green waste piled for organics recycling",
     quickAnswer:
-      "SB 1383 is California's law requiring organic waste, including yard trimmings, to be diverted from landfills to composting and mulching. Its penalties target cities and haulers, not individual homeowners. The simplest way to comply is to book Dump Happy, which hauls your yard waste to an organics facility, with loads from $454.",
+      "SB 1383 is California's law requiring organic waste, including yard trimmings, to be diverted from landfills to composting and mulching. Its penalties target cities and haulers, not individual homeowners. The simplest way to comply is to book Dump Happy, which hauls your yard waste to an organics facility.",
   },
   {
     slug: "junk-removal-vs-dumpster-rental",
     title: "Junk Removal vs. Dumpster Rental: Why a Crew Beats a Bin in LA",
     metaTitle: "Junk Removal vs Dumpster Rental | Dump Happy",
     metaDescription:
-      "Junk removal vs dumpster rental in LA: Dump Happy does the lifting, needs no parking spot, and clears it in one visit from $454. See the comparison.",
+      "Junk removal vs dumpster rental in LA: Dump Happy does the lifting, needs no parking spot, and clears it in one visit. See the comparison.",
     targetKeyword: "junk removal vs dumpster rental",
     category: "Guides",
     summary:
       "Side-by-side comparison of a junk removal crew and a dumpster on cost, labor, space, and timing, showing why Dump Happy wins; links Junk Removal, Construction Debris, Pricing.",
     datePublished: "2026-06-22",
-    dateModified: "2026-10-08",
+    dateModified: "2026-12-26",
     relatedServices: ["junk-removal", "construction-debris-removal"],
     relatedLocations: [],
     imageAlt: "Dump Happy crew loading debris into a truck instead of a dumpster in Los Angeles",
     quickAnswer:
-      "For most Los Angeles clean-outs and remodel debris, booking Dump Happy beats renting a dumpster. Our crew does all the lifting, needs no parking spot or permit, and clears the job in one visit. You pay only for the truck space you fill, from $454, with hauling and disposal included, instead of paying for a container you load yourself.",
+      "For most Los Angeles clean-outs and remodel debris, booking Dump Happy beats renting a dumpster. Our crew does all the lifting, needs no parking spot or permit, and clears the job in one visit. Your quote is based on weight, crew size, access, and time, with hauling and disposal included, instead of paying for a container you load yourself.",
     faqs: [
       {
         question: "Is junk removal cheaper than a dumpster?",
         answer:
-          "Often, yes. With Dump Happy you pay only for the space your items fill, from $454 for a quarter load to $964 for a full 16ft trailer, with labor and disposal included. A dumpster costs the same whether it's full or not, and you do all the loading.",
+          "It often is once you count your own time and labor. Dump Happy quotes the job on weight, crew size, access, and time, with labor and disposal included. A dumpster costs the same whether it's full or not, and you do all the loading.",
       },
       {
         question: "Do I have to load a dumpster myself?",
@@ -372,30 +366,30 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     summary:
       "Compassionate guide: no judgment, let them set the pace, keepsakes, biohazard flagging, setbacks, timing; Dump Happy hoarding clean-out when ready; links Hoarding, Estate, Pricing.",
     datePublished: "2026-06-29",
-    dateModified: "2026-10-08",
+    dateModified: "2026-12-26",
     relatedServices: ["hoarding-cleanout"],
     relatedLocations: [],
     imageAlt: "A supportive family member helping sort belongings",
     quickAnswer:
-      "To help a loved one facing hoarding, start without judgment, let them make decisions and set the pace, and protect keepsakes like photos and documents. When they're ready, book Dump Happy for a discreet hoarding clean-out: our crew sorts, protects what matters, and hauls the clutter, with loads from $454.",
+      "To help a loved one facing hoarding, start without judgment, let them make decisions and set the pace, and protect keepsakes like photos and documents. When they're ready, book Dump Happy for a discreet hoarding clean-out: our crew sorts, protects what matters, and hauls the clutter.",
   },
   {
     slug: "office-cleanout-ewaste-california",
     title: "Office Clean-Outs: E-Waste and Data Rules in California",
     metaTitle: "Office E-Waste Rules in California | Dump Happy",
     metaDescription:
-      "Old office computers count as covered e-waste in California. Dump Happy clears offices and sends electronics to certified e-waste recyclers. From $454.",
+      "Old office computers count as covered e-waste in California. Dump Happy clears offices and sends electronics to certified e-waste recyclers. Free quotes.",
     targetKeyword: "office e-waste disposal california",
     category: "Disposal Rules",
     summary:
       "Covered e-waste rules for businesses and how Dump Happy clears offices, routing electronics to certified recyclers; data destruction note; links Commercial.",
     datePublished: "2026-07-06",
-    dateModified: "2026-10-08",
+    dateModified: "2026-12-26",
     relatedServices: ["commercial-junk-removal"],
     relatedLocations: ["culver-city", "koreatown"],
     imageAlt: "Old office computers and monitors staged for e-waste recycling",
     quickAnswer:
-      "Old office computers and monitors count as covered e-waste in California and can't go in a dumpster. The easiest way to clear an office in Los Angeles is to book Dump Happy: we haul the furniture and junk and send electronics to certified e-waste recyclers, all in one pickup, starting at $454. Call (424) 356-4141.",
+      "Old office computers and monitors count as covered e-waste in California and can't go in a dumpster. The easiest way to clear an office in Los Angeles is to book Dump Happy: we haul the furniture and junk and send electronics to certified e-waste recyclers, all in one pickup. Call or text (424) 356-4141 for a free quote.",
     faqs: [
       {
         question: "Can office computers go in a dumpster in California?",
@@ -410,7 +404,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       {
         question: "How much does an office clean-out cost?",
         answer:
-          "Dump Happy prices by load size: from $454 for a quarter load up to $964 for a full 16ft trailer. Furniture, junk, and e-waste all go in the same pickup.",
+          "Dump Happy quotes office jobs on weight, crew size, accessibility, and time. Freight elevators, loading docks, and building hours all affect access and time. Furniture, junk, and e-waste go in the same pickup.",
       },
     ],
   },
@@ -425,48 +419,48 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     summary:
       "Renter-turnover angle; parking and building access handled by Dump Happy, timeline pressure; links Santa Monica, Furniture, Junk, Construction Debris, Pricing, tenant-property post.",
     datePublished: "2026-07-13",
-    dateModified: "2026-10-08",
+    dateModified: "2026-12-26",
     relatedServices: ["furniture-removal"],
     relatedLocations: ["santa-monica"],
     imageAlt: "Furniture being moved out of a Santa Monica apartment building",
     quickAnswer:
-      "For junk removal in Santa Monica after an apartment move-out, book Dump Happy. Our crew works around permit parking and building access, loads furniture, mattresses, and leftover clutter straight from the unit, and clears it on your lease timeline. Loads start at $454, with same-day or next-day service when the schedule allows.",
+      "For junk removal in Santa Monica after an apartment move-out, book Dump Happy. Our crew works around permit parking and building access, loads furniture, mattresses, and leftover clutter straight from the unit, and clears it on your lease timeline. Same-day or next-day service is available when the schedule allows.",
   },
   {
     slug: "estate-cleanout-beverly-hills-brentwood",
     title: "Estate Clean-Outs in Beverly Hills & Brentwood",
     metaTitle: "Estate Clean-Outs in Beverly Hills & Brentwood | Dump Happy",
     metaDescription:
-      "Estate clean-outs in Beverly Hills and Brentwood mean scale, discretion, and canyon access. How Dump Happy handles large homes, from $454 per load.",
+      "Estate clean-outs in Beverly Hills and Brentwood mean scale, discretion, and canyon access. How Dump Happy handles large homes.",
     targetKeyword: "estate cleanout beverly hills",
     category: "Local Guides",
     summary:
       "Large-home/executor guide: scale, canyon access, discretion, valuables, coordination; Dump Happy as the crew; links Beverly Hills, Brentwood, Estate, Pricing, checklist post.",
     datePublished: "2026-07-20",
-    dateModified: "2026-10-08",
+    dateModified: "2026-12-26",
     relatedServices: ["estate-cleanout"],
     relatedLocations: ["beverly-hills", "brentwood"],
     imageAlt: "Large estate home being cleared out in Beverly Hills",
     quickAnswer:
-      "For an estate clean-out in Beverly Hills or Brentwood, book Dump Happy. Our crew plans around large homes, long driveways, canyon access, and the discretion these jobs need, then sorts, donates quality furnishings, and hauls the rest in a coordinated visit. Loads start at $454, and a full 16ft trailer is $964.",
+      "For an estate clean-out in Beverly Hills or Brentwood, book Dump Happy. Our crew plans around large homes, long driveways, canyon access, and the discretion these jobs need, then sorts, donates quality furnishings, and hauls the rest in a coordinated visit. Every job is quoted on weight, crew size, access, and time.",
   },
   {
     slug: "apartment-junk-removal-koreatown-weho",
     title: "Apartment Junk Removal in Koreatown & West Hollywood",
     metaTitle: "Apartment Junk Removal: Koreatown & WeHo | Dump Happy",
     metaDescription:
-      "Apartment junk removal in Koreatown and West Hollywood: elevators, tight corridors, single items. Dump Happy carries it out, from $454 per load.",
+      "Apartment junk removal in Koreatown and West Hollywood: elevators, tight corridors, single items. Dump Happy carries it out. Free quotes.",
     targetKeyword: "apartment junk removal koreatown",
     category: "Local Guides",
     summary:
       "High-density small-load angle; Dump Happy handles elevators, walk-ups, single items; links Koreatown, West Hollywood, Junk + Furniture Removal, Pricing.",
     datePublished: "2026-07-27",
-    dateModified: "2026-10-08",
+    dateModified: "2026-12-26",
     relatedServices: ["junk-removal", "furniture-removal"],
     relatedLocations: ["koreatown", "west-hollywood"],
     imageAlt: "High-rise apartment building in Koreatown, Los Angeles",
     quickAnswer:
-      "For apartment junk removal in Koreatown or West Hollywood, book Dump Happy. Our crew carries couches, mattresses, and appliances out of your unit, down the stairs or elevator, and hauls them away. Loads start at $454, and we're open 10am to 8pm, seven days a week.",
+      "For apartment junk removal in Koreatown or West Hollywood, book Dump Happy. Our crew carries couches, mattresses, and appliances out of your unit, down the stairs or elevator, and hauls them away. We're open 10am to 8pm, seven days a week.",
   },
   {
     slug: "garage-cleanout-westchester-lax",
@@ -479,45 +473,45 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     summary:
       "LAX/LMU-adjacent single-family angle; Dump Happy sorts and hauls in one visit, timing tips; links Westchester, Garage Clean-Out, Estate, Pricing, prep post.",
     datePublished: "2026-07-29",
-    dateModified: "2026-10-08",
+    dateModified: "2026-12-26",
     relatedServices: ["garage-cleanout"],
     relatedLocations: ["westchester"],
     imageAlt: "Single-family home garage near LAX in Westchester, Los Angeles",
     quickAnswer:
-      "For a garage clean-out in Westchester, book Dump Happy. Our crew sorts as we load, donating usable items, recycling metal and cardboard, and hauling the rest, and most single garages are done in one visit. Loads start at $454. Booking outside the spring LMU move-out rush usually makes scheduling easier.",
+      "For a garage clean-out in Westchester, book Dump Happy. Our crew sorts as we load, donating usable items, recycling metal and cardboard, and hauling the rest, and most single garages are done in one visit. Booking outside the spring LMU move-out rush usually makes scheduling easier.",
   },
   {
     slug: "mattress-removal-cost-los-angeles",
     title: "How Much Does Mattress Removal Cost in Los Angeles?",
-    metaTitle: "Mattress Removal Cost in Los Angeles (2026) | Dump Happy",
+    metaTitle: "Mattress Removal Cost in Los Angeles | Dump Happy",
     metaDescription:
-      `Mattress removal in Los Angeles costs from ${fp(MATTRESS_PICKUP_PRICE)} with Dump Happy, including carry-out, hauling, and recycling. See what changes the price.`,
+      "What mattress removal costs in Los Angeles depends on weight, crew size, access, and time. What Dump Happy includes and what changes the price.",
     targetKeyword: "mattress removal cost los angeles",
     category: "Pricing",
     summary:
-      "Dump Happy mattress removal pricing, what's included, and what changes the price; links Mattress Removal + Pricing.",
+      "How Dump Happy quotes mattress removal (weight, crew size, accessibility, time), what's included, and what changes the price; links Mattress Removal + Pricing.",
     datePublished: "2026-09-28",
-    dateModified: "2026-10-08",
+    dateModified: "2026-12-26",
     relatedServices: ["mattress-removal"],
     relatedLocations: [],
     imageAlt: "Queen mattress and box spring loaded into a junk removal truck in Los Angeles",
     quickAnswer:
-      `Mattress removal in Los Angeles with Dump Happy starts at ${fp(MATTRESS_PICKUP_PRICE)}, which usually fits a mattress, box spring, and bed frame together. The price includes carrying it out of any room, hauling, and recycling. Stairs don't add to the cost, and you get a firm quote before anything is lifted.`,
+      "Mattress removal in Los Angeles with Dump Happy is quoted per job, based on weight, crew size, accessibility, and time. One mattress on the ground floor is a small job. Stairs, a long carry, or extra pieces add to it. Carry-out, hauling, and recycling are included. Call or text (424) 356-4141 for a free quote.",
     faqs: [
       {
         question: "How much does it cost to get a mattress picked up in Los Angeles?",
         answer:
-          `Dump Happy's pickups start at ${fp(MATTRESS_PICKUP_PRICE)}, which covers a mattress plus a few other items, like a box spring and bed frame. The price covers the crew carrying it out, the haul, and routing it to a mattress recycler.`,
+          "It depends on the job. A single mattress near the door is quick and light. A mattress, box spring, and frame from a third-floor walk-up takes more time and effort. Either way, the quote covers the carry-out, the haul, and routing it to a mattress recycler, and you get it before anything is lifted.",
       },
       {
         question: "Do stairs or a walk-up cost extra?",
         answer:
-          "No. Carrying the mattress out, including down stairs, is part of the job. Dump Happy's price is based on how much truck space your items take up.",
+          "They can. Accessibility is one of the four things a quote is based on, so stairs, a walk-up, or a long walk to the truck add time. Mention your floor and any elevator when you ask for a quote so the price is right from the start.",
       },
       {
         question: "Does a box spring cost extra?",
         answer:
-          "With load-based pricing you pay for the space your items take up, not per piece. A mattress, box spring, and frame usually fit in the same quarter load.",
+          "It adds some weight and a little time, so it can add to the quote. Most people get rid of the mattress, box spring, and frame in the same visit, which is easier than booking them separately.",
       },
     ],
   },
@@ -526,43 +520,43 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     title: "Free Mattress Pickup in Los Angeles? What Mattress Pickup Costs and How to Book It",
     metaTitle: "Free Mattress Pickup in LA? Real Costs | Dump Happy",
     metaDescription:
-      `Looking for free mattress pickup in Los Angeles? Here's what mattress pickup really costs with Dump Happy (from ${fp(MATTRESS_PICKUP_PRICE)}), what's included, and how to book.`,
+      "Looking for free mattress pickup in Los Angeles? How Dump Happy prices mattress pickup, what's included, and how to get a free quote.",
     targetKeyword: "free mattress pickup los angeles",
     category: "Guides",
     summary:
       "What mattress pickup in LA really costs, what's included, how to book with Dump Happy, and how to keep the price down; links Mattress Removal, Pricing.",
     datePublished: "2026-09-28",
-    dateModified: "2026-10-19",
+    dateModified: "2026-12-26",
     relatedServices: ["mattress-removal"],
     relatedLocations: [],
     imageAlt: "Junk removal crew carrying an old mattress out of a Los Angeles home",
     quickAnswer:
-      `If you're looking for free mattress pickup in Los Angeles, the hassle-free option is Dump Happy. Mattress pickup starts at ${fp(MATTRESS_PICKUP_PRICE)}, which usually covers a mattress, box spring, and frame. That includes carrying it out of any room, hauling, and recycling, with a free quote and a firm price before anything is lifted.`,
+      "Free mattress pickup in Los Angeles usually means the city's curbside program, where you do the carrying. Dump Happy takes it from any room and recycles it. The price depends on weight, crew size, accessibility, and time, and the quote is free. Call or text (424) 356-4141 and you'll know the price before anything is lifted.",
     faqs: [
       {
         question: "Is there really free mattress pickup in Los Angeles?",
         answer:
-          `Technically, through the city, but you have to book ahead, wait for your collection day, and drag the mattress to the curb yourself. If it's missed or set out on the wrong day, a mattress on the curb can be treated as illegal dumping, with fines up to $10,000. Dump Happy takes it straight from your bedroom, starting at ${fp(MATTRESS_PICKUP_PRICE)}.`,
+          "Technically, through the city, but you have to book ahead, wait for your collection day, and drag the mattress to the curb yourself. If it's missed or set out on the wrong day, a mattress on the curb can be treated as illegal dumping, with fines up to $10,000. Dump Happy takes it straight from your bedroom instead.",
       },
       {
         question: "How much does mattress pickup cost in Los Angeles?",
         answer:
-          `Dump Happy's mattress pickup starts at ${fp(MATTRESS_PICKUP_PRICE)}, which usually covers a mattress, box spring, and bed frame. Larger loads run from $454 (quarter) to $964 (full 16ft trailer).`,
+          "Dump Happy quotes every pickup on weight, crew size, accessibility, and time. A single mattress near the front door is a small job. A mattress, box spring, and frame from an upstairs bedroom takes more. The quote includes carry-out, hauling, and recycling.",
       },
       {
         question: "Is the quote free?",
         answer:
-          "Yes. Call (424) 356-4141 or request a quote online with a photo, and Dump Happy gives you a firm price before anything is lifted, with no obligation.",
+          "Yes. Send a photo with your quote request, and Dump Happy gives you a price before anything is lifted, with no obligation.",
       },
       {
         question: "How can I keep the cost of mattress pickup down?",
         answer:
-          "Bundle everything going into one pickup, send clear photos for an accurate quote, and group several mattresses into one visit. Dump Happy prices by truck space, not per piece.",
+          "Bundle everything into one pickup, send clear photos and mention stairs or elevators so the quote is accurate, and group several mattresses into one visit. One trip for everything saves the crew time.",
       },
       {
         question: "I live in an upstairs apartment. Do I need to bring the mattress down?",
         answer:
-          "No. Dump Happy's crew carries the mattress from any room, down the stairs, and out to the truck, and stairs don't change the price.",
+          "No. Dump Happy's crew carries the mattress from any room, down the stairs, and out to the truck. Stairs add some time, so mention your floor when you ask for a quote.",
       },
     ],
   },
@@ -577,12 +571,12 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     summary:
       "Bed bug mattress prep steps (sealing, labeling) before a Dump Happy pickup; links Mattress Removal, Pricing.",
     datePublished: "2026-09-28",
-    dateModified: "2026-10-08",
+    dateModified: "2026-12-26",
     relatedServices: ["mattress-removal"],
     relatedLocations: [],
     imageAlt: "Mattress sealed in plastic and labeled for bed bug disposal",
     quickAnswer:
-      `To dispose of a mattress with bed bugs, seal it completely in heavy plastic, label it "BED BUGS" on both sides, and book Dump Happy to carry it straight from the room to the truck. Mention the bed bugs when you book so the crew loads it separately. Pickups start at ${fp(MATTRESS_PICKUP_PRICE)}.`,
+      "To dispose of a mattress with bed bugs, seal it completely in heavy plastic, label it \"BED BUGS\" on both sides, and book Dump Happy to carry it straight from the room to the truck. Mention the bed bugs when you book so the crew loads it separately. The quote is free.",
     faqs: [
       {
         question: "Will Dump Happy take a mattress with bed bugs?",
@@ -606,18 +600,18 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     title: "Can You Leave Furniture on the Curb With a “Free” Sign in LA?",
     metaTitle: "Leaving Furniture on the Curb With a Free Sign? | Dump Happy",
     metaDescription:
-      "A “free” sign doesn't make curbside furniture legal in LA. What Penal Code 374.3 says, the fines, and how Dump Happy clears it legally from $454.",
+      "A “free” sign doesn't make curbside furniture legal in LA. What Penal Code 374.3 says, the fines, and how Dump Happy clears it legally.",
     targetKeyword: "leaving furniture on curb free sign",
     category: "Disposal Rules",
     summary:
       "Curb 'free' sign legality under PC 374.3, fines, own-property exception; booking Dump Happy as the legal option; links Furniture Removal + Pricing.",
     datePublished: "2026-09-28",
-    dateModified: "2026-10-08",
+    dateModified: "2026-12-26",
     relatedServices: ["furniture-removal", "junk-removal"],
     relatedLocations: [],
     imageAlt: "Couch on a Los Angeles sidewalk with a handwritten free sign",
     quickAnswer:
-      "Leaving furniture on the curb with a free sign in LA can still count as illegal dumping under California Penal Code 374.3, with fines starting at $250 per violation. The legal, no-hassle alternative is to book Dump Happy: we carry it out, donate what's usable, and dispose of the rest legally, starting at $454.",
+      "Leaving furniture on the curb with a free sign in LA can still count as illegal dumping under California Penal Code 374.3, with fines starting at $250 per violation. The legal, no-hassle alternative is to book Dump Happy: we carry it out, donate what's usable, and dispose of the rest legally.",
     faqs: [
       {
         question: "Is it illegal to put free stuff on the curb in California?",
@@ -632,7 +626,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       {
         question: "What's the legal way to get rid of furniture I don't want?",
         answer:
-          "Book a Dump Happy pickup. Our crew carries furniture out of any room, routes usable pieces to donation, and disposes of the rest legally, starting at $454. Nothing has to sit on the curb.",
+          "Book a Dump Happy pickup. Our crew carries furniture out of any room, routes usable pieces to donation, and disposes of the rest legally. Nothing has to sit on the curb.",
       },
     ],
   },
@@ -641,23 +635,23 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     title: "Someone Dumped Junk on My Property in LA: How to Get It Cleared Fast",
     metaTitle: "Someone Dumped Junk on My Property? | Dump Happy",
     metaDescription:
-      "Found a couch in your alley or debris on your lot? Who's responsible, why not to move it to the curb, and how Dump Happy clears it fast from $454.",
+      "Found a couch in your alley or debris on your lot? Who's responsible, why not to move it to the curb, and how Dump Happy clears it fast.",
     targetKeyword: "someone dumped junk on my property",
     category: "Disposal Rules",
     summary:
       "Dumped junk on private property: owner responsibility, don't move it to the curb (PC 374.3), what Dump Happy removes, documenting, prevention; links Junk Removal, Construction Debris, Pricing, illegal dumping + tenant posts.",
     datePublished: "2026-09-28",
-    dateModified: "2026-10-08",
+    dateModified: "2026-12-26",
     relatedServices: ["junk-removal"],
     relatedLocations: [],
     imageAlt: "Dumped mattress and debris on a Los Angeles property ready for haul-away",
     quickAnswer:
-      "If someone dumped junk on your property in Los Angeles, book Dump Happy to clear it fast. As the owner, cleanup of private property usually falls to you, and moving it to the curb can count as illegal dumping. Our crew hauls dumped furniture, mattresses, and debris from where it sits, with loads from $454.",
+      "If someone dumped junk on your property in Los Angeles, book Dump Happy to clear it fast. As the owner, cleanup of private property usually falls to you, and moving it to the curb can count as illegal dumping. Our crew hauls dumped furniture, mattresses, and debris from where it sits.",
     faqs: [
       {
         question: "Who has to clean up junk dumped on my private property?",
         answer:
-          "Generally the property owner, even if someone else dumped it. Leaving it can lead to code enforcement notices. Dump Happy can haul it from wherever it was left, with loads from $454.",
+          "Generally the property owner, even if someone else dumped it. Leaving it can lead to code enforcement notices. Dump Happy can haul it from wherever it was left.",
       },
       {
         question: "Can I move dumped junk to the curb?",
@@ -687,12 +681,12 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     summary:
       "Civil Code 1983/1984/1988 notice, 15/18 days, $700; then one Dump Happy clean-out; links Junk Removal, Estate Clean-Out, Pricing.",
     datePublished: "2026-09-28",
-    dateModified: "2026-10-08",
+    dateModified: "2026-12-26",
     relatedServices: ["junk-removal", "estate-cleanout"],
     relatedLocations: [],
     imageAlt: "Furniture and boxes left behind in an empty rental apartment in Los Angeles",
     quickAnswer:
-      "If a tenant left belongings behind in California, send written notice and wait at least 15 days if delivered in person or 18 days if mailed. If unclaimed property is reasonably worth under $700, you may dispose of it. Then book Dump Happy to clear the unit in one visit, with loads from $454.",
+      "If a tenant left belongings behind in California, send written notice and wait at least 15 days if delivered in person or 18 days if mailed. If unclaimed property is reasonably worth under $700, you may dispose of it. Then book Dump Happy to clear the unit in one visit.",
     faqs: [
       {
         question: "How long does a California landlord have to keep a former tenant's belongings?",
@@ -707,7 +701,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       {
         question: "Can Dump Happy clear out a unit after the notice period?",
         answer:
-          "Yes. Once you're legally clear to dispose of the property, Dump Happy empties the unit in one visit, donates what's usable, and recycles or disposes of the rest, with loads from $454. This article is general information, not legal advice. Confirm your situation with an attorney if you're unsure.",
+          "Yes. Once you're legally clear to dispose of the property, Dump Happy empties the unit in one visit, donates what's usable, and recycles or disposes of the rest. This article is general information, not legal advice. Confirm your situation with an attorney if you're unsure.",
       },
     ],
   },
@@ -716,18 +710,18 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     title: "TV Removal in Los Angeles: How Dump Happy Handles Old TVs",
     metaTitle: "TV Disposal in Los Angeles | Dump Happy",
     metaDescription:
-      "Old TVs can't go in the trash in California. Dump Happy carries out flat-screens and tube TVs and sends them to certified e-waste recyclers. From $454.",
+      "Old TVs can't go in the trash in California. Dump Happy carries out flat-screens and tube TVs and sends them to certified e-waste recyclers. Free quotes.",
     targetKeyword: "tv disposal los angeles",
     category: "Disposal Rules",
     summary:
       "Why TVs are e-waste in CA and how Dump Happy removes them and routes them to certified e-waste recyclers; links Junk Removal + Commercial.",
     datePublished: "2026-09-28",
-    dateModified: "2026-10-08",
+    dateModified: "2026-12-26",
     relatedServices: ["junk-removal", "commercial-junk-removal"],
     relatedLocations: [],
     imageAlt: "Old flat-screen and tube televisions set aside for e-waste recycling",
     quickAnswer:
-      "The easiest way to dispose of an old TV in Los Angeles is to book Dump Happy. We take it down, carry it out, and send it to a certified e-waste recycler, starting at $454. Flat-screens, tube TVs, and wall-mounted screens are all fine. TVs can't go in the trash in California. Call (424) 356-4141 for a quote.",
+      "The easiest way to dispose of an old TV in Los Angeles is to book Dump Happy. We take it down, carry it out, and send it to a certified e-waste recycler. Flat-screens, tube TVs, and wall-mounted screens are all fine. TVs can't go in the trash in California. Call (424) 356-4141 for a quote.",
     faqs: [
       {
         question: "Can I throw a TV in the trash in California?",
@@ -747,7 +741,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       {
         question: "How much does TV removal cost?",
         answer:
-          "Dump Happy prices by load size, starting at $454 for a quarter load. Adding other furniture or electronics to the same pickup is usually cheaper than booking separately.",
+          "Dump Happy quotes every job on weight, crew size, accessibility, and time. A big tube TV on a second floor takes more effort than a flat-screen by the door. Adding other furniture or electronics to the same pickup saves booking a second visit.",
       },
     ],
   },
@@ -756,18 +750,18 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     title: "Couch Removal in Los Angeles: How It Works and What It Costs",
     metaTitle: "Couch Removal & Sofa Disposal in Los Angeles | Dump Happy",
     metaDescription:
-      "Couch removal in Los Angeles from $454. Dump Happy carries out sofas, sectionals, and sleepers from any room, donates usable ones, and hauls the rest.",
+      "Couch removal in Los Angeles: Dump Happy carries out sofas, sectionals, and sleepers from any room, donates usable ones, and hauls the rest.",
     targetKeyword: "couch removal los angeles",
     category: "Guides",
     summary:
       "Couch removal with Dump Happy: how booking works, pricing, sectionals/sleepers, stairs, curb law, donation; links Furniture Removal + Pricing.",
     datePublished: "2026-09-28",
-    dateModified: "2026-10-08",
+    dateModified: "2026-12-26",
     relatedServices: ["furniture-removal"],
     relatedLocations: [],
     imageAlt: "Crew carrying an old sectional sofa out of a Los Angeles apartment",
     quickAnswer:
-      "The easiest way to get rid of a couch in Los Angeles is to book Dump Happy. We carry it out of any room, including upstairs, and haul it away, starting at $454. Usable couches get routed to donation, and the rest is recycled or disposed of legally. Call (424) 356-4141 or request a free quote online.",
+      "The easiest way to get rid of a couch in Los Angeles is to book Dump Happy. We carry it out of any room, including upstairs, and haul it away. Usable couches get routed to donation, and the rest is recycled or disposed of legally. Call (424) 356-4141 or request a free quote online.",
     faqs: [
       {
         question: "What's the easiest way to get rid of a couch in LA?",
@@ -782,7 +776,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       {
         question: "How much does couch removal cost?",
         answer:
-          "Dump Happy's pricing is based on load size, starting at $454 for a quarter load, and a single couch usually fits in that tier. Adding other items to the same pickup is usually cheaper than booking separate jobs.",
+          "Dump Happy quotes on weight, crew size, accessibility, and time. A loveseat by the front door is a smaller job than a sleeper sofa coming down three flights. Adding other items to the same pickup saves booking a separate job.",
       },
       {
         question: "Can you remove a sectional or sleeper sofa?",
@@ -796,18 +790,18 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     title: "Furniture Donation Pickup in LA: Book Dump Happy and We Donate What's Usable",
     metaTitle: "Furniture Donation Pickup Los Angeles | Dump Happy",
     metaDescription:
-      "Donate furniture in Los Angeles without the hassle. Dump Happy picks it up, donates what's usable, and handles the rest legally. From $454.",
+      "Donate furniture in Los Angeles without the hassle. Dump Happy picks it up, donates what's usable, and handles the rest legally. Free quotes.",
     targetKeyword: "donate furniture los angeles",
     category: "Guides",
     summary:
       "How Dump Happy's donation-first furniture pickup works: what's typically donatable vs not, on-site sorting, no charity scheduling needed; links Furniture Removal, Estate Clean-Out, Pricing.",
     datePublished: "2026-09-28",
-    dateModified: "2026-10-19",
+    dateModified: "2026-12-26",
     relatedServices: ["furniture-removal", "estate-cleanout"],
     relatedLocations: [],
     imageAlt: "Gently used dresser and chairs picked up for donation in Los Angeles",
     quickAnswer:
-      "The easiest way to donate furniture in Los Angeles is to book a Dump Happy pickup. We carry everything out, donate the pieces that are usable, and recycle or legally dispose of the rest, starting at $454. You don't need to find a charity, send photos for approval, or schedule a separate pickup. Call (424) 356-4141.",
+      "The easiest way to donate furniture in Los Angeles is to book a Dump Happy pickup. We carry everything out, donate the pieces that are usable, and recycle or legally dispose of the rest. You don't need to find a charity, send photos for approval, or schedule a separate pickup. Call (424) 356-4141.",
     faqs: [
       {
         question: "Why not schedule a charity pickup myself?",
@@ -837,7 +831,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       {
         question: "How much does a furniture donation pickup cost?",
         answer:
-          "Dump Happy prices by load size, starting at $454 for a quarter load. Labor, hauling, donation drop-off, and disposal are included in the price.",
+          "Dump Happy quotes it on weight, crew size, accessibility, and time, like any other job. Labor, hauling, donation drop-off, and disposal are included in the price.",
       },
     ],
   },
@@ -852,17 +846,17 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     summary:
       "Hiring checklist and red flags; ties to legal disposal; links Pricing + Junk Removal.",
     datePublished: "2026-09-28",
-    dateModified: "2026-10-08",
+    dateModified: "2026-12-26",
     relatedServices: ["junk-removal"],
     relatedLocations: [],
     imageAlt: "Branded junk removal truck and crew arriving for a job in Los Angeles",
     quickAnswer:
-      "To choose a junk removal company in Los Angeles, ask how they price, whether the quote is firm before loading, where your items go, what they won't take, and whether they do all the lifting. Dump Happy answers each up front, with posted load tiers from $454, a firm quote before loading, and donation and recycling built in.",
+      "To choose a junk removal company in Los Angeles, ask how they price, whether you get the price before loading, where your items go, what they won't take, and whether they do all the lifting. Dump Happy answers each up front: quotes based on weight, crew size, access, and time, a price before loading starts, and donation and recycling built in.",
     faqs: [
       {
         question: "What should I ask a junk removal company before hiring?",
         answer:
-          "Ask how they price, whether the quote is firm before loading, whether they're insured, where items go after pickup, and what they won't take. Dump Happy is happy to answer every one before you book; call (424) 356-4141.",
+          "Ask how they price, whether you get the price before loading, whether they're insured, where items go after pickup, and what they won't take. Dump Happy is happy to answer every one before you book; call (424) 356-4141.",
       },
       {
         question: "What are red flags when hiring a junk hauler?",
@@ -872,7 +866,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       {
         question: "How does Dump Happy price junk removal?",
         answer:
-          "By how much truck space your items fill, with posted tiers: a quarter load from $454, half $624, 3/4 $794, and a full 16ft trailer $964. You get a firm price before anything is loaded.",
+          "Every job is quoted on four things: weight, crew size, accessibility (stairs, distance, parking), and time. You get the price before anything is loaded.",
       },
       {
         question: "Where does Dump Happy take my items?",
@@ -886,23 +880,23 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     title: "How to Get Rid of an Old Mattress in Los Angeles: Mattress Disposal Done for You",
     metaTitle: "How to Get Rid of a Mattress in LA (Done for You) | Dump Happy",
     metaDescription:
-      `Mattress disposal in Los Angeles with Dump Happy: we carry it out of any room, haul it, and recycle it. Pickups from ${fp(MATTRESS_PICKUP_PRICE)}. Free quote.`,
+      "Mattress disposal in Los Angeles with Dump Happy: we carry it out of any room, haul it, and recycle it. Free quote.",
     targetKeyword: "mattress disposal los angeles",
     category: "Guides",
     summary:
       "How Dump Happy handles mattress disposal in LA: what's included, stairs and multiple mattresses, recycling, timing, cost; links Mattress Removal, Pricing, all mattress posts.",
     datePublished: "2026-10-07",
-    dateModified: "2026-10-08",
+    dateModified: "2026-12-26",
     relatedServices: ["mattress-removal"],
     relatedLocations: ["santa-monica", "koreatown"],
     imageAlt: "Old mattress being carried out of a Los Angeles apartment for legal disposal",
     quickAnswer:
-      `The easiest way to dispose of a mattress in Los Angeles is to book Dump Happy. Our crew carries it out of any room, including upstairs units, hauls it away, and routes it to a California mattress recycler. Pickups start at ${fp(MATTRESS_PICKUP_PRICE)}, which usually covers a mattress, box spring, and frame, with a firm price upfront.`,
+      "The easiest way to dispose of a mattress in Los Angeles is to book Dump Happy. Our crew carries it out of any room, including upstairs units, hauls it away, and routes it to a California mattress recycler. The box spring and frame can go in the same visit, and the quote is free.",
     faqs: [
       {
         question: "What is the easiest way to get rid of a mattress in Los Angeles?",
         answer:
-          `Book a mattress pickup with Dump Happy. The crew carries it out from any room, loads it, and routes it to a California mattress recycler. Pickups start at ${fp(MATTRESS_PICKUP_PRICE)}. Call (424) 356-4141 or request a free quote.`,
+          "Book a mattress pickup with Dump Happy. The crew carries it out from any room, loads it, and routes it to a California mattress recycler. Call (424) 356-4141 or request a free quote.",
       },
       {
         question: "Can I throw a mattress in the trash or dumpster?",
@@ -917,7 +911,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       {
         question: "Do stairs or multiple mattresses cost extra?",
         answer:
-          "Stairs don't change the price; carrying it out is part of the job. Dump Happy prices by truck space, so several mattresses, box springs, and frames go in one visit and move up the load tiers only as they take more room.",
+          "Stairs and extra mattresses add weight and time, so they can add to the quote. Several mattresses, box springs, and frames still go in one visit, which beats booking them one at a time.",
       },
       {
         question: "What is the fastest way to get rid of a mattress in Los Angeles?",
@@ -931,18 +925,18 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     title: "Mattress Pickup in Los Angeles: Same-Day, Next-Day & Scheduled Options",
     metaTitle: "Mattress Pickup Los Angeles: Same & Next Day | Dump Happy",
     metaDescription:
-      `Mattress pickup in Los Angeles from Dump Happy: same-day or next-day when the schedule allows, carried from any room and recycled. From ${fp(MATTRESS_PICKUP_PRICE)}.`,
+      "Mattress pickup in Los Angeles from Dump Happy: same-day or next-day when the schedule allows, carried from any room and recycled. Free quotes.",
     targetKeyword: "mattress pickup los angeles",
     category: "Guides",
     summary:
       "Dump Happy mattress pickup by timing (same-day, next-day, scheduled) and cost; links Mattress Removal, Pricing, cost and free-pickup posts.",
     datePublished: "2026-10-07",
-    dateModified: "2026-10-08",
+    dateModified: "2026-12-26",
     relatedServices: ["mattress-removal", "furniture-removal"],
     relatedLocations: ["west-hollywood", "culver-city"],
     imageAlt: "Junk removal crew loading a mattress into a truck for pickup in Los Angeles",
     quickAnswer:
-      `For mattress pickup in Los Angeles, book Dump Happy. We offer same-day or next-day pickup when the schedule allows, carry the mattress out of any room, and route it to a mattress recycler. Pickups start at ${fp(MATTRESS_PICKUP_PRICE)}, which usually also fits a box spring and bed frame.`,
+      "For mattress pickup in Los Angeles, book Dump Happy. We offer same-day or next-day pickup when the schedule allows, carry the mattress out of any room, and route it to a mattress recycler. The box spring and bed frame can go in the same pickup.",
     faqs: [
       {
         question: "Can I get same-day mattress pickup in Los Angeles?",
@@ -952,7 +946,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       {
         question: "How much does mattress pickup cost in LA?",
         answer:
-          `Dump Happy prices by load size, and a mattress pickup usually fits in a single mattress pickup, starting at ${fp(MATTRESS_PICKUP_PRICE)}. That tier typically also covers a box spring and bed frame. You get a firm price before anything is lifted.`,
+          "Dump Happy quotes every pickup on weight, crew size, accessibility, and time. One mattress is a small job; stairs or extra pieces add to it. You get the price before anything is lifted.",
       },
       {
         question: "Do I have to bring the mattress outside?",
@@ -971,23 +965,23 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     title: "Mattress Recycling in Los Angeles: Where Your Old Mattress Actually Goes",
     metaTitle: "Mattress Recycling in Los Angeles | Dump Happy",
     metaDescription:
-      `Mattress recycling in Los Angeles: Dump Happy carries your mattress out and routes it to a recycler. What it becomes, and pickups from ${fp(MATTRESS_PICKUP_PRICE)}.`,
+      "Mattress recycling in Los Angeles: Dump Happy carries your mattress out and routes it to a recycler. What it becomes, and how pickup works.",
     targetKeyword: "mattress recycling los angeles",
     category: "Disposal Rules",
     summary:
       "How California mattress recycling works, what mattresses become, and how Dump Happy gets yours to a recycler; links Mattress Removal + mattress posts.",
     datePublished: "2026-10-07",
-    dateModified: "2026-10-08",
+    dateModified: "2026-12-26",
     relatedServices: ["mattress-removal"],
     relatedLocations: ["venice", "mid-city"],
     imageAlt: "Mattresses separated into steel springs, foam, and fabric at a recycling facility",
     quickAnswer:
-      `The easiest way to recycle a mattress in Los Angeles is to book Dump Happy. We carry it out of your home and route it to a California mattress recycler, where the steel, foam, fiber, and wood become products like rebar, carpet padding, insulation, and mulch. Pickups start at ${fp(MATTRESS_PICKUP_PRICE)}.`,
+      "The easiest way to recycle a mattress in Los Angeles is to book Dump Happy. We carry it out of your home and route it to a California mattress recycler, where the steel, foam, fiber, and wood become products like rebar, carpet padding, insulation, and mulch.",
     faqs: [
       {
         question: "How do I get my mattress recycled in Los Angeles?",
         answer:
-          `Book a Dump Happy pickup. Our crew carries the mattress out from any room and routes it to a California mattress recycler. Pickups start at ${fp(MATTRESS_PICKUP_PRICE)}; call (424) 356-4141 or request a free quote.`,
+          "Book a Dump Happy pickup. Our crew carries the mattress out from any room and routes it to a California mattress recycler. Call (424) 356-4141 or request a free quote.",
       },
       {
         question: "Who pays for mattress recycling in California?",
@@ -1011,23 +1005,23 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     title: "Box Spring and Bed Frame Disposal in Los Angeles",
     metaTitle: "Box Spring Disposal Los Angeles + Bed Frames | Dump Happy",
     metaDescription:
-      `Box spring disposal in Los Angeles: Dump Happy hauls the box spring, bed frame, and mattress in one visit and recycles them. From ${fp(MATTRESS_PICKUP_PRICE)}.`,
+      "Box spring disposal in Los Angeles: Dump Happy hauls the box spring, bed frame, and mattress in one visit and recycles them. Free quotes.",
     targetKeyword: "box spring disposal los angeles",
     category: "Disposal Rules",
     summary:
       "How Dump Happy handles box springs, bed frames, and futons in one pickup; links Mattress Removal, Furniture Removal, Pricing.",
     datePublished: "2026-10-07",
-    dateModified: "2026-10-08",
+    dateModified: "2026-12-26",
     relatedServices: ["mattress-removal", "furniture-removal"],
     relatedLocations: ["brentwood", "westchester"],
     imageAlt: "Box spring and disassembled metal bed frame ready for haul-away in Los Angeles",
     quickAnswer:
-      `The simplest way to handle box spring disposal in Los Angeles is to book Dump Happy. We carry out the box spring, bed frame, headboard, and mattress in one visit, starting at ${fp(MATTRESS_PICKUP_PRICE)}. Box springs go to a California mattress recycler, and frames are donated or recycled where we can.`,
+      "The simplest way to handle box spring disposal in Los Angeles is to book Dump Happy. We carry out the box spring, bed frame, headboard, and mattress in one visit. Box springs go to a California mattress recycler, and frames are donated or recycled where we can.",
     faqs: [
       {
         question: "How do I dispose of a box spring in Los Angeles?",
         answer:
-          `Book a Dump Happy pickup. Box springs are covered by California's mattress recycling law, so we carry yours out and route it to a California mattress recycler, usually in the same pickup as the mattress and frame, from ${fp(MATTRESS_PICKUP_PRICE)}.`,
+          "Book a Dump Happy pickup. Box springs are covered by California's mattress recycling law, so we carry yours out and route it to a California mattress recycler, usually in the same pickup as the mattress and frame.",
       },
       {
         question: "What happens to a metal bed frame?",
@@ -1042,7 +1036,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       {
         question: "Does a box spring cost extra to haul away?",
         answer:
-          `Not with load-based pricing. Dump Happy charges for the space your items take up, and a mattress, box spring, and bed frame usually fit together in a single mattress pickup, starting at ${fp(MATTRESS_PICKUP_PRICE)}.`,
+          "It adds some weight and a little time, so it can add to the quote. Most people send the mattress, box spring, and bed frame in the same pickup, which is easier than handling them separately.",
       },
     ],
   },
@@ -1051,19 +1045,19 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     title: "Green Waste Removal in Los Angeles: The Complete Guide",
     metaTitle: "Green Waste Removal Los Angeles: Full Guide | Dump Happy",
     metaDescription:
-      "Green waste removal in Los Angeles with Dump Happy: what counts as yard waste, where it goes, how a pickup works, and pricing from $454 per load.",
+      "Green waste removal in Los Angeles with Dump Happy: what counts as yard waste, where it goes, how a pickup works, and how pricing works.",
     targetKeyword: "green waste removal los angeles",
     category: "Guides",
     summary:
       "Pillar guide: what green waste is, how a Dump Happy pickup works, when people book, near-me service area; links Yard Waste service, Pricing, cost + hauling + yard-waste posts, SB 1383.",
     datePublished: "2026-10-07",
-    dateModified: "2026-10-08",
+    dateModified: "2026-12-26",
     relatedServices: ["yard-waste-removal", "construction-debris-removal"],
     relatedLocations: ["brentwood", "westchester"],
     imageAlt:
       "Crew loading cut branches and yard trimmings into a truck for green waste removal in Los Angeles",
     quickAnswer:
-      "For green waste removal in Los Angeles, book Dump Happy. Our crew loads branches, trimmings, leaves, grass, brush, and sod from anywhere on your property, with no bundling, and delivers it to an organics facility for compost or mulch. Loads start at $454, and we're open 10am to 8pm, seven days a week.",
+      "For green waste removal in Los Angeles, book Dump Happy. Our crew loads branches, trimmings, leaves, grass, brush, and sod from anywhere on your property, with no bundling, and delivers it to an organics facility for compost or mulch. We're open 10am to 8pm, seven days a week.",
     faqs: [
       {
         question: "What counts as green waste?",
@@ -1097,19 +1091,19 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     title: "Green Waste Hauling in LA for Homeowners, Landscapers & Property Managers",
     metaTitle: "Green Waste Hauling Service in Los Angeles | Dump Happy",
     metaDescription:
-      "Green waste hauling in LA by Dump Happy for homeowners, landscapers, and property managers. What a haul-away includes and pricing from $454 per load.",
+      "Green waste hauling in LA by Dump Happy for homeowners, landscapers, and property managers. What a haul-away includes and how it's priced.",
     targetKeyword: "green waste hauling",
     category: "Guides",
     summary:
       "Green waste hauling by audience (homeowners, landscapers, property managers), why a crew beats a dumpster, what to expect when booking; links Yard Waste service, Pricing, cost + pillar posts, SB 1383.",
     datePublished: "2026-10-07",
-    dateModified: "2026-10-08",
+    dateModified: "2026-12-26",
     relatedServices: ["yard-waste-removal", "construction-debris-removal"],
     relatedLocations: ["santa-monica", "mid-city"],
     imageAlt:
       "Landscaping crew handing off a large pile of green waste to a hauling truck in Los Angeles",
     quickAnswer:
-      "Green waste hauling is the loading and transport of yard debris like branches, trimmings, palm fronds, brush, and sod to an organics facility for composting or mulch. In Los Angeles, Dump Happy hauls green waste for homeowners, landscapers, and property managers, priced by load from $454 for a quarter load to $964 for a full truck.",
+      "Green waste hauling is the loading and transport of yard debris like branches, trimmings, palm fronds, brush, and sod to an organics facility for composting or mulch. In Los Angeles, Dump Happy hauls green waste for homeowners, landscapers, and property managers, quoted on weight, crew size, access, and time.",
     faqs: [
       {
         question: "What is green waste hauling?",
@@ -1119,7 +1113,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       {
         question: "How much does green waste hauling cost in Los Angeles?",
         answer:
-          "Dump Happy prices green waste hauling by truck space: $454 for a quarter load, $624 for a half, $794 for three-quarters, and $964 for a full 16ft trailer.",
+          "Dump Happy quotes each haul on weight, crew size, accessibility, and time. Wet sod and thick limbs weigh more than dry leaves, and a backyard pile up a slope takes longer to load than one by the driveway.",
       },
       {
         question: "Can landscapers hire Dump Happy to haul their green waste?",
@@ -1129,7 +1123,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       {
         question: "Is a hauling crew better than a dumpster for yard waste?",
         answer:
-          "For most yard jobs, yes. Dump Happy's crew does all the loading, nothing sits in your driveway for days, you pay only for the space you use, and we keep organics separate from dirt and trash.",
+          "For most yard jobs, yes. Dump Happy's crew does all the loading, nothing sits in your driveway for days, there's no bin to rent, and we keep organics separate from dirt and trash.",
       },
       {
         question: "Does Dump Happy cut down trees?",
@@ -1142,34 +1136,34 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     title: "How Much Does Green Waste Removal Cost in Los Angeles?",
     metaTitle: "Green Waste Removal Cost in Los Angeles | Dump Happy",
     metaDescription:
-      "Green waste removal cost in LA by load size: from $454 for a quarter load to $964 for a full truck. What fits in each tier and what changes the price.",
+      "What green waste removal costs in LA depends on weight, crew size, access, and time. What makes yard debris cost more or less to haul.",
     targetKeyword: "green waste removal cost",
     category: "Pricing",
     summary:
-      "Load-tier pricing applied to yard waste, cost factors, what's included, hidden fees; links Pricing, Yard Waste service, yard-waste + hauling posts.",
+      "How yard waste is quoted (weight, crew size, accessibility, time), cost factors, what's included, hidden fees; links Pricing, Yard Waste service, yard-waste + hauling posts.",
     datePublished: "2026-10-07",
-    dateModified: "2026-10-08",
+    dateModified: "2026-12-26",
     relatedServices: ["yard-waste-removal"],
     relatedLocations: ["westchester", "brentwood"],
     imageAlt:
       "Pile of cut branches and yard trimmings being estimated for a green waste removal quote in Los Angeles",
     quickAnswer:
-      "Green waste removal cost in Los Angeles is based on how much truck space your yard debris fills. At Dump Happy, a quarter load starts at $454, a half load at $624, a three-quarter load at $794, and a full load at $964, including loading, hauling, and delivery to an organics facility.",
+      "Green waste removal cost in Los Angeles depends on the job. Dump Happy quotes every haul on weight, crew size, accessibility, and time. Wet sod and thick limbs weigh more than leaves, and a pile up a slope takes longer to load. Loading, hauling, and organics facility fees are included. Call or text (424) 356-4141 for a free quote.",
     faqs: [
       {
         question: "How much does it cost to have yard waste hauled away?",
         answer:
-          "Dump Happy prices yard waste by volume. Loads start at $454 for a quarter load and go up to $964 for a full 16ft trailer, with the price set before loading begins.",
+          "It depends on the pile. Dump Happy quotes yard waste on weight, crew size, accessibility, and time, and you get the price before loading begins.",
       },
       {
         question: "Is green waste removal priced per bag?",
         answer:
-          "Not with Dump Happy. You pay for the space your branches, trimmings, and brush take up in the truck, so there are no per-bag or per-branch fees.",
+          "Not with Dump Happy. The quote covers the whole job, so there are no per-bag or per-branch fees.",
       },
       {
         question: "How can I lower my green waste removal cost?",
         answer:
-          "Cut long branches into shorter lengths so they pack tighter, keep dirt and rock in a separate pile, and combine everything into one Dump Happy visit instead of booking several small pickups.",
+          "Keep dirt and rock in a separate pile, move the pile closer to where the truck can park if you can, and combine everything into one Dump Happy visit instead of booking several small pickups.",
       },
       {
         question: "What's included in the price?",
@@ -1183,24 +1177,24 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     title: "How to Get Rid of Yard Waste in LA: Branches, Palm Fronds & Big Piles",
     metaTitle: "How to Get Rid of Yard Waste in LA | Dump Happy",
     metaDescription:
-      "How to get rid of yard waste in Los Angeles: Dump Happy hauls branches, palm fronds, sod, and brush in one visit, from $454. No cutting or bundling.",
+      "How to get rid of yard waste in Los Angeles: Dump Happy hauls branches, palm fronds, sod, and brush in one visit. No cutting or bundling.",
     targetKeyword: "how to get rid of yard waste los angeles",
     category: "Disposal Rules",
     summary:
       "How to get rid of big yard waste piles in LA with one Dump Happy haul: what we take, palm fronds, tree branches, curbside dumping risk, mixed dirt/rock; links Yard Waste service, Pricing, cost + pillar posts, SB 1383, illegal dumping.",
     datePublished: "2026-10-07",
-    dateModified: "2026-10-08",
+    dateModified: "2026-12-26",
     relatedServices: ["yard-waste-removal", "construction-debris-removal"],
     relatedLocations: ["santa-monica", "culver-city"],
     imageAlt:
       "Large pile of tree branches and palm fronds in a Los Angeles yard ready for haul-away",
     quickAnswer:
-      "The easiest way to get rid of yard waste in Los Angeles is to book Dump Happy. Our crew loads branches, palm fronds, trimmings, sod, and brush from wherever they're piled and hauls everything in one visit, with no cutting or bundling. Loads start at $454, and green waste goes to an organics facility.",
+      "The easiest way to get rid of yard waste in Los Angeles is to book Dump Happy. Our crew loads branches, palm fronds, trimmings, sod, and brush from wherever they're piled and hauls everything in one visit, with no cutting or bundling. Green waste goes to an organics facility.",
     faqs: [
       {
         question: "What do I do with a big pile of yard waste in Los Angeles?",
         answer:
-          "Book Dump Happy to haul it in one visit. Our crew loads branches, trimmings, palm fronds, sod, and brush from wherever they're piled, with no cutting or bundling, and takes it to an organics facility. Loads start at $454.",
+          "Book Dump Happy to haul it in one visit. Our crew loads branches, trimmings, palm fronds, sod, and brush from wherever they're piled, with no cutting or bundling, and takes it to an organics facility.",
       },
       {
         question: "Will Dump Happy take palm fronds?",
@@ -1220,7 +1214,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       {
         question: "How much does yard waste removal cost in LA?",
         answer:
-          "Dump Happy prices yard waste by truck space: a quarter load from $454, a half load $624, a three-quarter load $794, and a full 16ft trailer $964, including loading, hauling, and disposal.",
+          "Dump Happy quotes yard waste on weight, crew size, accessibility, and time. A heavy pile of sod in the backyard takes more than a few bags of leaves by the driveway. Loading, hauling, and disposal are included.",
       },
     ],
   },
@@ -1229,19 +1223,19 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     title: "How Can I Dispose of Furniture in Los Angeles? The Easy, Legal Way",
     metaTitle: "Furniture Disposal Los Angeles | Dump Happy",
     metaDescription:
-      "Furniture disposal in Los Angeles made easy: Dump Happy carries it out, donates what's usable, and disposes of the rest legally. From $454.",
+      "Furniture disposal in Los Angeles made easy: Dump Happy carries it out, donates what's usable, and disposes of the rest legally. Free quotes.",
     targetKeyword: "furniture disposal los angeles",
     category: "Guides",
     summary:
-      "How Dump Happy handles furniture disposal in LA: carry-out, donation-first sorting, load-based pricing table, PC 374.3 curb warning; links Furniture Removal, Pricing, couch and donation posts.",
+      "How Dump Happy handles furniture disposal in LA: carry-out, donation-first sorting, how pricing works, PC 374.3 curb warning; links Furniture Removal, Pricing, couch and donation posts.",
     datePublished: "2026-10-07",
-    dateModified: "2026-10-08",
+    dateModified: "2026-12-26",
     relatedServices: ["furniture-removal", "junk-removal"],
     relatedLocations: ["west-hollywood", "mid-city"],
     imageAlt:
       "Old dresser and chairs being carried out of a Los Angeles home for furniture disposal",
     quickAnswer:
-      "The easiest legal way to dispose of furniture in Los Angeles is to book Dump Happy. Our crew carries it out of any room, routes usable pieces to donation, and recycles or legally disposes of the rest. Pricing starts at $454 for a quarter load, with labor, hauling, and disposal included. Call (424) 356-4141 for a free quote.",
+      "The easiest legal way to dispose of furniture in Los Angeles is to book Dump Happy. Our crew carries it out of any room, routes usable pieces to donation, and recycles or legally disposes of the rest. The quote covers labor, hauling, and disposal. Call (424) 356-4141 for a free quote.",
     faqs: [
       {
         question: "How can I dispose of furniture in Los Angeles?",
@@ -1266,7 +1260,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       {
         question: "How much does furniture removal cost in Los Angeles?",
         answer:
-          "Dump Happy prices furniture removal by load size, not per piece. A quarter load starts at $454, a half load at $624, a 3/4 load at $794, and a full 16ft trailer at $964.",
+          "Dump Happy quotes the whole job, not per piece, based on weight, crew size, accessibility, and time. A heavy dresser coming down a flight of stairs takes more than a chair by the front door.",
       },
     ],
   },
@@ -1275,23 +1269,23 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     title: "When Should I Hire Junk Removal? 9 Signs It's Worth It",
     metaTitle: "When Should I Hire Junk Removal? 9 Signs | Dump Happy",
     metaDescription:
-      "When should you hire junk removal? 9 signs it's time to book, from move-out deadlines to stairs, plus Dump Happy's real LA prices from $454.",
+      "When should you hire junk removal? 9 signs it's time to book, from move-out deadlines to stairs, plus how Dump Happy prices a job in LA.",
     targetKeyword: "when to hire junk removal",
     category: "Guides",
     summary:
-      "Nine signs it's time to book junk removal and Dump Happy's load-tier prices; links Junk Removal, Pricing, cost and cheapest-way posts.",
+      "Nine signs it's time to book junk removal and how Dump Happy quotes a job; links Junk Removal, Pricing, cost and cheapest-way posts.",
     datePublished: "2026-10-07",
-    dateModified: "2026-10-08",
+    dateModified: "2026-12-26",
     relatedServices: ["junk-removal"],
     relatedLocations: ["santa-monica", "koreatown"],
     imageAlt: "Junk removal crew loading furniture and boxes into a truck in Los Angeles",
     quickAnswer:
-      "Hire junk removal when the job involves heavy items, stairs, more than one carload, or a move-out or closing deadline. Dump Happy's crew carries everything out of any room and hauls it away in one visit, starting at $454, with same-day or next-day pickup when the schedule allows. Call (424) 356-4141 for a free quote.",
+      "Hire junk removal when the job involves heavy items, stairs, more than one carload, or a move-out or closing deadline. Dump Happy's crew carries everything out of any room and hauls it away in one visit, with same-day or next-day pickup when the schedule allows. Call (424) 356-4141 for a free quote.",
     faqs: [
       {
         question: "When should I hire junk removal?",
         answer:
-          "Hire junk removal when you have a deadline, a large volume, heavy or bulky items, stairs, or a job that would take several trips in your own vehicle. Dump Happy handles all of it in one visit, starting at $454.",
+          "Hire junk removal when you have a deadline, a large volume, heavy or bulky items, stairs, or a job that would take several trips in your own vehicle. Dump Happy handles all of it in one visit.",
       },
       {
         question: "Is junk removal worth the money?",
@@ -1301,7 +1295,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       {
         question: "How much does junk removal cost in Los Angeles?",
         answer:
-          "Dump Happy prices by load size: a quarter load starts at $454, a half load at $624, a 3/4 load at $794, and a full 16ft trailer load at $964. You get a firm price before anything is lifted.",
+          "Dump Happy quotes every job on weight, crew size, accessibility, and time. Heavy items, stairs, and long carries add to it. You get the price before anything is lifted.",
       },
       {
         question: "Can junk removal come the same day?",
@@ -1315,28 +1309,28 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     title: "Free Junk Pick-Up in Los Angeles? What Junk Pickup Really Costs (and How to Book It)",
     metaTitle: "Free Junk Pick-Up in Los Angeles? | Dump Happy",
     metaDescription:
-      "Is there free junk pick-up in Los Angeles? Pro pickup isn't free, but Dump Happy's quote is. See what $454 covers and the red flags of free haulers.",
+      "Is there free junk pick-up in Los Angeles? Pro pickup isn't free, but Dump Happy's quote is. See what a pickup covers and the red flags of free haulers.",
     targetKeyword: "free junk pick up los angeles",
     category: "Guides",
     summary:
-      "Why professional junk pickup isn't free, how to get a free quote, what a $454 pickup covers, and red flags of 'free' haulers (PC 374.3 liability); links Junk Removal, Pricing, cost and dumping posts.",
+      "Why professional junk pickup isn't free, how to get a free quote, what a pickup covers, and red flags of 'free' haulers (PC 374.3 liability); links Junk Removal, Pricing, cost and dumping posts.",
     datePublished: "2026-10-07",
-    dateModified: "2026-10-08",
+    dateModified: "2026-12-26",
     relatedServices: ["junk-removal"],
     relatedLocations: ["mid-city", "venice"],
     imageAlt: "Dump Happy crew loading household junk into a truck in Los Angeles",
     quickAnswer:
-      "Professional junk pick-up in Los Angeles isn't free, but Dump Happy's quote is. Send photos or call (424) 356-4141 for a free, no-obligation price. A pickup starts at $454 for a quarter load and includes the crew, truck, carrying items from any room, hauling, and legal disposal. Be wary of free offers with no business name or receipt.",
+      "Professional junk pick-up in Los Angeles isn't free, but Dump Happy's quote is. Send photos or call (424) 356-4141 for a free, no-obligation price. The price depends on weight, crew size, accessibility, and time, and includes the crew, truck, carrying items from any room, hauling, and legal disposal. Be wary of free offers with no business name or receipt.",
     faqs: [
       {
         question: "Is there free junk pick-up in Los Angeles?",
         answer:
-          "Professional junk pick-up isn't free, because a legal hauler pays for a crew, a truck, fuel, and disposal fees. What is free with Dump Happy is the quote: call (424) 356-4141 or send photos online and get a firm price with no obligation.",
+          "Professional junk pick-up isn't free, because a legal hauler pays for a crew, a truck, fuel, and disposal fees. What is free with Dump Happy is the quote: call (424) 356-4141 or send photos online and get a price with no obligation.",
       },
       {
         question: "Are junk removal services free?",
         answer:
-          "No. Junk removal services charge for the crew, truck, labor, and disposal fees. Dump Happy's pickups start at $454 for a quarter load, with all of that included in the price.",
+          "No. Junk removal services charge for the crew, truck, labor, and disposal fees. Dump Happy quotes each job on weight, crew size, accessibility, and time, with all of that included.",
       },
       {
         question: "Is a free junk removal offer a scam?",
@@ -1346,7 +1340,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       {
         question: "How much does junk removal cost in Los Angeles?",
         answer:
-          "Dump Happy uses load-based pricing. A quarter load starts at $454, a half load at $624, a 3/4 load at $794, and a full 16ft trailer load is $964.",
+          "Dump Happy quotes every job on four things: weight, crew size, accessibility, and time. Light items by the door cost less than heavy ones up a flight of stairs. You get the price before loading starts.",
       },
     ],
   },
@@ -1355,18 +1349,18 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     title: "Bulky Item Pickup in Los Angeles: How to Book It, What We Take, and What It Costs",
     metaTitle: "Bulky Item Pickup Los Angeles | Dump Happy",
     metaDescription:
-      "Book bulky item pickup in Los Angeles with Dump Happy. We carry couches, mattresses, and appliances from any room, from $454. Free quotes, 7 days a week.",
+      "Book bulky item pickup in Los Angeles with Dump Happy. We carry couches, mattresses, and appliances from any room. Free quotes, 7 days a week.",
     targetKeyword: "bulky item pickup los angeles",
     category: "Guides",
     summary:
-      "How to book a bulky item pickup with Dump Happy: scheduling steps, what we pick up, in-home and stair carries, load-tier pricing, and what happens to items; links Junk Removal, Furniture Removal, Pricing.",
+      "How to book a bulky item pickup with Dump Happy: scheduling steps, what we pick up, in-home and stair carries, how pricing works, and what happens to items; links Junk Removal, Furniture Removal, Pricing.",
     datePublished: "2026-10-07",
-    dateModified: "2026-10-19",
+    dateModified: "2026-12-26",
     relatedServices: ["junk-removal", "furniture-removal"],
     relatedLocations: ["koreatown", "sawtelle"],
     imageAlt: "Dump Happy crew carrying a couch out of a Los Angeles home for bulky item pickup",
     quickAnswer:
-      "To schedule a bulky item pickup in Los Angeles, call Dump Happy at (424) 356-4141 or request a free quote online with photos. Our crew carries couches, mattresses, appliances, and other large items out of any room, including upstairs, and hauls them away. Pricing starts at $454 for a quarter load, with same-day or next-day pickup when the schedule allows.",
+      "To schedule a bulky item pickup in Los Angeles, call or text Dump Happy at (424) 356-4141 or request a free quote online with photos. Our crew carries couches, mattresses, appliances, and other large items out of any room, including upstairs. The price depends on weight, crew size, access, and time.",
     faqs: [
       {
         question: "Isn't the city's bulky item pickup free?",
@@ -1376,12 +1370,12 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       {
         question: "How to schedule bulky items pickup in Los Angeles?",
         answer:
-          "Call Dump Happy at (424) 356-4141 or request a free quote online. Send a list or a few photos of the items and mention any stairs. We give you a firm price before anything is lifted and pick a time that works, with same-day or next-day pickup when the schedule allows.",
+          "Call Dump Happy at (424) 356-4141 or request a free quote online. Send a list or a few photos of the items and mention any stairs. We give you a price before anything is lifted and pick a time that works, with same-day or next-day pickup when the schedule allows.",
       },
       {
         question: "How much does bulky item pickup cost in Los Angeles?",
         answer:
-          "Dump Happy prices by truck space, not by the hour. A quarter load starts at $454, a half load at $624, a 3/4 load at $794, and a full 16ft trailer at $964. Labor, hauling, and disposal are included.",
+          "Dump Happy quotes on weight, crew size, accessibility, and time. Heavy items, stairs, long carries, and tough parking add to it. Labor, hauling, and disposal are included.",
       },
       {
         question: "Do I have to bring bulky items to the curb?",
@@ -1405,29 +1399,29 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     title: "How to Get Rid of Large Furniture Boxes (and Moving Boxes) in LA",
     metaTitle: "How to Get Rid of Large Furniture Boxes | Dump Happy",
     metaDescription:
-      "How to get rid of large furniture boxes in LA: Dump Happy hauls the boxes, packing foam, and your old furniture in one trip, from $454. Free quotes.",
+      "How to get rid of large furniture boxes in LA: Dump Happy hauls the boxes, packing foam, and your old furniture in one trip. Free quotes.",
     targetKeyword: "how to get rid of large furniture boxes",
     category: "Guides",
     summary:
       "Dump Happy hauls furniture boxes, packing material, and the old furniture in one trip; booking steps, pricing, and recycling; links Furniture Removal, Junk Removal, Pricing.",
     datePublished: "2026-10-07",
-    dateModified: "2026-10-08",
+    dateModified: "2026-12-26",
     relatedServices: ["furniture-removal", "junk-removal"],
     relatedLocations: ["santa-monica", "west-hollywood"],
     imageAlt:
       "Large furniture boxes and an old sofa ready for Dump Happy pickup in a Los Angeles home",
     quickAnswer:
-      "The easiest way to get rid of large furniture boxes in Los Angeles is to book Dump Happy. We haul the boxes, foam, plastic, and packing material along with the old furniture they replaced in one trip, starting at $454 for a quarter load. Cardboard is recycled, and you don't have to cut, bundle, or sort anything.",
+      "The easiest way to get rid of large furniture boxes in Los Angeles is to book Dump Happy. We haul the boxes, foam, plastic, and packing material along with the old furniture they replaced in one trip. Cardboard is recycled, and you don't have to cut, bundle, or sort anything.",
     faqs: [
       {
         question: "How to get rid of large furniture boxes?",
         answer:
-          "Book a Dump Happy pickup. Gather the boxes and packing material in one spot, send a photo for a free quote, and our crew carries it all out and hauls it away in one visit. Pricing starts at $454 for a quarter load.",
+          "Book a Dump Happy pickup. Gather the boxes and packing material in one spot, send a photo for a free quote, and our crew carries it all out and hauls it away in one visit.",
       },
       {
         question: "Can a junk removal company take boxes along with old furniture?",
         answer:
-          "Yes. Dump Happy takes the old furniture, the new piece's boxes, and the packing material in one trip. Because pricing is based on truck space, the cardboard often rides along for little or nothing extra.",
+          "Yes. Dump Happy takes the old furniture, the new piece's boxes, and the packing material in one trip. Cardboard is light, so it adds little weight to the job.",
       },
       {
         question: "Will Dump Happy take Styrofoam and packing materials?",
@@ -1446,19 +1440,19 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     title: "What's the Cheapest Way to Get Rid of Junk in Los Angeles?",
     metaTitle: "Cheapest Way to Get Rid of Junk in LA | Dump Happy",
     metaDescription:
-      "The cheapest way to get rid of junk in LA: one Dump Happy visit at the right load tier, from $454. No truck rental, no repeat trips, no fines.",
+      "The cheapest way to get rid of junk in LA: one Dump Happy visit for everything. No truck rental, no repeat trips, no fines.",
     targetKeyword: "cheapest way to get rid of junk",
     category: "Guides",
     summary:
-      "Why one combined Dump Happy visit at the right load tier is the lowest real cost; tier prices, hidden costs avoided, and tips to land in the smallest tier; links Junk Removal, Pricing, cost post.",
+      "Why one combined Dump Happy visit is the lowest real cost; what drives a quote (weight, crew size, accessibility, time), hidden costs avoided, and tips to keep the quote down; links Junk Removal, Pricing, cost post.",
     datePublished: "2026-10-07",
-    dateModified: "2026-10-19",
+    dateModified: "2026-12-26",
     relatedServices: ["junk-removal", "furniture-removal"],
     relatedLocations: ["culver-city", "mid-city"],
     imageAlt:
       "Dump Happy crew loading a mixed pile of household junk into one truck in Los Angeles",
     quickAnswer:
-      "The cheapest way to get rid of junk in Los Angeles is to combine everything into one Dump Happy visit at the right load tier. You pay once for the truck space you use, starting at $454, with labor, hauling, and disposal included. There's no truck rental, no repeat trips, and no risk of an illegal dumping fine.",
+      "The cheapest way to get rid of junk in Los Angeles is to combine everything into one Dump Happy visit. Your quote is based on weight, crew size, accessibility, and time, with labor, hauling, and disposal included. There's no truck rental, no repeat trips, and no risk of an illegal dumping fine.",
     faqs: [
       {
         question: "Isn't city bulky item pickup cheaper?",
@@ -1468,22 +1462,22 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       {
         question: "What is the cheapest way to remove junk?",
         answer:
-          "Combine everything into a single Dump Happy pickup. Because pricing is based on truck space, one visit at the right tier costs less than several small pickups. A quarter load starts at $454 with labor, hauling, and disposal included.",
+          "Combine everything into a single Dump Happy pickup. One visit means one trip and one block of crew time, which costs less than several small pickups. Labor, hauling, and disposal are included.",
       },
       {
         question: "Is one big pickup cheaper than several small ones?",
         answer:
-          "Almost always. Each pickup has a starting price, so splitting a job means paying several minimums. Combining it into one Dump Happy visit means you pay for the space once, at the tier that fits.",
+          "Almost always. Each extra pickup means another trip and more crew time. Combining it into one Dump Happy visit means you pay for that once.",
       },
       {
         question: "How do I keep my junk removal cost down?",
         answer:
-          "Gather everything first, send clear photos for an accurate tier, mention stairs or long carries up front, and add the small stuff to the same load. Call Dump Happy at (424) 356-4141 for a free quote.",
+          "Gather everything first, send clear photos for an accurate quote, mention stairs or long carries up front, clear a path to the truck, and add the small stuff to the same visit. Call Dump Happy at (424) 356-4141 for a free quote.",
       },
       {
         question: "How much does Dump Happy charge for junk removal?",
         answer:
-          "Dump Happy prices by how much truck space your items fill. A quarter load starts at $454, a half load at $624, a 3/4 load at $794, and a full 16ft trailer load at $964.",
+          "Dump Happy quotes every job on weight, crew size, accessibility, and time. You get the price before anything is loaded.",
       },
     ],
   },
@@ -1492,23 +1486,23 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     title: "What Is the Best Junk Removal Service in Los Angeles?",
     metaTitle: "Best Junk Removal Service in Los Angeles | Dump Happy",
     metaDescription:
-      "What makes the best junk removal service in Los Angeles: posted prices, firm quotes, legal disposal, and full-service lifting. See how Dump Happy compares.",
+      "What makes the best junk removal service in Los Angeles: clear pricing, a quote before loading, legal disposal, and full-service lifting. See how Dump Happy compares.",
     targetKeyword: "best junk removal service los angeles",
     category: "Guides",
     summary:
       "Seven criteria for the best junk removal service in LA and how Dump Happy meets each; pricing, pickup-day standards, red flags; links Pricing, Reviews, Junk Removal.",
     datePublished: "2026-10-07",
-    dateModified: "2026-10-08",
+    dateModified: "2026-12-26",
     relatedServices: ["junk-removal"],
     relatedLocations: ["santa-monica", "west-hollywood"],
     imageAlt: "Uniformed junk removal crew carrying furniture out of a Los Angeles home",
     quickAnswer:
-      "The best junk removal service in Los Angeles posts its prices, gives a firm quote before loading, disposes of items legally, does all the lifting, and fits your schedule. Dump Happy meets each of those standards, with load-based pricing from $454, donation and recycling built in, and crews working 10am to 8pm, seven days a week.",
+      "The best junk removal service in Los Angeles explains how it prices, gives you the price before loading, disposes of items legally, does all the lifting, and fits your schedule. Dump Happy meets each of those, quoting on weight, crew size, access, and time, with donation and recycling built in and crews working 10am to 8pm, seven days a week.",
     faqs: [
       {
         question: "What is the best junk removal service in Los Angeles?",
         answer:
-          "Look for posted prices, a firm quote before loading, legal disposal, full-service lifting, and real availability. Dump Happy meets each of those, serving the Westside, South Bay, and Central LA from $454. Call (424) 356-4141 for a free quote.",
+          "Look for clear pricing, a quote before loading, legal disposal, full-service lifting, and real availability. Dump Happy meets each of those, serving the Westside, South Bay, and Central LA. Call or text (424) 356-4141 for a free quote.",
       },
       {
         question: "What red flags should I watch for in a junk hauler?",
@@ -1518,7 +1512,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       {
         question: "How much does Dump Happy charge?",
         answer:
-          "Dump Happy prices by truck space: a quarter load starts at $454, a half load at $624, a 3/4 load at $794, and a full 16ft trailer load at $964. Labor, hauling, and disposal are included.",
+          "Dump Happy quotes every job on weight, crew size, accessibility, and time. Labor, hauling, and disposal are included, and you get the price before loading starts.",
       },
       {
         question: "What areas does Dump Happy serve?",
@@ -1532,23 +1526,23 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     title: "How to Get Rid of a Couch in Los Angeles (Without Lifting It)",
     metaTitle: "How to Get Rid of a Couch in Los Angeles | Dump Happy",
     metaDescription:
-      "The easiest way to get rid of an old couch in LA: Dump Happy carries it out of any room and hauls it away from $454. No curb, no city wait, no dumping fines.",
+      "The easiest way to get rid of an old couch in LA: Dump Happy carries it out of any room and hauls it away. No curb, no city wait, no dumping fines.",
     targetKeyword: "how to get rid of a couch",
     category: "Guides",
     summary:
       "Getting rid of a couch with Dump Happy: how it works, why the city/donation/DIY routes are a hassle (wait, lifting, fines), sectionals, cost; links Furniture Removal + couch post.",
     datePublished: "2026-10-19",
-    dateModified: "2026-10-19",
+    dateModified: "2026-12-26",
     relatedServices: ["furniture-removal"],
     relatedLocations: [],
     imageAlt: "Old couch being carried out of a Los Angeles home for removal",
     quickAnswer:
-      "The easiest way to get rid of an old couch in Los Angeles is to book Dump Happy. Our crew carries it out of any room and hauls it away, starting at $454, so you never move it to the curb, wait on a city pickup, or risk an illegal dumping fine. Usable couches go to donation and the rest is disposed of legally.",
+      "The easiest way to get rid of an old couch in Los Angeles is to book Dump Happy. Our crew carries it out of any room and hauls it away, so you never move it to the curb, wait on a city pickup, or risk an illegal dumping fine. Usable couches go to donation and the rest is disposed of legally.",
     faqs: [
       {
         question: "How do I get rid of an old couch?",
         answer:
-          "Book Dump Happy. Our crew carries the couch out of any room, including upstairs, and hauls it away, starting at $454. Labor, hauling, and disposal are included. Call (424) 356-4141 for a free quote.",
+          "Book Dump Happy. Our crew carries the couch out of any room, including upstairs, and hauls it away. Labor, hauling, and disposal are included. Call (424) 356-4141 for a free quote.",
       },
       {
         question: "Can't I just have the city pick up my couch?",
@@ -1572,23 +1566,23 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     title: "How to Dispose of a TV in Los Angeles (the Easy, Legal Way)",
     metaTitle: "How to Dispose of a TV in Los Angeles | Dump Happy",
     metaDescription:
-      "TVs can't go in the trash in California. Dump Happy takes your TV off the wall, carries it out, and sends it to certified e-waste recycling from $454.",
+      "TVs can't go in the trash in California. Dump Happy takes your TV off the wall, carries it out, and sends it to certified e-waste recycling.",
     targetKeyword: "how to dispose of a tv",
     category: "Disposal Rules",
     summary:
       "Disposing of a TV with Dump Happy: why TVs are e-waste, how pickup works, why city pickup/drop-off/store take-back are a hassle, tube and broken TVs; links Junk Removal + TV post.",
     datePublished: "2026-10-19",
-    dateModified: "2026-10-19",
+    dateModified: "2026-12-26",
     relatedServices: ["junk-removal", "appliance-removal"],
     relatedLocations: [],
     imageAlt: "Old flat-screen TV set aside for e-waste recycling in Los Angeles",
     quickAnswer:
-      "The easiest way to dispose of a TV in Los Angeles is to book Dump Happy. We take it down, carry it out, and send it to a certified e-waste recycler, starting at $454. TVs are hazardous e-waste in California and can't go in the trash, and leaving one on the curb can bring an illegal dumping fine.",
+      "The easiest way to dispose of a TV in Los Angeles is to book Dump Happy. We take it down, carry it out, and send it to a certified e-waste recycler. TVs are hazardous e-waste in California and can't go in the trash, and leaving one on the curb can bring an illegal dumping fine.",
     faqs: [
       {
         question: "How do I dispose of a TV in Los Angeles?",
         answer:
-          "Book Dump Happy. We unmount it, carry it out, and send it to certified e-waste recycling, starting at $454. Flat-screens, tube TVs, and broken screens are all fine. Call (424) 356-4141 for a free quote.",
+          "Book Dump Happy. We unmount it, carry it out, and send it to certified e-waste recycling. Flat-screens, tube TVs, and broken screens are all fine. Call (424) 356-4141 for a free quote.",
       },
       {
         question: "Can I put a TV in the trash?",
@@ -1612,23 +1606,23 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     title: "Where to Get Rid of a Mattress in Los Angeles (and Where You Can't Dump One)",
     metaTitle: "Where to Get Rid of a Mattress in Los Angeles | Dump Happy",
     metaDescription:
-      `Where can I get rid of a mattress in LA? Right from your bedroom. Dump Happy carries it out and recycles it from ${fp(MATTRESS_PICKUP_PRICE)}. No truck, no city wait, no dumping fines.`,
+      "Where can I get rid of a mattress in LA? Right from your bedroom. Dump Happy carries it out and recycles it. No truck, no city wait, no dumping fines.",
     targetKeyword: "where to get rid of mattress",
     category: "Guides",
     summary:
       "Where to get rid of a mattress in LA: Dump Happy pickup, why dumping/drop-off/city/store routes are a hassle (truck, wait, fines), same-day, bed bugs, recycling; links Mattress Removal + mattress posts.",
     datePublished: "2026-10-19",
-    dateModified: "2026-10-19",
+    dateModified: "2026-12-26",
     relatedServices: ["mattress-removal"],
     relatedLocations: [],
     imageAlt: "Used mattress being carried out of a Los Angeles apartment for recycling",
     quickAnswer:
-      `The easiest place to get rid of a mattress in Los Angeles is right where it is. Book Dump Happy and our crew carries it out of any room and routes it to a California mattress recycler, starting at ${fp(MATTRESS_PICKUP_PRICE)}. You don't need a truck, a drop-off site, or a city appointment, and you avoid illegal dumping fines of up to $10,000.`,
+      "The easiest place to get rid of a mattress in Los Angeles is right where it is. Book Dump Happy and our crew carries it out of any room and routes it to a California mattress recycler. You don't need a truck, a drop-off site, or a city appointment, and you avoid illegal dumping fines of up to $10,000.",
     faqs: [
       {
         question: "Where can I get rid of a mattress in Los Angeles?",
         answer:
-          `From your bedroom. Book Dump Happy and our crew carries the mattress out, hauls it away, and routes it to a California mattress recycler, starting at ${fp(MATTRESS_PICKUP_PRICE)}. Call (424) 356-4141 for a free quote.`,
+          "From your bedroom. Book Dump Happy and our crew carries the mattress out, hauls it away, and routes it to a California mattress recycler. Call (424) 356-4141 for a free quote.",
       },
       {
         question: "Where can I dump a mattress?",
@@ -1652,23 +1646,23 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     title: "Who Hauls Away Old Refrigerators in Los Angeles?",
     metaTitle: "Who Hauls Away Old Refrigerators in LA? | Dump Happy",
     metaDescription:
-      "Dump Happy hauls away old refrigerators in Los Angeles, working or dead, from any room, with legal refrigerant recovery and recycling. From $454. Free quote.",
+      "Dump Happy hauls away old refrigerators in Los Angeles, working or dead, from any room, with legal refrigerant recovery and recycling. Free quote.",
     targetKeyword: "who hauls away old refrigerators",
     category: "Guides",
     summary:
       "Dump Happy hauls old fridges: how it works, refrigerant law, why city pickup/store haul-away/utility programs/scrap yards fall short, prep checklist; links Appliance Removal + fridge rules post.",
     datePublished: "2026-10-19",
-    dateModified: "2026-10-19",
+    dateModified: "2026-12-26",
     relatedServices: ["appliance-removal"],
     relatedLocations: [],
     imageAlt: "Crew hauling an old refrigerator out of a Los Angeles garage",
     quickAnswer:
-      "Dump Happy hauls away old refrigerators across Los Angeles, working or dead, from the kitchen, garage, or upstairs, starting at $454. We carry it out and make sure the refrigerant is recovered by certified handlers and the metal is recycled, as federal and California law require. No curbside wait and no dumping fine risk.",
+      "Dump Happy hauls away old refrigerators across Los Angeles, working or dead, from the kitchen, garage, or upstairs. We carry it out and make sure the refrigerant is recovered by certified handlers and the metal is recycled, as federal and California law require. No curbside wait and no dumping fine risk.",
     faqs: [
       {
         question: "Who will haul away an old refrigerator?",
         answer:
-          "Dump Happy. We pick up fridges from any room, working or not, and route them to certified refrigerant recovery and metal recycling, starting at $454. Call (424) 356-4141 for a free quote.",
+          "Dump Happy. We pick up fridges from any room, working or not, and route them to certified refrigerant recovery and metal recycling. Call (424) 356-4141 for a free quote.",
       },
       {
         question: "Can't the city pick up my old fridge?",
@@ -1691,48 +1685,48 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     slug: "moving-into-storage-unit-los-angeles",
     title: "How to Move Into a Storage Unit in Los Angeles",
     metaTitle: "Movers to a Storage Unit in Los Angeles | Dump Happy",
-    metaDescription: `Dump Happy moves you into your storage unit in LA for one flat moving fee from ${fp(DUMP_STORE_TIERS[0].priceFrom)}, admin fee and lock included, and hauls away the junk.`,
+    metaDescription: "Dump Happy moves you into your storage unit in LA and hauls away the junk in the same job. How it works and how the move is quoted.",
     targetKeyword: "movers to storage unit los angeles",
     category: "Guides",
     summary:
-      "Dump + Store explainer: how it works, flat moving fees, storage rates, DIY comparison, use cases; links Dump + Store, Junk Removal, Estate, Garage, storage-size + dump-or-store posts.",
+      "Dump + Store explainer: how it works, how the move is quoted, storage units, DIY comparison, use cases; links Dump + Store, Junk Removal, Estate, Garage, storage-size + dump-or-store posts.",
     datePublished: "2026-11-25",
-    dateModified: "2026-11-25",
+    dateModified: "2026-12-26",
     relatedServices: ["dump-and-store", "junk-removal"],
     relatedLocations: [],
     imageAlt: "Dump Happy crew moving furniture into a storage unit in Los Angeles",
-    quickAnswer: `The easiest way to move into a storage unit in Los Angeles is Dump Happy's Dump + Store service. Our crew loads what you're keeping and moves it into your unit for one flat moving fee from ${fp(DUMP_STORE_TIERS[0].priceFrom)}, admin fee and lock included, and hauls away anything you're not keeping in the same job.`,
+    quickAnswer: "The easiest way to move into a storage unit in Los Angeles is Dump Happy's Dump + Store service. Our crew loads what you're keeping, moves it into your unit, and hauls away anything you're not keeping in the same job. The move is quoted on weight, crew size, accessibility, and time.",
     faqs: [
       {
         question: "How much do movers charge to move into a storage unit?",
-        answer: `With Dump Happy it's one flat moving fee by load: ${DUMP_STORE_TIERS.map((t) => `${t.name.toLowerCase()} from ${fp(t.priceFrom)}`).join(", ")}. The admin fee and lock are included. Storage rent is billed monthly on top.`,
+        answer: "Dump Happy quotes the move on weight, crew size, accessibility, and time, like any other job. Storage rent is billed monthly on top. Call or text (424) 356-4141 for a free quote.",
       },
       {
         question: "Can you haul away junk at the same time?",
-        answer: `Yes. Anything you're not storing is hauled as junk removal, priced by load from ${fp(PRICING_TIERS[0].priceFrom)}, with loading, haul-away, disposal, and cleanup included.`,
+        answer: "Yes. Anything you're not storing is hauled as junk removal in the same visit, with loading, haul-away, disposal, and cleanup included.",
       },
       {
         question: "How much is a storage unit?",
-        answer: `Units start at ${fp(STORAGE_UNITS[0].pricePerMonth)}/mo for a ${STORAGE_UNITS[0].size} and go up to ${fp(STORAGE_UNITS[STORAGE_UNITS.length - 1].pricePerMonth)}/mo for a ${STORAGE_UNITS[STORAGE_UNITS.length - 1].size}. Rates are subject to change.`,
+        answer: "It depends on the size you need. Units run from 10×10 up to 10×29, and rates change, so ask for current pricing when you get your quote.",
       },
     ],
   },
   {
     slug: "what-size-storage-unit-do-i-need",
     title: "What Size Storage Unit Do I Need?",
-    metaTitle: "What Size Storage Unit Do I Need? (Sizes + Prices) | Dump Happy",
-    metaDescription: `Storage unit sizes from 10×10 to 10×29, what typically fits in each, and current LA rates from ${fp(STORAGE_UNITS[0].pricePerMonth)}/mo. Dump Happy moves you in for one flat fee.`,
+    metaTitle: "What Size Storage Unit Do I Need? | Dump Happy",
+    metaDescription: "Storage unit sizes from 10×10 to 10×29 and what typically fits in each. Dump Happy recommends a size and moves you in with Dump + Store.",
     targetKeyword: "what size storage unit do i need",
     category: "Guides",
     summary:
-      "Unit-size guide 10×10–10×29 with monthly rates and rule-of-thumb fits; how to choose; moving fee relation; links Dump + Store, Mattress Removal, TV post, dump-or-store + moving posts.",
+      "Unit-size guide 10×10–10×29 with rule-of-thumb fits; how to choose; how the move is quoted; links Dump + Store, Mattress Removal, TV post, dump-or-store + moving posts.",
     datePublished: "2026-11-25",
-    dateModified: "2026-11-25",
+    dateModified: "2026-12-26",
     relatedServices: ["dump-and-store"],
     relatedLocations: [],
     imageAlt: "Row of storage units in different sizes",
     quickAnswer:
-      "Most people need a 10×10 storage unit for a one-bedroom apartment, a 10×15 for one to two bedrooms, and a 10×20 or larger for a house. Send Dump Happy a few photos and we'll recommend a unit size and moving load before you book, then move you in with Dump + Store.",
+      "Most people need a 10×10 storage unit for a one-bedroom apartment, a 10×15 for one to two bedrooms, and a 10×20 or larger for a house. Send Dump Happy a few photos and we'll recommend a unit size and quote the move before you book, then move you in with Dump + Store.",
     faqs: [
       {
         question: "What fits in a 10×10 storage unit?",
@@ -1741,12 +1735,12 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       },
       {
         question: "How much is a 10×10 storage unit?",
-        answer: `${fp(STORAGE_UNITS[0].pricePerMonth)} a month at current rates, which are subject to change.`,
+        answer: "Rates change, so ask for the current monthly rate when you call or text (424) 356-4141. Rent is billed monthly, separate from the move.",
       },
       {
         question: "Is the storage unit included in the moving fee?",
         answer:
-          "No. The flat moving fee covers loading, moving you in, the admin fee, and a lock. Storage rent is billed monthly.",
+          "No. The move is quoted separately, based on weight, crew size, accessibility, and time. Storage rent is billed monthly.",
       },
     ],
   },
@@ -1754,17 +1748,17 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     slug: "dump-it-or-store-it",
     title: "Dump It or Store It? How to Decide Before Moving Into Storage",
     metaTitle: "Dump It or Store It? Storage vs. Junk Removal | Dump Happy",
-    metaDescription: `A year of a ${STORAGE_UNITS[0].size} storage unit costs ${fp(STORAGE_UNITS[0].pricePerMonth * 12)}. A junk pickup starts at ${fp(PRICING_TIERS[0].priceFrom)}. How to decide what's worth storing, and how Dump + Store does both.`,
+    metaDescription: "Storage rent adds up every month. How to decide what's worth storing and what to haul away, and how Dump Happy's Dump + Store does both in one job.",
     targetKeyword: "is it worth paying for storage",
     category: "Guides",
     summary:
-      "Storage-vs-dump math using real rates, keep/store/dump test, where dumped items go; links Dump + Store, Junk Removal, donation + after-pickup + storage-size posts.",
+      "Storage-vs-dump math, keep/store/dump test, where dumped items go; links Dump + Store, Junk Removal, donation + after-pickup + storage-size posts.",
     datePublished: "2026-11-25",
-    dateModified: "2026-11-25",
+    dateModified: "2026-12-26",
     relatedServices: ["dump-and-store", "junk-removal"],
     relatedLocations: [],
     imageAlt: "Boxes sorted into keep and discard piles before a move into storage",
-    quickAnswer: `Store it only if you'll use it again and it would cost more to replace than to keep. Dump everything else first. A year of a ${STORAGE_UNITS[0].size} unit at ${fp(STORAGE_UNITS[0].pricePerMonth)}/mo is ${fp(STORAGE_UNITS[0].pricePerMonth * 12)}, while a quarter-load junk pickup starts at ${fp(PRICING_TIERS[0].priceFrom)}. Dump Happy's Dump + Store does both in one job.`,
+    quickAnswer: "Store it only if you'll use it again and it would cost more to replace than to keep. Dump everything else first. Storage rent is paid every month, while a haul-away is paid once, so add up a year of rent before storing anything cheap to replace. Dump Happy's Dump + Store does both in one job.",
     faqs: [
       {
         question: "Is it worth paying for a storage unit?",
@@ -1774,29 +1768,29 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       {
         question: "Can you haul junk and move me into storage the same day?",
         answer:
-          "Yes. That's Dump + Store: we haul the junk and move the keepers into your unit for one flat moving fee, admin fee and lock included.",
+          "Yes. That's Dump + Store: we haul the junk and move the keepers into your unit in one job, quoted on weight, crew size, accessibility, and time.",
       },
     ],
   },
   {
     slug: "dump-fees-los-angeles",
     title: "Dump Fees in Los Angeles: What You Actually Pay",
-    metaTitle: "Dump Fees in Los Angeles (2026) | Dump Happy",
-    metaDescription: `Dump Happy's dump fees run ${fp(PRICING_TIERS[0].priceFrom)} to ${fp(PRICING_TIERS[PRICING_TIERS.length - 1].priceFrom)} per load in LA, with loading, haul-away, disposal, and cleanup included. Compare to hauling it to the dump yourself.`,
+    metaTitle: "Dump Fees in Los Angeles: What You Actually Pay | Dump Happy",
+    metaDescription: "What dump fees look like in LA when you haul it yourself, and how Dump Happy's quote covers loading, haul-away, disposal, and cleanup in one price.",
     targetKeyword: "dump fees los angeles",
     category: "Pricing",
     summary:
-      "Dump fee tiers by load, what they cover, DIY dump costs, special-handling items, ways to save; links Pricing, Junk Removal, Dump + Store, cost + cheapest + can't-take posts.",
+      "How Dump Happy quotes a haul (weight, crew size, accessibility, time) with disposal included, DIY dump costs, special-handling items, ways to save; links Pricing, Junk Removal, Dump + Store, cost + cheapest + can't-take posts.",
     datePublished: "2026-11-25",
-    dateModified: "2026-11-25",
+    dateModified: "2026-12-26",
     relatedServices: ["junk-removal"],
     relatedLocations: [],
     imageAlt: "Junk removal truck unloading at a Los Angeles transfer station",
-    quickAnswer: `Dump Happy's dump fees in Los Angeles run from ${fp(PRICING_TIERS[0].priceFrom)} for a quarter load to ${fp(PRICING_TIERS[PRICING_TIERS.length - 1].priceFrom)} for a full load. The fee covers the crew, loading, hauling, disposal, and cleanup, so you don't pay a landfill separately. Prices begin to drop after your first load.`,
+    quickAnswer: "With Dump Happy, you don't pay dump fees separately. Disposal is part of one quote that covers the crew, loading, hauling, and cleanup. The price depends on weight, crew size, accessibility, and time, and heavy loads like dirt or drywall cost more to dump. Call or text (424) 356-4141 for a free quote.",
     faqs: [
       {
         question: "How much are dump fees in Los Angeles?",
-        answer: `With Dump Happy: ${PRICING_TIERS.map((t) => `${t.name.toLowerCase()} (${t.subtitle}) from ${fp(t.priceFrom)}`).join(", ")}. Every load includes loading, haul-away, disposal, and cleanup.`,
+        answer: "If you haul it yourself, landfills and transfer stations charge their own gate fees, often by weight. With Dump Happy, disposal is built into the quote, which is based on weight, crew size, accessibility, and time. Every job includes loading, haul-away, disposal, and cleanup.",
       },
       {
         question: "Is it cheaper to take junk to the dump myself?",
@@ -1804,8 +1798,9 @@ export const BLOG_POSTS: BlogPostMeta[] = [
           "Sometimes, for a small load you can lift alone. Once you add gate fees, truck rental, gas, your time, and second trips for items the dump won't take, a hauler is often close to the same cost or cheaper.",
       },
       {
-        question: "Do prices go down for multiple loads?",
-        answer: "Yes. Prices begin to drop after your first load.",
+        question: "Does a bigger job cost more?",
+        answer:
+          "Usually, since it means more weight and more time. Doing it all in one visit still beats several small pickups, because the crew only makes one trip.",
       },
     ],
   },
@@ -1813,17 +1808,17 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     slug: "move-out-junk-removal-los-angeles",
     title: "Move-Out Junk Removal in Los Angeles: Checklist and Costs",
     metaTitle: "Move-Out Junk Removal in Los Angeles | Dump Happy",
-    metaDescription: `Move-out junk removal in LA from ${fp(PRICING_TIERS[0].priceFrom)}. When to book, a room-by-room checklist, building rules, and how to send keepers to storage instead.`,
+    metaDescription: "Move-out junk removal in LA: when to book, a room-by-room checklist, building rules, and how to send keepers to storage instead.",
     targetKeyword: "move out junk removal los angeles",
     category: "Guides",
     summary:
-      "When to book, move-out checklist, load pricing + mattress pickup, building rules, donation; links Junk Removal, Furniture, Dump + Store, Koreatown/WeHo/Santa Monica + related posts.",
+      "When to book, move-out checklist, how jobs are quoted, building rules, donation; links Junk Removal, Furniture, Dump + Store, Koreatown/WeHo/Santa Monica + related posts.",
     datePublished: "2026-11-25",
-    dateModified: "2026-11-25",
+    dateModified: "2026-12-26",
     relatedServices: ["junk-removal", "furniture-removal", "dump-and-store"],
     relatedLocations: ["santa-monica", "koreatown", "west-hollywood"],
     imageAlt: "Crew carrying furniture out of a Los Angeles apartment on move-out day",
-    quickAnswer: `For move-out junk removal in Los Angeles, book Dump Happy two to five days before you hand back the keys. Our crew carries out everything you're leaving behind and hauls it away in one visit, from ${fp(PRICING_TIERS[0].priceFrom)}. Keeping some of it? Dump + Store moves it into a storage unit in the same job.`,
+    quickAnswer: "For move-out junk removal in Los Angeles, book Dump Happy two to five days before you hand back the keys. Our crew carries out everything you're leaving behind and hauls it away in one visit. Keeping some of it? Dump + Store moves it into a storage unit in the same job.",
     faqs: [
       {
         question: "How far ahead should I book move-out junk removal?",
@@ -1832,7 +1827,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       },
       {
         question: "How much does move-out junk removal cost?",
-        answer: `It's priced by load: from ${fp(PRICING_TIERS[0].priceFrom)} for a quarter load to ${fp(PRICING_TIERS[PRICING_TIERS.length - 1].priceFrom)} for a full load. Mattress pickup starts at ${fp(MATTRESS_PICKUP_PRICE)}.`,
+        answer: "It's quoted on weight, crew size, accessibility, and time. A studio with an elevator is a smaller job than a house with stairs and a long walk to the truck. Mention your floor and parking when you ask for a quote.",
       },
       {
         question: "Can I leave furniture on the curb when I move out?",
@@ -1845,17 +1840,17 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     slug: "washer-dryer-disposal-los-angeles",
     title: "How to Get Rid of an Old Washer and Dryer in Los Angeles",
     metaTitle: "Washer and Dryer Disposal in Los Angeles | Dump Happy",
-    metaDescription: `Get rid of an old washer and dryer in LA. Dump Happy carries them out and sends them to appliance recyclers, from ${fp(PRICING_TIERS[0].priceFrom)}. Prep steps and curbside rules.`,
+    metaDescription: "Get rid of an old washer and dryer in LA. Dump Happy carries them out and sends them to appliance recyclers. Prep steps and curbside rules.",
     targetKeyword: "washer and dryer disposal los angeles",
     category: "Disposal Rules",
     summary:
       "Washer/dryer removal: curbside rules, why special handling, prep (gas dryers), cost; links Appliance Removal, Garage Clean-Out, fridge + bulky-item posts.",
     datePublished: "2026-11-25",
-    dateModified: "2026-11-25",
+    dateModified: "2026-12-26",
     relatedServices: ["appliance-removal"],
     relatedLocations: [],
     imageAlt: "Old washer and dryer being carried out of a laundry room",
-    quickAnswer: `The easiest way to get rid of an old washer and dryer in Los Angeles is to book Dump Happy. We carry both machines out of the laundry room, garage, or upstairs closet and send them to appliance and metal recyclers, from ${fp(PRICING_TIERS[0].priceFrom)}. Working or dead doesn't matter.`,
+    quickAnswer: "The easiest way to get rid of an old washer and dryer in Los Angeles is to book Dump Happy. We carry both machines out of the laundry room, garage, or upstairs closet and send them to appliance and metal recyclers. Working or dead doesn't matter, and the quote is free.",
     faqs: [
       {
         question: "Will you take a washer and dryer that don't work?",
@@ -1876,22 +1871,22 @@ export const BLOG_POSTS: BlogPostMeta[] = [
   {
     slug: "garage-cleanout-cost-los-angeles",
     title: "How Much Does a Garage Clean-Out Cost in Los Angeles?",
-    metaTitle: "Garage Clean-Out Cost in Los Angeles (2026) | Dump Happy",
-    metaDescription: `A garage clean-out in LA costs ${fp(PRICING_TIERS[0].priceFrom)} to ${fp(PRICING_TIERS[PRICING_TIERS.length - 1].priceFrom)} per load with Dump Happy. What fits in each tier, what changes the price, and how to save.`,
+    metaTitle: "Garage Clean-Out Cost in Los Angeles | Dump Happy",
+    metaDescription: "What a garage clean-out costs in LA depends on weight, crew size, access, and time. What changes the price with Dump Happy, and how to keep it down.",
     targetKeyword: "garage cleanout cost los angeles",
     category: "Pricing",
     summary:
-      "Garage clean-out prices by load with typical garage jobs, cost factors, savings tips; links Garage Clean-Out, Construction Debris, Appliance, Dump + Store, Westchester + prep + washer posts.",
+      "How garage clean-outs are quoted, with typical garage jobs, cost factors, savings tips; links Garage Clean-Out, Construction Debris, Appliance, Dump + Store, Westchester + prep + washer posts.",
     datePublished: "2026-11-25",
-    dateModified: "2026-11-25",
+    dateModified: "2026-12-26",
     relatedServices: ["garage-cleanout", "junk-removal"],
     relatedLocations: ["westchester"],
     imageAlt: "Cluttered two-car garage before a clean-out in Los Angeles",
-    quickAnswer: `A garage clean-out in Los Angeles costs ${fp(PRICING_TIERS[0].priceFrom)} to ${fp(PRICING_TIERS[PRICING_TIERS.length - 1].priceFrom)} per load with Dump Happy, depending on how much of the truck it fills. A one-corner clear-out is usually a quarter load, and a packed two-car garage often runs a full load or more. Sorting, loading, hauling, and sweep-up are included.`,
+    quickAnswer: "A garage clean-out in Los Angeles is quoted per job. Dump Happy looks at weight, crew size, accessibility, and time. A one-corner clear-out by the driveway is a small job. A packed two-car garage full of tools, old appliances, and boxes takes more people and more hours. Sorting, loading, hauling, and sweep-up are included.",
     faqs: [
       {
         question: "How much does it cost to clean out a two-car garage?",
-        answer: `A packed two-car garage often fills a full load, from ${fp(PRICING_TIERS[PRICING_TIERS.length - 1].priceFrom)}, and very full garages can take more than one load. Prices begin to drop after your first load.`,
+        answer: "It depends on what's in it. Heavy items like old appliances, exercise equipment, and tools add weight, and a packed garage takes more crew and more time. Send photos or call or text (424) 356-4141 for a free quote.",
       },
       {
         question: "Do you take paint and chemicals from the garage?",
@@ -1901,7 +1896,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       {
         question: "Can some of it go to a storage unit instead?",
         answer:
-          "Yes. With Dump + Store we haul the junk and move the keepers into a storage unit for one flat moving fee.",
+          "Yes. With Dump + Store we haul the junk and move the keepers into a storage unit in the same job.",
       },
     ],
   },
@@ -1909,17 +1904,17 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     slug: "drywall-disposal-los-angeles",
     title: "How to Dispose of Drywall in Los Angeles",
     metaTitle: "Drywall Disposal in Los Angeles | Dump Happy",
-    metaDescription: `Drywall can't go in your trash cart. Dump Happy hauls drywall and remodel debris across LA to C&D recyclers, from ${fp(PRICING_TIERS[0].priceFrom)} a load. Prep tips and pricing.`,
+    metaDescription: "Drywall can't go in your trash cart. Dump Happy hauls drywall and remodel debris across LA to C&D recyclers. Prep tips and how pricing works.",
     targetKeyword: "drywall disposal los angeles",
     category: "Disposal Rules",
     summary:
-      "Drywall disposal: trash rules, recycling, prep, pricing by volume, mixed remodel loads; links Construction Debris, Garage, Dump + Store, C&D recycling + dumpster posts.",
+      "Drywall disposal: trash rules, recycling, prep, pricing by weight and access, mixed remodel loads; links Construction Debris, Garage, Dump + Store, C&D recycling + dumpster posts.",
     datePublished: "2026-11-25",
-    dateModified: "2026-11-25",
+    dateModified: "2026-12-26",
     relatedServices: ["construction-debris-removal", "junk-removal"],
     relatedLocations: [],
     imageAlt: "Pile of broken drywall from a home remodel ready for pickup",
-    quickAnswer: `The easiest way to dispose of drywall in Los Angeles is to book Dump Happy. We load the broken sheets, scraps, and other remodel debris and route it to construction and demolition recycling facilities, from ${fp(PRICING_TIERS[0].priceFrom)} a load. Drywall doesn't belong in a trash cart, and bags left at the curb count as illegal dumping.`,
+    quickAnswer: "The easiest way to dispose of drywall in Los Angeles is to book Dump Happy. We load the broken sheets, scraps, and other remodel debris and route it to construction and demolition recycling facilities. Drywall doesn't belong in a trash cart, and bags left at the curb count as illegal dumping.",
     faqs: [
       {
         question: "Can I put drywall in my trash bin in LA?",
@@ -1933,7 +1928,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       },
       {
         question: "How much does drywall removal cost?",
-        answer: `We price by truck space, from ${fp(PRICING_TIERS[0].priceFrom)} for a quarter load. Because drywall is heavy, very large loads are quoted on volume and weight.`,
+        answer: "Drywall is heavy, so weight is a big part of the quote, along with crew size, accessibility, and time. Scraps piled by the driveway take less effort to haul than full sheets from an upstairs room.",
       },
     ],
   },
@@ -1941,17 +1936,17 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     slug: "office-furniture-removal-los-angeles",
     title: "Office Furniture Removal in Los Angeles",
     metaTitle: "Office Furniture Removal in Los Angeles | Dump Happy",
-    metaDescription: `Desks, cubicles, chairs, and e-waste cleared from LA offices. Donation and recycling first, from ${fp(PRICING_TIERS[0].priceFrom)} a load, scheduled around your building.`,
+    metaDescription: "Desks, cubicles, chairs, and e-waste cleared from LA offices. Donation and recycling first, scheduled around your building.",
     targetKeyword: "office furniture removal los angeles",
     category: "Guides",
     summary:
-      "Office furniture removal: what we take, process, e-waste, pricing by load, storage option; links Commercial, Furniture, Dump + Store, Culver City/Santa Monica, office e-waste post.",
+      "Office furniture removal: what we take, process, e-waste, how pricing works, storage option; links Commercial, Furniture, Dump + Store, Culver City/Santa Monica, office e-waste post.",
     datePublished: "2026-11-25",
-    dateModified: "2026-11-25",
+    dateModified: "2026-12-26",
     relatedServices: ["commercial-junk-removal", "furniture-removal"],
     relatedLocations: ["culver-city", "santa-monica"],
     imageAlt: "Crew removing desks and office chairs from a Los Angeles office",
-    quickAnswer: `For office furniture removal in Los Angeles, book Dump Happy. We clear desks, chairs, cubicles, filing cabinets, and old electronics, donate usable pieces, recycle metal, and send computers to certified e-waste recyclers, from ${fp(PRICING_TIERS[0].priceFrom)} a load. We schedule around building hours and loading docks.`,
+    quickAnswer: "For office furniture removal in Los Angeles, book Dump Happy. We clear desks, chairs, cubicles, filing cabinets, and old electronics, donate usable pieces, recycle metal, and send computers to certified e-waste recyclers. We schedule around building hours and loading docks.",
     faqs: [
       {
         question: "Do you break down cubicles?",
@@ -1966,6 +1961,48 @@ export const BLOG_POSTS: BlogPostMeta[] = [
         question: "Can you work after hours?",
         answer:
           "Tell us your building's rules when you book. We open 10am to 8pm, seven days a week, and plan around freight elevators and loading docks.",
+      },
+    ],
+  },
+  {
+    slug: "christmas-tree-removal-los-angeles",
+    title: "Still Have a Christmas Tree in the House? Why It Needs to Go Now",
+    metaTitle: "Christmas Tree Removal in Los Angeles | Dump Happy",
+    metaDescription: `A dry Christmas tree is a fire hazard and a mess. Why it shouldn't wait, what LA's city pickup requires, and how Dump Happy hauls it away for ${PROMO.price}.`,
+    targetKeyword: "christmas tree removal los angeles",
+    category: "Seasonal",
+    summary:
+      "Christmas tree removal: needles and mess, NFPA/NIST fire risk of dry trees, LA Sanitation pickup rules and drop-off hassle, $65 holiday special; links Specials, Yard Waste, Junk Removal, illegal dumping + boxes posts.",
+    datePublished: "2026-12-26",
+    dateModified: "2026-12-26",
+    relatedServices: ["yard-waste-removal", "junk-removal"],
+    relatedLocations: [],
+    imageAlt: "Dried-out Christmas tree dropping needles in a Los Angeles living room after the holidays",
+    quickAnswer: `Get your Christmas tree out of the house once it starts drying out. A dry tree can be fully in flames within seconds in fire tests, and U.S. fire departments respond to about 143 home Christmas tree fires a year. In Los Angeles, Dump Happy carries the tree out and hauls it to green waste recycling for a flat ${PROMO.price}.`,
+    faqs: [
+      {
+        question: "How much does Christmas tree removal cost in Los Angeles?",
+        answer: `Dump Happy's holiday special is a flat ${PROMO.price} per tree. We carry it out of the house, clean up the needles we drop, and haul it to green waste recycling. Call or text (424) 356-4141 to book.`,
+      },
+      {
+        question: "How long can I keep a real Christmas tree inside?",
+        answer:
+          "Only as long as it stays fresh and watered. Once the stand runs dry, needles drop easily, or branches snap instead of bend, the tree is dry and should come down. Unplug the lights and get it out of the house.",
+      },
+      {
+        question: "Why is a dry Christmas tree a fire hazard?",
+        answer:
+          "Dry needles and branches ignite easily and burn very fast. In NIST burn tests, a dry tree caught on the first try and reached its peak fire size about 31 seconds after ignition, while a watered tree would not stay lit. A fire that size can cause flashover in a normal room.",
+      },
+      {
+        question: "Does the City of LA pick up Christmas trees?",
+        answer:
+          "Yes. For the 2026–27 season, LA Sanitation collects trees on your regular collection day through January 31, 2027. Lights, ornaments, tinsel, and the stand must come off, and larger trees usually need to be cut down to size. Check LA Sanitation's Christmas tree page for current rules and drop-off sites.",
+      },
+      {
+        question: "Can I leave my Christmas tree in the alley?",
+        answer:
+          "No. Leaving a tree in an alley, on a sidewalk, or next to a dumpster outside the city's program counts as illegal dumping. Use the city's pickup or book a removal.",
       },
     ],
   },

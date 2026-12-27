@@ -1,14 +1,11 @@
 import Link from "next/link";
-import { PRICING_TIERS } from "@/lib/data/pricing";
-
-const entryLoad = PRICING_TIERS[0];
 
 export default function CouchRemovalLosAngelesBody() {
   return (
     <>
       <p>
         The easiest way to get rid of a couch in Los Angeles is to book Dump Happy: we carry it out
-        of any room and haul it away, from ${entryLoad.priceFrom}. Loveseat, sectional, or steel-frame
+        of any room and haul it away. Loveseat, sectional, or steel-frame
         sleeper sofa, our crew handles the lifting, the stairs, and the disposal.
       </p>
       <p>
@@ -38,11 +35,12 @@ export default function CouchRemovalLosAngelesBody() {
 
       <h2>How much does couch removal cost in Los Angeles?</h2>
       <p>
-        Pricing is by load size, and a single couch typically fits in our{" "}
-        {entryLoad.name.toLowerCase()} tier, starting at ${entryLoad.priceFrom}. Adding a coffee
+        Every couch is quoted on its own, based on weight, crew size, accessibility, and time. A
+        loveseat by the front door is a quick job. A steel-frame sleeper sofa coming down three
+        flights of stairs is heavier, may need an extra person, and takes longer. Adding a coffee
         table, an armchair, or a few boxes to the same trip is usually cheaper than booking them
         separately. Labor, hauling, and disposal are included. See{" "}
-        <Link href="/pricing">pricing</Link> for every tier.
+        <Link href="/pricing">how we price</Link>.
       </p>
 
       <h2>Can you take a sectional or sleeper sofa?</h2>
@@ -55,8 +53,9 @@ export default function CouchRemovalLosAngelesBody() {
 
       <h2>What if the couch is upstairs or in a tight spot?</h2>
       <p>
-        Stairs, elevators, narrow hallways, and tight turns are normal for us. Just mention them
-        when you book so we can plan the carry. You don&apos;t have to measure doorways, remove
+        Stairs, elevators, narrow hallways, and tight turns are normal for us. Mention them when
+        you book. They affect the crew size and time, so they&apos;re part of your quote, and they
+        help us plan the carry. You don&apos;t have to measure doorways, remove
         legs, or recruit friends.
       </p>
 

@@ -6,6 +6,6 @@ export const contentType = ogContentType;
 export default async function Image() {
   return renderOgImage(
     "Junk Removal in Los Angeles — We Do the Lifting, You Reclaim the Space",
-    "Load-based pricing, same-week pickup, legal disposal"
+    "Free quotes, same-week pickup, legal disposal"
   );
 }

@@ -6,12 +6,13 @@ export default function ConstructionDebrisRecyclingLosAngelesBody() {
       <p>
         The easiest way to meet LA&apos;s construction debris recycling rules is to book Dump
         Happy: we haul demo debris, drywall, wood, metal, concrete, and soil from your job site and
-        route it to certified C&amp;D recycling facilities, from $454 a load.
+        route it to certified C&amp;D recycling facilities. Debris is heavy, so weight is a big part of
+        the quote.
       </p>
       <p>
         Call (424) 356-4141 or <Link href="/contact">get a free quote</Link> for{" "}
         <Link href="/services/construction-debris-removal">construction debris removal</Link>,
-        and see every load tier on our <Link href="/pricing">pricing page</Link>. LA County&apos;s
+        and see how we price on our <Link href="/pricing">pricing page</Link>. LA County&apos;s
         Construction and Demolition (C&amp;D) ordinance and the state&apos;s CalGreen code both
         set diversion targets for what comes off your job site, and getting the recycling piece
         wrong can hold up your final inspection. Here&apos;s what contractors and remodelers need

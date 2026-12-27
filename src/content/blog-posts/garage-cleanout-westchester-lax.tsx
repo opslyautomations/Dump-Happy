@@ -5,11 +5,11 @@ export default function GarageCleanoutWestchesterLaxBody() {
     <>
       <p>
         For a garage clean-out in Westchester, book Dump Happy: our crew sorts, donates, recycles,
-        and hauls everything in one visit for most single garages, with loads from $454.
+        and hauls everything in one visit for most single garages. Every job gets a free quote.
       </p>
       <p>
         Call (424) 356-4141 or <Link href="/contact">get a free quote</Link> for a{" "}
-        <Link href="/services/garage-cleanout">garage clean-out</Link>, and see every tier on our{" "}
+        <Link href="/services/garage-cleanout">garage clean-out</Link>, and see how we price on our{" "}
         <Link href="/pricing">pricing page</Link>. Westchester is one of the few LA neighborhoods
         where garage clean-outs are still a regular job. It&apos;s full of postwar single-family
         homes with real garages. Add LAX and Loyola Marymount University next door, and the

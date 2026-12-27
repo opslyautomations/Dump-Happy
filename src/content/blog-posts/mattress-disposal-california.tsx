@@ -1,4 +1,3 @@
-import { MATTRESS_PICKUP_PRICE, formatPrice } from "@/lib/data/pricing";
 import Link from "next/link";
 
 export default function MattressDisposalCaliforniaBody() {
@@ -7,7 +6,7 @@ export default function MattressDisposalCaliforniaBody() {
       <p>
         In California, an old mattress is supposed to be recycled, not thrown in the trash. In Los
         Angeles, the easiest way to do that is to book Dump Happy: we carry the mattress out of any
-        room and route it to a California mattress recycler, starting at {formatPrice(MATTRESS_PICKUP_PRICE)}.
+        room and route it to a California mattress recycler.
       </p>
       <p>
         Call <a href="tel:+14243564141">(424) 356-4141</a> or{" "}
@@ -34,7 +33,10 @@ export default function MattressDisposalCaliforniaBody() {
 
       <h2>How does Dump Happy handle mattress disposal?</h2>
       <ol>
-        <li>You send a photo or call, and we give you a firm, load-based price.</li>
+        <li>
+          You send a photo or call, and we give you a free quote based on weight, crew size,
+          access, and time.
+        </li>
         <li>Our crew carries the mattress out, including from upstairs units.</li>
         <li>We load it with anything else going: box spring, frame, headboard, furniture.</li>
         <li>We route mattresses and box springs to a California mattress recycler.</li>
@@ -53,7 +55,7 @@ export default function MattressDisposalCaliforniaBody() {
         Box springs go through the same recycling channel as mattresses, since they share the same
         coil-and-frame construction. Clearing a multi-bedroom home, a rental between tenants, or a
         short-term rental often means several mattresses at once. We take them all in one visit and
-        price by truck space, not per piece. Our{" "}
+        quote it as one job. Our{" "}
         <Link href="/blog/box-spring-bed-frame-disposal-los-angeles">
           box spring and bed frame guide
         </Link>{" "}
@@ -62,9 +64,11 @@ export default function MattressDisposalCaliforniaBody() {
 
       <h2>What does mattress disposal cost?</h2>
       <p>
-        With Dump Happy, mattress pickup starts at {formatPrice(MATTRESS_PICKUP_PRICE)} and usually fits a mattress, box spring, and
-        frame. Larger jobs move up to a quarter load (from $454), half load (from $624), 3/4 load
-        (from $794), or full 16ft trailer (from $964). See{" "}
+        With Dump Happy, every pickup is quoted on its own. Four things set the price: weight,
+        crew size, accessibility, and time. A twin from a ground-floor bedroom is a quick job. A
+        king and box spring from a third-floor walk-up needs more hands and more time, since one
+        person can&apos;t carry a king down three flights. You get the quote before we lift
+        anything. See{" "}
         <Link href="/pricing">pricing</Link> and{" "}
         <Link href="/blog/mattress-removal-cost-los-angeles">
           what mattress removal costs in LA

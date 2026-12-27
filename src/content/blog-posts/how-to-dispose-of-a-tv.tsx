@@ -5,7 +5,7 @@ export default function HowToDisposeOfATvBody() {
     <>
       <p>
         The easiest way to dispose of a TV in Los Angeles is to book Dump Happy. We take it off the
-        wall, carry it out, and send it to a certified e-waste recycler, starting at $454. That
+        wall, carry it out, and send it to a certified e-waste recycler. That
         matters because TVs can&apos;t go in the trash in California. They&apos;re hazardous
         electronic waste, and getting rid of one the wrong way can cost you far more than a pickup.
       </p>
@@ -31,8 +31,10 @@ export default function HowToDisposeOfATvBody() {
           monitors, whatever it is and wherever it is.
         </li>
         <li>
-          <strong>Get a firm price.</strong> A TV fits our quarter-load tier, starting at $454, and
-          the stand, speakers, old consoles, and anything else can ride along on the same trip.
+          <strong>Get a free quote.</strong> We price it on weight, crew size, access, and time.
+          A wall-mounted flat-screen in a ground-floor room is quick. A 200-pound tube TV on the
+          third floor takes more people and more time. The stand, speakers, old consoles, and
+          anything else can ride along on the same trip.
         </li>
         <li>
           <strong>We take it down and carry it out.</strong> Including heavy tube TVs on stairs.
@@ -98,7 +100,7 @@ export default function HowToDisposeOfATvBody() {
 
       <h2>Getting rid of several TVs or office monitors?</h2>
       <p>
-        One pickup covers all of them, and you pay for truck space, not per screen. For businesses
+        One pickup covers all of them, quoted as one job, not per screen. For businesses
         and property managers, see our guide to{" "}
         <Link href="/blog/office-cleanout-ewaste-california">
           office clean-outs and e-waste rules in California

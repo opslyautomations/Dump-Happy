@@ -1,5 +1,4 @@
 import Link from "next/link";
-import { LOAD_INCLUDES, MULTI_LOAD_NOTE, PRICING_TIERS, formatPrice } from "@/lib/data/pricing";
 import { SITE } from "@/lib/data/site";
 
 export default function DumpFeesLosAngelesBody() {
@@ -7,37 +6,38 @@ export default function DumpFeesLosAngelesBody() {
     <>
       <p>
         Dump fees are what it costs to get a load of junk legally disposed of. With Dump Happy, the
-        dump fee is one price by load size, from {formatPrice(PRICING_TIERS[0].priceFrom)} for a
-        quarter load to {formatPrice(PRICING_TIERS[PRICING_TIERS.length - 1].priceFrom)} for a
-        full load, and it covers the crew, loading, hauling, disposal, and cleanup. You don&apos;t
-        pay a landfill separately.
+        dump fee is built into one quote that covers the crew, loading, hauling, disposal, and
+        cleanup. You don&apos;t pay a landfill separately. The quote is based on weight, crew size,
+        accessibility, and time.
       </p>
       <p>
         Call or text <a href={`tel:${SITE.phoneRaw}`}>{SITE.phoneDisplay}</a> or{" "}
         <Link href="/contact">get a free quote</Link>.
       </p>
 
-      <h2>What are Dump Happy&apos;s dump fees?</h2>
-      <table>
-        <thead>
-          <tr>
-            <th>Load</th>
-            <th>Approx. volume</th>
-            <th>Dump fee</th>
-          </tr>
-        </thead>
-        <tbody>
-          {PRICING_TIERS.map((t) => (
-            <tr key={t.key}>
-              <td>{t.name}</td>
-              <td>{t.subtitle}</td>
-              <td>From {formatPrice(t.priceFrom)}</td>
-            </tr>
-          ))}
-        </tbody>
-      </table>
+      <h2>How does Dump Happy price a job?</h2>
       <p>
-        {LOAD_INCLUDES} {MULTI_LOAD_NOTE} See the full <Link href="/pricing">pricing page</Link>.
+        There&apos;s no price list. Every job is quoted on its own, based on four things:
+      </p>
+      <ul>
+        <li>
+          <strong>Weight.</strong> Facilities charge more for heavy loads, so concrete, dirt,
+          roofing, and appliances cost more to dump than furniture and boxes.
+        </li>
+        <li>
+          <strong>Crew size.</strong> Heavy or awkward items like pianos and safes need more
+          people.
+        </li>
+        <li>
+          <strong>Accessibility.</strong> Stairs, long carries, and tight parking add work.
+        </li>
+        <li>
+          <strong>Time.</strong> How long it takes to load everything and clean up.
+        </li>
+      </ul>
+      <p>
+        Every quote includes loading, haul-away, disposal, and cleanup. See how it works on the{" "}
+        <Link href="/pricing">pricing page</Link>.
       </p>
 
       <h2>What do dump fees cover when you hire a hauler?</h2>
@@ -85,14 +85,14 @@ export default function DumpFeesLosAngelesBody() {
           instead of disposal.
         </li>
         <li>
-          <strong>Book multiple loads together.</strong> On bigger jobs, prices drop after your
-          first load.
+          <strong>Make access easy.</strong> Move items to the garage or driveway if you can, and
+          save a parking spot near the door. Less carrying means less time.
         </li>
       </ol>
 
-      <h2>Get a firm dump fee before we load</h2>
+      <h2>Get your quote before we load</h2>
       <p>
-        Send a few photos and you&apos;ll get a firm price before anything is lifted. Book{" "}
+        Send a few photos and you&apos;ll get your quote before anything is lifted. Book{" "}
         <Link href="/services/junk-removal">junk removal</Link>, or read{" "}
         <Link href="/blog/junk-removal-cost-los-angeles">how much junk removal costs in LA</Link>.
         Keeping some things? <Link href="/services/dump-and-store">Dump + Store</Link> hauls the

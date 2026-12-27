@@ -6,12 +6,12 @@ export default function GreenWasteHaulingLosAngelesBody() {
       <p>
         For green waste hauling in Los Angeles, book Dump Happy: our crew loads branches,
         trimmings, palm fronds, brush, sod, and leaves from anywhere on the property and delivers
-        them to an organics facility for compost or mulch, from $454 a load.
+        them to an organics facility for compost or mulch. Every job gets a free quote first.
       </p>
       <p>
         We haul for homeowners after big yard projects, landscapers with more debris than their
         truck can handle, and property managers clearing grounds. Call (424) 356-4141 or{" "}
-        <Link href="/contact">get a free quote</Link>, and see every load tier on our{" "}
+        <Link href="/contact">get a free quote</Link>, and see how we price jobs on our{" "}
         <Link href="/pricing">pricing page</Link>.
       </p>
 
@@ -78,7 +78,7 @@ export default function GreenWasteHaulingLosAngelesBody() {
         leave neglected yards behind.
       </p>
       <p>
-        The things that matter most here are predictable pricing, a crew that shows up in the
+        The things that matter most here are a clear quote up front, a crew that shows up in the
         agreed window, and confidence the organics went to the right place. Ask us about booking
         regular pickups to keep common areas clear between landscape visits.
       </p>
@@ -93,8 +93,8 @@ export default function GreenWasteHaulingLosAngelesBody() {
           permit if it sits on the street.
         </li>
         <li>
-          <strong>You pay only for the space you use.</strong> Our price is set by how much of the
-          truck your debris fills.
+          <strong>You pay for the job you have.</strong> We quote on weight, crew size, access,
+          and time, not a bin size you have to guess at.
         </li>
         <li>
           <strong>The organics stay clean.</strong> Dirt or trash tossed into a dumpster of
@@ -110,23 +110,24 @@ export default function GreenWasteHaulingLosAngelesBody() {
 
       <h2>How much does green waste hauling cost?</h2>
       <p>
-        Dump Happy prices green waste hauling by volume. With us, a quarter load starts at
-        $454, a half load at $624, a 3/4 load at $794, and a full
-        truckload at $964. You get the price before loading starts.
+        Every green waste job is quoted on its own. Four things set the price: how much the
+        debris weighs, how many people it takes, how hard the pile is to reach, and how long the
+        job runs. Wet sod and palm trunks are heavy. A pile at the bottom of a slope takes longer
+        to carry out than one by the driveway. You get the quote before loading starts.
       </p>
       <p>
-        For examples of what each tier holds in yard debris, read{" "}
+        For more on what moves a yard waste quote, read{" "}
         <Link href="/blog/green-waste-removal-cost-los-angeles">
           how much green waste removal costs in Los Angeles
         </Link>{" "}
-        or see the full <Link href="/pricing">pricing page</Link>.
+        or see our <Link href="/pricing">pricing page</Link>.
       </p>
 
       <h2>What can you expect when you book Dump Happy?</h2>
       <ol>
         <li>
-          <strong>A firm quote before loading.</strong> Send a photo and we price it by truck
-          space.
+          <strong>A quote before loading.</strong> Send a photo and tell us where the pile is.
+          We price it on weight, crew, access, and time.
         </li>
         <li>
           <strong>Flexible timing.</strong> We work 10am to 8pm, seven days a week, with same-day

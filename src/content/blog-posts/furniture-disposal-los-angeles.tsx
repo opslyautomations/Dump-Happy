@@ -6,7 +6,7 @@ export default function FurnitureDisposalLosAngelesBody() {
       <p>
         The easiest legal way to dispose of furniture in Los Angeles is to book Dump Happy: our
         crew carries it out of any room, donates what&apos;s usable, and recycles or legally
-        disposes of the rest, starting at $454. You don&apos;t lift anything, and nothing ends up
+        disposes of the rest. You don&apos;t lift anything, and nothing ends up
         on the curb.
       </p>
       <p>
@@ -23,8 +23,8 @@ export default function FurnitureDisposalLosAngelesBody() {
           hallways.
         </li>
         <li>
-          <strong>Approve the price.</strong> The crew confirms the load size on-site before
-          anything gets loaded, so you know the price up front.
+          <strong>Approve the price.</strong> The crew confirms the job on-site before anything
+          gets loaded, so you know the price up front.
         </li>
         <li>
           <strong>We carry it out.</strong> From the bedroom, the garage, the third floor, or the
@@ -89,43 +89,28 @@ export default function FurnitureDisposalLosAngelesBody() {
 
       <h2>How much does furniture disposal cost in Los Angeles?</h2>
       <p>
-        Dump Happy prices furniture removal by how much of the truck your items fill, not by piece.
-        Labor, hauling, and disposal are included.
+        Every furniture job is quoted on its own. Labor, hauling, and disposal are included. Four
+        things set the price:
       </p>
-      <table>
-        <thead>
-          <tr>
-            <th>Load size</th>
-            <th>Price</th>
-            <th>Typical furniture</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td>Quarter load</td>
-            <td>From $454</td>
-            <td>A small room&apos;s worth of furniture</td>
-          </tr>
-          <tr>
-            <td>Half load</td>
-            <td>From $624</td>
-            <td>A couple of rooms cleared out</td>
-          </tr>
-          <tr>
-            <td>3/4 load</td>
-            <td>From $794</td>
-            <td>A large multi-room clear-out</td>
-          </tr>
-          <tr>
-            <td>Full load (16ft trailer)</td>
-            <td>From $964</td>
-            <td>Whole-property clean-outs and major jobs</td>
-          </tr>
-        </tbody>
-      </table>
+      <ul>
+        <li>
+          <strong>Weight.</strong> A solid oak dresser or a sleeper sofa weighs far more than a
+          particleboard bookcase.
+        </li>
+        <li>
+          <strong>Crew size.</strong> Armoires, sectionals, and pianos often need an extra person.
+        </li>
+        <li>
+          <strong>Accessibility.</strong> Stairs, narrow hallways, and a long walk to the truck
+          add work.
+        </li>
+        <li>
+          <strong>Time.</strong> One chair is quick. A whole house of furniture takes hours.
+        </li>
+      </ul>
       <p>
-        See all tiers on our <Link href="/pricing">pricing page</Link>. Adding a few more pieces
-        to the same pickup is usually cheaper than booking separate trips.
+        See how it works on our <Link href="/pricing">pricing page</Link>. Adding a few more
+        pieces to the same pickup is usually cheaper than booking separate trips.
       </p>
 
       <h2>Can I leave furniture on the curb in LA?</h2>

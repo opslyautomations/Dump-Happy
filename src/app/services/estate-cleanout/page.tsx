@@ -53,7 +53,7 @@ const faqs: FaqItem[] = [
   {
     question: "How is an estate clean-out priced?",
     answer:
-      "By volume — how much fills the truck — quoted up front after a walkthrough, so a full house is a known number before we start. No hourly surprises, no hidden fees.",
+      "Every estate clean-out is quoted on four things: weight, crew size, accessibility (stairs, distance to the truck, parking), and time. A whole house usually means a bigger crew and a longer day, so we do a walkthrough first and give you the price before we start. Labor, hauling, donation drop-offs, recycling, legal disposal, and sweep-up are included, with no hidden fees.",
   },
   {
     question: "Is your crew respectful about the situation?",
@@ -113,7 +113,7 @@ export default function EstateCleanoutPage() {
         </h2>
         <p className="mt-4 leading-relaxed text-brand-charcoal">
           We start with a walkthrough to agree on what stays, what&apos;s donated, and what goes,
-          and to set a firm load-based price. You mark anything to keep — heirlooms, photos,
+          and to give you a quote. You mark anything to keep — heirlooms, photos,
           documents — and we set it aside before anything moves. Then we clear the property room
           by room, sort for donation and recycling, and leave it broom-clean and ready for sale,
           handoff, or the next chapter.
@@ -211,7 +211,7 @@ export default function EstateCleanoutPage() {
 
       <CTABand
         heading="Ready to clear an estate or property?"
-        subtext="Get a free, no-pressure, load-based quote today."
+        subtext="Get a free, no-pressure quote today."
       />
     </>
   );

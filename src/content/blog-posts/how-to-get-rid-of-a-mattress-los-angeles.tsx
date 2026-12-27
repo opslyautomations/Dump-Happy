@@ -1,4 +1,3 @@
-import { MATTRESS_PICKUP_PRICE, formatPrice } from "@/lib/data/pricing";
 import Link from "next/link";
 
 export default function HowToGetRidOfAMattressLosAngelesBody() {
@@ -7,8 +6,8 @@ export default function HowToGetRidOfAMattressLosAngelesBody() {
       <p>
         The easiest way to get rid of an old mattress in Los Angeles is to book Dump Happy: our
         crew carries it out of any room, hauls it away, and routes it to a California mattress
-        recycler, starting at {formatPrice(MATTRESS_PICKUP_PRICE)}. You don&apos;t lift anything, and you don&apos;t have to figure
-        out where it goes.
+        recycler. You don&apos;t lift anything, and you don&apos;t have to figure out where it
+        goes.
       </p>
       <p>
         Call <a href="tel:+14243564141">(424) 356-4141</a> or{" "}
@@ -23,8 +22,8 @@ export default function HowToGetRidOfAMattressLosAngelesBody() {
           frame, anything else), the floor, and whether there&apos;s an elevator.
         </li>
         <li>
-          <strong>Get a firm price.</strong> We price by how much truck space your items take up,
-          and you get the number before anything is lifted.
+          <strong>Get a free quote.</strong> We price on weight, crew size, access, and time, and
+          you get the number before anything is lifted.
         </li>
         <li>
           <strong>We carry it out.</strong> The crew takes it from the bedroom, down the stairs,
@@ -45,18 +44,16 @@ export default function HowToGetRidOfAMattressLosAngelesBody() {
         <li>Carrying the mattress out of any room, including upstairs units</li>
         <li>Loading, hauling, and recycling fees</li>
         <li>Room in the same load for a box spring, bed frame, and headboard</li>
-        <li>A firm quote before we start</li>
+        <li>A quote before we start</li>
       </ul>
-      <p>
-        A mattress pickup, from {formatPrice(MATTRESS_PICKUP_PRICE)}, typically covers a mattress plus its box spring and frame.
-      </p>
 
       <h2>What if the mattress is upstairs or there are several?</h2>
       <p>
-        Stairs, walk-ups, and tight hallways are part of the job and don&apos;t change the price.
-        If you&apos;re clearing several bedrooms, a rental between tenants, or a whole move-out,
-        everything goes in one visit and you pay for the space it takes up, not per piece. Bigger
-        jobs move up to a quarter load (from $454), half load (from $624), or more. See our{" "}
+        We handle stairs, walk-ups, and tight hallways all the time. They do factor into the
+        quote. One person can&apos;t carry a king mattress down three flights, so a third-floor
+        walk-up may need a bigger crew and more time than a ground-floor bedroom. If you&apos;re
+        clearing several bedrooms, a rental between tenants, or a whole move-out, everything goes
+        in one visit and gets quoted as one job. See our{" "}
         <Link href="/pricing">pricing page</Link>.
       </p>
       <p>
@@ -90,8 +87,9 @@ export default function HowToGetRidOfAMattressLosAngelesBody() {
 
       <h2>How much does it cost to dispose of a mattress in LA?</h2>
       <p>
-        Mattress removal with Dump Happy starts at {formatPrice(MATTRESS_PICKUP_PRICE)}. That price includes the
-        crew, the haul, and recycling. The full breakdown is in{" "}
+        It depends on the job. We quote every pickup on weight, crew size, accessibility, and
+        time. A twin from a ground-floor room costs less than a king and box spring from a
+        walk-up with no parking nearby. The quote includes the crew, the haul, and recycling. The full breakdown is in{" "}
         <Link href="/blog/mattress-removal-cost-los-angeles">
           how much mattress removal costs in LA
         </Link>

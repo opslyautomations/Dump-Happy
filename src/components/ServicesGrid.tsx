@@ -6,7 +6,7 @@ import { ArrowRightIcon, TruckIcon } from "@/components/Icons";
 
 export function ServicesGrid({
   heading = "Our Services",
-  subheading = "Full-service junk and debris removal across Los Angeles — load-based pricing, upfront quotes, legal disposal every time.",
+  subheading = "Full-service junk and debris removal across Los Angeles — free quotes, fair pricing, legal disposal every time.",
   featured = false,
 }: {
   heading?: string;

@@ -6,7 +6,7 @@ export default function WhenToHireJunkRemovalBody() {
       <p>
         It&apos;s time to hire junk removal when the job involves heavy items, stairs, more than a
         carload, or a deadline you can&apos;t miss. Book Dump Happy and our crew carries everything
-        out of any room and hauls it away in one visit, starting at $454.
+        out of any room and hauls it away in one visit.
       </p>
       <p>
         Most people wait too long to make the call. The nine signs below will tell you when
@@ -66,8 +66,8 @@ export default function WhenToHireJunkRemovalBody() {
       <h3>6. It would take more than one carload</h3>
       <p>
         If it won&apos;t fit in one pickup truck, every extra trip adds driving, loading, and
-        unloading. Volume is where a crew saves the most time, and with load-based pricing you pay
-        once for the space you use.
+        unloading. Volume is where a crew saves the most time, and one visit beats five trips to the
+        dump.
       </p>
 
       <h3>7. The garage is overflowing</h3>
@@ -97,43 +97,30 @@ export default function WhenToHireJunkRemovalBody() {
 
       <h2>Is junk removal worth it? What it costs with Dump Happy</h2>
       <p>
-        Dump Happy prices by how much space your items take up in the truck. These are real
-        starting prices, with labor, hauling, and disposal included:
+        Dump Happy quotes every job on its own. Labor, hauling, and disposal are included. Four
+        things set the price:
       </p>
-      <table>
-        <thead>
-          <tr>
-            <th>Load size</th>
-            <th>Starting price</th>
-            <th>Typical job</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td>Quarter load</td>
-            <td>$454</td>
-            <td>A small room</td>
-          </tr>
-          <tr>
-            <td>Half load</td>
-            <td>$624</td>
-            <td>A garage corner or two rooms</td>
-          </tr>
-          <tr>
-            <td>3/4 load</td>
-            <td>$794</td>
-            <td>A packed garage</td>
-          </tr>
-          <tr>
-            <td>Full load (16ft trailer)</td>
-            <td>$964</td>
-            <td>A whole-property clean-out</td>
-          </tr>
-        </tbody>
-      </table>
+      <ul>
+        <li>
+          <strong>Weight.</strong> A room of boxes and a lamp is light. A sleeper sofa, a
+          treadmill, and a fridge are not.
+        </li>
+        <li>
+          <strong>Crew size.</strong> Heavy or awkward items may need more people.
+        </li>
+        <li>
+          <strong>Accessibility.</strong> Stairs, long carries, tight hallways, and where the
+          truck can park.
+        </li>
+        <li>
+          <strong>Time.</strong> How long the whole job takes, from the first item to a swept
+          floor.
+        </li>
+      </ul>
       <p>
-        Combining everything into one visit is the best value, since you pay for space rather than
-        per item. See the full breakdown in{" "}
+        A small room on the ground floor costs less than a packed garage or a whole-property
+        clean-out. Putting everything into one visit saves you booking twice. You get your quote
+        before anything is loaded. See more in{" "}
         <Link href="/blog/junk-removal-cost-los-angeles">
           how much junk removal costs in Los Angeles
         </Link>
@@ -145,13 +132,13 @@ export default function WhenToHireJunkRemovalBody() {
 
       <h2>What should I check before hiring?</h2>
       <ul>
-        <li>A firm price before anything is lifted, based on load size.</li>
+        <li>A clear quote before anything is lifted.</li>
         <li>Legal disposal, not dumping.</li>
         <li>What happens to usable items: donation, recycling, or landfill.</li>
         <li>Whether they can take what you have.</li>
       </ul>
       <p>
-        Dump Happy checks every box: firm quote first, usable items donated, mattresses and
+        Dump Happy checks every box: quote first, usable items donated, mattresses and
         electronics recycled, and the rest taken to licensed facilities. Hazardous materials like
         paint and chemicals need to go to a household hazardous waste drop-off; we&apos;ll haul
         everything else. See{" "}

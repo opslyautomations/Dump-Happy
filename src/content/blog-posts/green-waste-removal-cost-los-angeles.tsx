@@ -4,22 +4,23 @@ export default function GreenWasteRemovalCostLosAngelesBody() {
   return (
     <>
       <p>
-        Green waste removal cost in Los Angeles depends mostly on volume, meaning how much of the
-        truck your yard debris fills. At Dump Happy, pricing starts at $454 for a quarter load and
-        goes up to $964 for a full truckload, with the price set before loading begins.
+        Green waste removal cost in Los Angeles depends on four things: how much the debris
+        weighs, how many people it takes to load, how easy the pile is to reach, and how long the
+        job takes. Dump Happy quotes every job on those factors, and you get the price before
+        loading begins.
       </p>
       <p>
-        Call (424) 356-4141 or <Link href="/contact">get a free quote</Link> for{" "}
-        <Link href="/services/yard-waste-removal">yard waste removal</Link>. Below is what each
-        load size means for yard waste, what&apos;s included, and what moves the price up or down.
+        Call or text (424) 356-4141 or <Link href="/contact">get a free quote</Link> for{" "}
+        <Link href="/services/yard-waste-removal">yard waste removal</Link>. Below is how each
+        factor plays out with yard waste, what&apos;s included, and what moves the price up or
+        down.
       </p>
 
       <h2>How is green waste removal priced?</h2>
       <p>
-        Dump Happy prices by volume. You pay for the space your branches,
-        trimmings, and brush take up in the truck, not per bag or per branch. A loose pile of
-        palm fronds and a tight stack of cut limbs can weigh very different amounts, but the
-        quote is based on how much room they take.
+        We don&apos;t charge per bag or per branch. We look at the whole job. A loose pile of dry
+        palm fronds and a stack of wet sod can look similar, but the sod is far heavier and
+        takes more work to load. That shows up in the quote.
       </p>
       <p>
         The price covers the crew, the loading, the haul, and delivery to an organics facility.
@@ -28,60 +29,46 @@ export default function GreenWasteRemovalCostLosAngelesBody() {
         .
       </p>
 
-      <h2>What does each load size cost for yard waste?</h2>
+      <h2>What goes into a yard waste quote?</h2>
+      <ul>
+        <li>
+          <strong>Weight:</strong> green waste ranges from light to very heavy. Dry leaves and
+          fronds are easy. Fresh-cut limbs, palm trunks, root balls, and wet sod are not.
+        </li>
+        <li>
+          <strong>Crew size:</strong> a hedge trim might need two people. A whole-yard tear-out
+          with big stumps or long logs may need more hands to load safely.
+        </li>
+        <li>
+          <strong>Accessibility:</strong> a pile by the curb is quick. A pile in a backyard behind
+          a narrow side gate, down a hillside, or up a set of stairs takes more carrying. Tight
+          street parking can add walking distance too.
+        </li>
+        <li>
+          <strong>Time:</strong> all of the above adds up to how long the crew is on site. A
+          one-tree trim is a short visit. A storm cleanup on an overgrown lot is not.
+        </li>
+      </ul>
       <p>
-        These are Dump Happy&apos;s starting prices. The yard waste examples are rough guides,
-        since how tightly debris packs changes how much fits.
-      </p>
-      <table>
-        <thead>
-          <tr>
-            <th>Load size</th>
-            <th>Starting price</th>
-            <th>Typical yard waste job</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td>Quarter load (16 ft trailer)</td>
-            <td>$454</td>
-            <td>A hedge trim or one tree&apos;s worth of pruned limbs</td>
-          </tr>
-          <tr>
-            <td>Half load (16 ft trailer)</td>
-            <td>$624</td>
-            <td>A weekend yard cleanup or a section of overgrowth cleared</td>
-          </tr>
-          <tr>
-            <td>3/4 load (16 ft trailer)</td>
-            <td>$794</td>
-            <td>A large tree trim or a backyard landscape tear-out</td>
-          </tr>
-          <tr>
-            <td>Full load (16 ft trailer)</td>
-            <td>$964</td>
-            <td>A full overgrown lot, storm cleanup, or whole-yard clear-out</td>
-          </tr>
-        </tbody>
-      </table>
-      <p>
-        Every tier is listed on our <Link href="/pricing">pricing page</Link>. If you aren&apos;t
-        sure where your pile lands, a photo is usually enough for an accurate quote.
+        Our <Link href="/pricing">pricing page</Link> walks through how these factors work
+        together. If you aren&apos;t sure what your job looks like, a photo is usually enough for
+        an accurate quote.
       </p>
 
       <h2>What makes green waste removal cost more or less?</h2>
-      <p>Since pricing is based on volume, the biggest factor is how much space the debris takes.</p>
       <ul>
         <li>
-          <strong>Volume:</strong> the main driver. More debris means a bigger load tier.
+          <strong>Heavy material:</strong> sod, stumps, and wet debris weigh more and take longer
+          to load than dry trimmings.
         </li>
         <li>
-          <strong>How it&apos;s piled:</strong> long, unruly branches take more room than limbs
-          cut into shorter lengths. A few minutes with loppers can sometimes drop you a tier.
+          <strong>Where the pile sits:</strong> moving it closer to the driveway or street before
+          we arrive cuts carry time. Cutting long branches into shorter lengths makes them faster
+          to load.
         </li>
         <li>
           <strong>Mixed materials:</strong> dirt, rock, and concrete aren&apos;t green waste and
-          have to go as a separate load through{" "}
+          have to go separately through{" "}
           <Link href="/services/construction-debris-removal">construction debris removal</Link>.
           Keeping piles separate keeps the organics compostable.
         </li>
@@ -122,9 +109,9 @@ export default function GreenWasteRemovalCostLosAngelesBody() {
 
       <h2>Does yard waste cost more to haul than regular junk?</h2>
       <p>
-        Not at Dump Happy. Yard waste uses the same load tiers as any other pickup, so a quarter
-        load of branches costs the same as a quarter load of old furniture. The difference is
-        where it ends up. Green waste goes to an organics facility to become compost or mulch,
+        Not at Dump Happy. Yard waste is quoted the same way as any other pickup: weight, crew,
+        access, and time. A heavy pile of logs can cost more than a few pieces of furniture, and
+        a pile of dry leaves can cost less. The bigger difference is where it ends up. Green waste goes to an organics facility to become compost or mulch,
         while household junk is sorted for donation, recycling, or disposal.
       </p>
       <p>
@@ -135,8 +122,8 @@ export default function GreenWasteRemovalCostLosAngelesBody() {
 
       <h2>Are there hidden fees in green waste removal?</h2>
       <p>
-        Not with Dump Happy. We give you a firm price based on
-        the load size before anything goes in the truck. Disposal fees at the organics facility
+        Not with Dump Happy. We give you a quote based on weight, crew size, access, and time
+        before anything goes in the truck. Disposal fees at the organics facility
         are already built in. Be cautious of quotes that sound too cheap to cover legal disposal.
         Those are the haulers most likely to dump illegally, and{" "}
         <Link href="/blog/illegal-dumping-los-angeles">illegal dumping in LA</Link> can come back
@@ -146,7 +133,8 @@ export default function GreenWasteRemovalCostLosAngelesBody() {
       <h2>How to get the most accurate green waste removal quote</h2>
       <ol>
         <li>Take a photo of the full pile with something for scale, like a person or a bin.</li>
-        <li>Note where it is: front yard, backyard, side yard, or on a slope.</li>
+        <li>Note where it is: front yard, backyard, side yard, on a slope, or up stairs.</li>
+        <li>Mention anything heavy, like stumps, logs, or wet sod.</li>
         <li>Mention anything that isn&apos;t green waste, such as dirt, rock, or old fencing.</li>
         <li>Say whether you have other junk you&apos;d like hauled in the same visit.</li>
       </ol>
@@ -158,8 +146,8 @@ export default function GreenWasteRemovalCostLosAngelesBody() {
         across the Westside, South Bay, and Central LA, from{" "}
         <Link href="/locations/westchester">Westchester</Link> to{" "}
         <Link href="/locations/brentwood">Brentwood</Link>. Hours are 10am to 8pm, seven days a
-        week. Call (424) 356-4141 or <Link href="/contact">get a free quote</Link>, and see every
-        tier on our <Link href="/pricing">pricing page</Link>.
+        week. Call (424) 356-4141 or <Link href="/contact">get a free quote</Link>, and see how
+        we price jobs on our <Link href="/pricing">pricing page</Link>.
       </p>
       <p>
         If you manage properties or run a landscaping crew, see{" "}

@@ -4,5 +4,5 @@ export const size = ogSize;
 export const contentType = ogContentType;
 
 export default async function Image() {
-  return renderOgImage("Junk Removal Pricing in LA", "Load-based tiers, no hourly surprises");
+  return renderOgImage("How Junk Removal Pricing Works", "Weight, crew, access, and time. Free quotes.");
 }

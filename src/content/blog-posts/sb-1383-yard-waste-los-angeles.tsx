@@ -7,12 +7,12 @@ export default function Sb1383YardWasteLosAngelesBody() {
         Under SB 1383, California&apos;s yard waste rules require organic material like branches
         and trimmings to be kept out of landfills. The simplest way for LA homeowners to stay on
         the right side of it is to book Dump Happy: we haul your yard waste and deliver it to an
-        organics facility, from $454.
+        organics facility.
       </p>
       <p>
         Call (424) 356-4141 or <Link href="/contact">get a free quote</Link> for{" "}
-        <Link href="/services/yard-waste-removal">yard waste removal</Link>, and see every load
-        tier on our <Link href="/pricing">pricing page</Link>. Here&apos;s what the law means for
+        <Link href="/services/yard-waste-removal">yard waste removal</Link>, and see how we price
+        jobs on our <Link href="/pricing">pricing page</Link>. Here&apos;s what the law means for
         you.
       </p>
 
@@ -79,7 +79,7 @@ export default function Sb1383YardWasteLosAngelesBody() {
       <ul>
         <li>No cutting, bundling, or hauling on your end</li>
         <li>Pickup from backyards, side yards, and slopes</li>
-        <li>Pricing by truck space, from $454 for a quarter load to $964 for a full 16ft trailer</li>
+        <li>A free quote based on weight, crew size, access, and time. Wet green waste and dirt are heavy, and slopes take longer</li>
         <li>Open 10am to 8pm, seven days a week</li>
       </ul>
       <p>

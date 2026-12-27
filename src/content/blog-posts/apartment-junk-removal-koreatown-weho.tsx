@@ -6,12 +6,12 @@ export default function ApartmentJunkRemovalKoreatownWehoBody() {
       <p>
         For apartment junk removal in Koreatown or West Hollywood, book Dump Happy. We carry
         couches, mattresses, and appliances out of your unit, down the stairs or elevator, and
-        haul them away, with loads from $454.
+        haul them away. Every job gets its own quote.
       </p>
       <p>
         Call (424) 356-4141 or <Link href="/contact">get a free quote</Link> for{" "}
         <Link href="/services/junk-removal">junk removal</Link> or{" "}
-        <Link href="/services/furniture-removal">furniture removal</Link>, and see every tier on
+        <Link href="/services/furniture-removal">furniture removal</Link>, and see how we price on
         our <Link href="/pricing">pricing page</Link>. Both neighborhoods are mostly apartments and
         condos. That means elevators instead of driveways and hallways instead of garages. The
         loads are smaller than a house clean-out. Getting them out of the building is the hard
@@ -75,7 +75,9 @@ export default function ApartmentJunkRemovalKoreatownWehoBody() {
       <h2>Can Dump Happy handle a single item from an apartment?</h2>
       <p>
         Yes. High-rise or walk-up, we get it out, using the loading zone or freight elevator when
-        there is one. A single item is priced as a quarter load, not a full truck. Our{" "}
+        there is one. A single item is priced on its own weight, the crew it takes, how hard it is
+        to get out, and the time. Stairs and a long walk to the truck count, so tell us about them
+        when you ask for a quote. Our{" "}
         <Link href="/services/junk-removal">junk removal service</Link> covers anything from one
         piece of furniture to a full unit.
       </p>

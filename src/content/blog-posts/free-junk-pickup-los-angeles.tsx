@@ -5,11 +5,11 @@ export default function FreeJunkPickupLosAngelesBody() {
     <>
       <p>
         Professional junk pick-up in Los Angeles isn&apos;t free, but the quote is. With Dump
-        Happy, you get a free, no-obligation quote, and a pickup starts at $454 for a quarter load,
-        with the crew, truck, loading, and legal disposal all included.
+        Happy, you get a free, no-obligation quote based on weight, crew size, accessibility, and
+        time, with the crew, truck, loading, and legal disposal all included.
       </p>
       <p>
-        Below is what that price actually covers, why a &quot;free junk removal&quot; offer is
+        Below is what a pickup actually covers, why a &quot;free junk removal&quot; offer is
         worth a second look, and how to book a pickup that&apos;s done right.
       </p>
       <p>
@@ -25,7 +25,7 @@ export default function FreeJunkPickupLosAngelesBody() {
       </p>
       <p>
         What is free with Dump Happy is the quote. Send photos or describe the job, and we&apos;ll
-        tell you which load tier it falls into before you commit to anything.
+        tell you what it costs before you commit to anything.
       </p>
 
       <h2>How do I get a free junk removal quote?</h2>
@@ -38,7 +38,7 @@ export default function FreeJunkPickupLosAngelesBody() {
           Mention stairs, long carries, or tight parking.
         </li>
         <li>
-          <strong>Get your tier and price.</strong> There&apos;s no charge for the quote and no
+          <strong>Get your quote.</strong> There&apos;s no charge for the quote and no
           obligation to book.
         </li>
         <li>
@@ -47,8 +47,8 @@ export default function FreeJunkPickupLosAngelesBody() {
         </li>
       </ol>
 
-      <h2>What does a $454 junk pick-up cover?</h2>
-      <p>A quarter load from Dump Happy starts at $454, and the price includes:</p>
+      <h2>What does a Dump Happy junk pick-up cover?</h2>
+      <p>Every Dump Happy quote includes:</p>
       <ul>
         <li>The crew and the truck.</li>
         <li>Carrying items out from any room, including upstairs, the garage, or the backyard.</li>
@@ -58,35 +58,31 @@ export default function FreeJunkPickupLosAngelesBody() {
           appliances sent to the right recyclers.
         </li>
       </ul>
-      <p>Larger jobs move up by load size:</p>
-      <table>
-        <thead>
-          <tr>
-            <th>Load size</th>
-            <th>Starting price</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td>Quarter load</td>
-            <td>$454</td>
-          </tr>
-          <tr>
-            <td>Half load</td>
-            <td>$624</td>
-          </tr>
-          <tr>
-            <td>3/4 load</td>
-            <td>$794</td>
-          </tr>
-          <tr>
-            <td>Full load (16ft trailer)</td>
-            <td>$964</td>
-          </tr>
-        </tbody>
-      </table>
+
+      <h2>So what does junk pick-up cost?</h2>
       <p>
-        See our <Link href="/pricing">pricing page</Link> and{" "}
+        It depends on four things, and we look at all of them when we quote:
+      </p>
+      <ul>
+        <li>
+          <strong>Weight.</strong> A pile of yard waste, tile, or old appliances weighs more and
+          costs more to dump than a few bags of clothes.
+        </li>
+        <li>
+          <strong>Crew size.</strong> A single chair takes one person. A sleeper sofa or a hot tub
+          takes several.
+        </li>
+        <li>
+          <strong>Accessibility.</strong> Stairs, a long carry, or nowhere to park near the door
+          add work.
+        </li>
+        <li>
+          <strong>Time.</strong> A few items by the garage door is quick. A full house takes hours.
+        </li>
+      </ul>
+      <p>
+        Light items, easy access, and a small job keep it down. Heavy items, stairs, and big jobs
+        push it up. See our <Link href="/pricing">pricing page</Link> and{" "}
         <Link href="/blog/junk-removal-cost-los-angeles">
           how much junk removal costs in Los Angeles
         </Link>{" "}
@@ -137,15 +133,15 @@ export default function FreeJunkPickupLosAngelesBody() {
       <h2>How do I keep the cost of junk pick-up down?</h2>
       <ul>
         <li>
-          <strong>Combine everything into one visit.</strong> You pay for truck space, so one
-          pickup at the right tier costs less than several small ones.
+          <strong>Combine everything into one visit.</strong> The crew drives out and sets up
+          once, so one pickup costs less than several small ones.
         </li>
         <li>
-          <strong>Send clear photos.</strong> An accurate tier up front avoids surprises.
+          <strong>Send clear photos.</strong> An accurate quote up front avoids surprises.
         </li>
         <li>
           <strong>Add the leftovers.</strong> Moving boxes, an old mattress, or a broken chair can
-          often ride along for little or nothing extra. See{" "}
+          often ride along for less than a separate trip would cost. See{" "}
           <Link href="/blog/how-to-get-rid-of-large-furniture-boxes">
             getting rid of large furniture boxes
           </Link>
