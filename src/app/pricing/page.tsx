@@ -138,10 +138,10 @@ export default function PricingPage() {
               Four things set your price
             </h2>
             <p className="mt-5 text-lg leading-relaxed text-brand-charcoal">
-              We used to price by how much of the truck you filled. But space
-              doesn&apos;t tell the whole story. A load of old clothes and a load of
-              broken tile take the same room in the truck and are completely
-              different jobs. So now we look at what actually goes into the work.
+              Space doesn&apos;t always tell the whole story. A load of old clothes
+              and a load of broken tile take the same room in the truck and are
+              completely different jobs. So we look at what actually goes into the
+              work.
             </p>
           </Reveal>
 
